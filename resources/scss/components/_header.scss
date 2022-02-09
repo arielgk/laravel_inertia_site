@@ -1,0 +1,13 @@
+header {
+    @apply mt-10 mb-7;
+    .in-frame {
+
+
+        @apply flex flex-row justify-between;
+        .logo {
+            width:184px;
+            img{
+            }
+        }
+    }
+}
