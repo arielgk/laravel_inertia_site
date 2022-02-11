@@ -15,13 +15,15 @@ use Inertia\Inertia;
 | contains the "web" middleware group. Now create something great!
 |
 */
-
-Route::get('/', [HomeController::class, 'index']);
-
+Route::group(['middleware' => 'web'], function () {
+    Route::get('/', [HomeController::class, 'index']);
+});
 Route::get('/dashboard', function () {
     return Inertia::render('Dashboard');
 })->middleware(['auth', 'verified'])->name('dashboard');
 
-Route::get('lang/{lang}', ['as' => 'lang.switch', 'uses' => 'App\Http\Controllers\LanguageController@switchLang']);
 
-require __DIR__.'/auth.php';
+Route::group(['middleware' => 'web'], function () {
+    Route::post('lang', ['App\Http\Controllers\LanguageController', 'switchLang'])->name('lang.switch');
+});
+require __DIR__ . '/auth.php';

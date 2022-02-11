@@ -34,12 +34,13 @@ class HandleInertiaRequests extends Middleware
     public function share(Request $request)
     {
 
+
 //        dd(app()->getLocale());
         return array_merge(parent::share($request), [
             'auth' => [
                 'user' => $request->user(),
             ],
-
+            'csrf_token' => csrf_token(),
             'locale' => function () {
                 return app()->getLocale();
             },

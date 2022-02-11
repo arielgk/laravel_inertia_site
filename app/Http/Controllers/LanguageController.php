@@ -6,15 +6,21 @@ use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Config;
 use Illuminate\Support\Facades\Redirect;
 use Illuminate\Support\Facades\Session;
+use Inertia\Response;
 
 class LanguageController extends Controller
 {
-    public function switchLang($lang)
+    public function switchLang(Request $request)
     {
 
-        Session()->put('locale', $lang);
 
 
-        return Redirect::back();
+        if (array_key_exists($request->lang, Config::get('languages'))) {
+            Session()->put('locale', $request->lang);
+        }else{
+            return Response()->json(['success' => false, 'lang' => $request->lang]);
+
+        }
+        return Response()->json(['success' => true, 'lang' => $request->lang]);
     }
 }
