@@ -32,8 +32,8 @@ const Toggle = ({handleLangChange, lang}) => {
 
     return (<div className="toggle-el" onClick={toggle}>
         <div className="lang-labels">
-            <div className={"lang-label " + (!active ? "active" : "")}>ES</div>
-            <div className={"lang-label " + (!active ? "" : "active")}>EN</div>
+            <div className={"lang-label " + (!active ? "active" : "")}>EN</div>
+            <div className={"lang-label " + (!active ? "" : "active")}>ES</div>
         </div>
 
         <div ref={el} className=" notch ">

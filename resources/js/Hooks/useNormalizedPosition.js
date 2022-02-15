@@ -8,8 +8,8 @@ const useNormalizePosition = () => {
     const [progress, setProgress] = React.useState(0)
 
     useEffect(() => {
-        console.log(maxValue, progress, maxValue -Math.floor(maxValue * progress))
-        setCurrentNormalizedPosition(Math.floor(maxValue - (maxValue * progress)))
+      //  console.log(maxValue, progress, maxValue -Math.floor(maxValue * progress))
+        setCurrentNormalizedPosition(Math.floor(maxValue - (maxValue * progress))+ .9)
 
     }, [maxValue, progress])
 

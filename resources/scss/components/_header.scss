@@ -1,12 +1,46 @@
 header {
-    @apply mt-10 mb-7;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    //background: #2563eb;
+    @apply h-header;
+    display: flex;
+    align-items: center;
+    z-index: 10;
+
     .in-frame {
 
 
         @apply flex flex-row justify-between;
         .logo {
-            width:184px;
-            img{
+            width: 184px;
+
+            img {
+            }
+
+
+        }
+
+        nav {
+            width: 50%;
+            //@apply hidden md:flex;
+
+            ul {
+                display: flex;
+                justify-content: space-between;
+            }
+
+            li {
+
+                display: flex;
+                align-items: center;
+
+                a {
+                    text-transform: uppercase;
+                    @apply text-[.75rem] uppercase font-bold;
+
+                }
             }
         }
     }

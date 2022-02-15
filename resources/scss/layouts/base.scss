@@ -9,6 +9,12 @@ body{
 }
 
 .in-frame{
-    @apply container mx-auto;
+    @apply container mx-auto sm:px-6;
+    @apply xl:max-w-[1320px] 2xl:max-w-[1773px];
 }
 
+.in-frame-inner{
+    @apply container mx-auto sm:px-6;
+    @apply xl:max-w-[1200px] 2xl:max-w-[1200px];
+
+}

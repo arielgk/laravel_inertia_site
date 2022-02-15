@@ -2,46 +2,90 @@
 export const signum = x => (x < 0 ? -1 : 1);
 export const absolute = x => (x < 0 ? -x : x);
 
-export const drawPath = (svg, path, startX, startY, endX, endY) => {
-    // get the path's stroke width (if one wanted to be  really precize, one could use half the stroke size)
+export const drawPath = (svg, path, startX, startY, endX, endY, animations, index) => {
+        // get the path's stroke width (if one wanted to be  really precize, one could use half the stroke size)
 
-    const stroke = parseFloat(path.getAttribute('stroke-width'));
-    // check if the svg is big enough to draw the path, if not, set heigh/width
-    if (svg.getAttribute('height') < endY) svg.setAttribute('height', endY);
-    if (svg.getAttribute('width') < startX + stroke)
-        svg.setAttribute('width', startX + stroke);
-    if (svg.getAttribute('width') < endX + stroke)
-        svg.setAttribute('width', endX + stroke);
+        const stroke = parseFloat(path.getAttribute('stroke-width'));
+        // check if the svg is big enough to draw the path, if not, set heigh/width
+        if (svg.getAttribute('height') < endY) svg.setAttribute('height', endY);
+        if (svg.getAttribute('width') < startX + stroke)
+            svg.setAttribute('width', startX + stroke);
+        if (svg.getAttribute('width') < endX + stroke)
+            svg.setAttribute('width', endX + stroke);
 
-    const deltaX = (endX - startX) * 0.15;
-    const deltaY = (endY - startY) * 0.15;
+        const deltaX = (endX - startX) * 0.17;
+        const deltaY = (endY - startY) * 0.17;
 
-    // for further calculations which ever is the shortest distance
-    const delta = deltaY < absolute(deltaX) ? deltaY : absolute(deltaX);
+        // for further calculations which ever is the shortest distance
+        const delta = deltaY < absolute(deltaX) ? deltaY : absolute(deltaX);
 
-    // set sweep-flag (counter/clock-wise)
-    // if start element is closer to the left edge,
-    // draw the first arc counter-clockwise, and the second one clock-wise
-    let arc1 = 0;
-    let arc2 = 1;
-    if (startX > endX) {
-        arc1 = 1;
-        arc2 = 0;
+        // set sweep-flag (counter/clock-wise)
+        // if start element is closer to the left edge,
+        // draw the first arc counter-clockwise, and the second one clock-wise
+        let arc1 = 0;
+        let arc2 = 1;
+        if (startX > endX) {
+            arc1 = 1;
+            arc2 = 0;
+        }
+
+        // draw tha pipe-like path
+        // 1. move a bit down, 2. arch,  3. move a bit to the right, 4.arch, 5. move down to the end
+        path.setAttribute(
+            'd',
+            `M${startX} ${startY} V${startY +
+            delta} A${delta} ${delta} 0 0 ${arc1} ${startX +
+            delta * signum(deltaX)} ${startY + 2 * delta} H${endX -
+            delta * signum(deltaX)} A${delta} ${delta} 0 0 ${arc2} ${endX} ${startY +
+            3 * delta} V${endY}`
+        );
+
+        const length = path.getTotalLength();
+        path.setAttribute("stroke-dasharray", length);
+
+
+        // is offset is equal to the path's length, the stroke will be visible
+        // if it isn't equal, the path is not yet drawn entirely
+        let offset = 0;
+
+
+        if (animations ) {
+
+            // animation is current index animation animate progress
+            if (animations.index === index) {
+                console.log("is index " + index);
+                offset = Math.floor(length - (length * animations.progress))
+
+            } else {
+
+
+                // if direction is up (-1) and index is greater than current animation index
+                // path should be shown
+                if (animations.direction === -1 && index > animations.index) {
+                    offset = length;
+                }
+
+                if (animations.direction === 1 && index > animations.index) {
+                    offset = length;
+                }
+                if (animations.direction === 1 && index < animations.index) {
+                    offset = 0;
+                }
+
+            }
+        } else {
+            console.log("no animation");
+            offset = length;
+        }
+
+
+        path.setAttribute("stroke-dashoffset", offset+.9);
+
     }
+;
 
-    // draw tha pipe-like path
-    // 1. move a bit down, 2. arch,  3. move a bit to the right, 4.arch, 5. move down to the end
-    path.setAttribute(
-        'd',
-        `M${startX} ${startY} V${startY +
-        delta} A${delta} ${delta} 0 0 ${arc1} ${startX +
-        delta * signum(deltaX)} ${startY + 2 * delta} H${endX -
-        delta * signum(deltaX)} A${delta} ${delta} 0 0 ${arc2} ${endX} ${startY +
-        3 * delta} V${endY}`
-    );
-};
-
-export const connectElements = (container, svg, path, startElem, endElem) => {
+export const connectElements = (container, svg, path, startElem, endElem, animations, index) => {
+    // console.log(animations, "animations in utils");
     // if first element is lower than the second, swap!
     if (
         startElem.getBoundingClientRect().top > endElem.getBoundingClientRect().top
@@ -52,7 +96,7 @@ export const connectElements = (container, svg, path, startElem, endElem) => {
     }
 
     // get (top, left) corner coordinates of the svg container
-    console.log(container)
+    // console.log(container)
     const svgTop = container.getBoundingClientRect().top;
     const svgLeft = container.getBoundingClientRect().left;
 
@@ -71,5 +115,5 @@ export const connectElements = (container, svg, path, startElem, endElem) => {
     const endY = endCoord.top - svgTop;
 
     // call function for drawing the path
-    drawPath(svg, path, startX, startY, endX, endY);
+    drawPath(svg, path, startX, startY, endX, endY, animations, index);
 };

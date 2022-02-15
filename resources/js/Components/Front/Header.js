@@ -5,6 +5,7 @@ import * as helpers from '@/Helpers';
 import axios from "axios";
 import {Link} from "@inertiajs/inertia-react";
 import Toggle from "@/Components/Front/Toggle";
+import Hamburguer from "@/Components/Front/SVGS/hamburguer";
 
 export default function Header({textProps, locale, language, setLang}) {
 
@@ -45,17 +46,52 @@ export default function Header({textProps, locale, language, setLang}) {
             <div className="in-frame">
 
                 <div className="logo"><img src={logo} alt="logo"/></div>
+                <nav>
+                    <ul>
+                        <li>
+                            <a href="#what">
 
-                <ul>
-                    <li>
-                        {/*<Link   href={route('home')}>*/}
-                        {/*    <Text {...textProps} text="home" />*/}
-                        {/*</Link>*/}
-                    </li>
-                </ul>
+                                <Text {...textProps} str={"what-we-do"}/>
+                            </a>
+                        </li>
 
-                <nav>{language.menu}</nav>
-                <Toggle handleLangChange={handleLangChange}/>
+                        <li>
+                            <a href="#what">
+
+                                <Text {...textProps} str={"impact"}/>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#what">
+
+                                <Text {...textProps} str={"services"}/>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#what">
+
+                                <Text {...textProps} str={"team"}/>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#what">
+
+                                <Text {...textProps} str={"publications"}/>
+                            </a>
+                        </li>
+                        <li>
+                            <Toggle handleLangChange={handleLangChange}/>
+
+                        </li>
+                        <li>
+                         <Hamburguer />
+
+                        </li>
+                    </ul>
+
+                </nav>
+
+
                 {/*<div onClick={handleLangChange}><Text {...textProps} str={'lang'}/></div>*/}
 
 

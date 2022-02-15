@@ -11,3 +11,10 @@ https://greensock.com/forums/topic/27501-equivalent-approach-of-drawing-an-svg-w
 9.  IE and Firefox have some bugs that cause <path>.getTotalLength() not to work properly.
 
 My advice would be the same as [@ZachSaucier](https://greensock.com/profile/18404-zachsaucier/)'s advice. Join Club GreenSock and save a bunch of time and frustration.
+
+
+
+
+simple dash animation with css
+![[Pasted image 20220212041515.png]]
+https://gist.github.com/veltman/e23c36540c7e89f774d5c663090933c7

@@ -1,82 +1,7 @@
-// import React, {useEffect, useRef} from 'react';
-//
-// import Portal from './portal';
-// import {connectElements} from './utils';
-//
-//
-// const ReactConnectElements = ({selector, overlay, strokeWidth, color, elements}) => {
-//
-//
-//     const [currentOverlay, setOverlay] = React.useState(overlay || 0);
-//
-//     const [currentStrokeWidth, setStrokeWidth] = React.useState(strokeWidth || 5);
-//     const [currentColor, setColor] = React.useState(color || '#ccc');
-//     const [querySelector, setQuerySelector] = React.useState(selector);
-//
-//     const svgContainer = useRef();
-//
-//     const svg = useRef();
-//
-//
-//     useEffect(() => {
-//         // if (document.querySelector(selector)) {
-//         //     console.log(selector, "aca")
-//         //     setQuerySelector(selector);
-//         //         connectAll();
-//
-//         // }
-//     }, [selector]);
-//
-//
-//     const connectAll = () => {
-//
-//
-//         elements.map((element, index) => {
-//             const start = document.querySelector(element.from);
-//             const end = document.querySelector(element.to);
-//             const path = document.querySelector(`#path${index + 1}`);
-//
-//             console.log(svgContainer)
-//             return connectElements(svgContainer.current, svg.current, path, start, end);
-//         });
-//     };
-//
-//     return (
-//         document.querySelector(selector) &&
-//         <Portal query={querySelector}>
-//             <div
-//                 id="react-connect-elements-container"
-//                 style={{zIndex: currentOverlay, position: 'absolute'}}
-//                 ref={svgContainer}
-//             >
-//                 <svg
-//                     width="0"
-//                     height="0"
-//                     ref={svg}
-//                 >
-//                     {elements.map((element, index) => (
-//                         <path
-//                             key={`${element.from}-${element.to}`}
-//                             id={`path${index + 1}`}
-//                             d="M0 0"
-//                             stroke={element.color || currentColor}
-//                             fill="none"
-//                             strokeWidth={`${currentStrokeWidth}px`}
-//                         />
-//                     ))}
-//                 </svg>
-//             </div>
-//         </Portal>
-//     );
-//
-// }
-//
-//
-// export default ReactConnectElements;
-import React, { PureComponent } from 'react';
+import React, {PureComponent} from 'react';
 import PropTypes from 'prop-types';
 import Portal from './portal';
-import { connectElements } from './utils';
+import {connectElements} from './utils';
 
 export default class ReactConnectElements extends PureComponent {
     static propTypes = {
@@ -86,6 +11,7 @@ export default class ReactConnectElements extends PureComponent {
         // strokeWidth: PropTypes.number,
         color: PropTypes.string,
         off: PropTypes.bool,
+        animations: PropTypes.object    ,
     };
 
     static defaultProps = {
@@ -96,47 +22,71 @@ export default class ReactConnectElements extends PureComponent {
 
     state = {
         querySelector: 'body',
+        animations: this.props.animations || [],
     };
 
     componentDidMount() {
+        console.log(this.props.animations, 'animations');
         this.checkSelector();
     }
+
     componentDidUpdate(prevProps, prevState, snapshot) {
         // if (prevProps.off !== this.props.off) {
-            this.checkSelector();
-            console.log('selector changed');
+
+        this.checkSelector();
         // }
     }
 
     checkSelector = () => {
         if (document.querySelector(this.props.selector)) {
-            this.setState({ querySelector: this.props.selector }, () =>
+            this.setState({querySelector: this.props.selector}, () =>
                 this.connectAll()
             );
         }
     };
 
     connectAll = () => {
-        const { elements } = this.props;
+        const {elements} = this.props;
 
         elements.map((element, index) => {
             const start = document.querySelector(element.from);
             const end = document.querySelector(element.to);
             const path = document.querySelector(`#path${index + 1}`);
-
-            return connectElements(this.svgContainer, this.svg, path, start, end);
+            // console.log(this.props.animations, 'before draw path');
+            return connectElements(this.svgContainer, this.svg, path, start, end, this.props.animations,index);
         });
     };
 
+    getProgress(index) {
+        console.log(this.props.animations, index, 'bla');
+        console.log(this.state.animations)
+        //
+        // const values =     Object.values(this.props.animations)
+
+        // console.log(values)
+        // if(this.props.animations[index]){
+        //     console.log(this.props.animations[index].progress, 'progress');
+        //     return this.props.animations[index].progress;
+        // }
+        console.log(this.state.animations.find(i => i.index = index), 'progress');
+
+        // //
+        //  console.log(this.props.animations.filter(i=>i.index === index), "this");
+        const el=  this.state.animations.filter(i => i.index === index )
+        //  console.log(el[0], 'el');
+         return el[0] ? el[0].progress*100 : 0
+        // return 200;
+    }
+
     render() {
-        const { elements, overlay, strokeWidth, color } = this.props;
+        const {elements, overlay, strokeWidth, color} = this.props;
 
         return (
             this.state.querySelector && (
                 <Portal query={this.state.querySelector}>
                     <div
                         id="react-connect-elements-container"
-                        style={{ zIndex: overlay, position: 'absolute' }}
+                        style={{zIndex: overlay, position: 'absolute'}}
                         ref={svg => {
                             this.svgContainer = svg;
                         }}
@@ -155,6 +105,7 @@ export default class ReactConnectElements extends PureComponent {
                                     d="M0 0"
                                     stroke={element.color || color}
                                     fill="none"
+
                                     strokeWidth={`${strokeWidth}px`}
                                 />
                             ))}

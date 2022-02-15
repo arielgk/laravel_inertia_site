@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1920" height="774" viewBox="0 0 1920 774">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_103" data-name="Rectangle 103" width="1920" height="774" transform="translate(0 948)" fill="none" stroke="#707070" stroke-width="1"/>
+    </clipPath>
+    <radialGradient id="radial-gradient" cx="0.5" cy="1.263" r="0.671" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#5a95e8"/>
+      <stop offset="1" stop-color="#191822"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient-2" cy="-0.263" r="0.671" xlink:href="#radial-gradient"/>
+  </defs>
+  <g id="DarkPlanet" transform="translate(0 -948)" clip-path="url(#clip-path)">
+    <rect id="Rectangle_82" data-name="Rectangle 82" width="1920" height="339" transform="translate(0 948)" opacity="0.4" fill="url(#radial-gradient)"/>
+    <rect id="Rectangle_102" data-name="Rectangle 102" width="1920" height="944" transform="translate(0 1287)" opacity="0.4" fill="url(#radial-gradient-2)"/>
+    <path id="Path_36" data-name="Path 36" d="M999.478,0c552,0,999.478,447.482,999.478,999.478S0,1551.474,0,999.478,447.482,0,999.478,0Z" transform="translate(-39.478 1000.141)" fill="#191822"/>
+  </g>
+</svg>
