@@ -5,12 +5,18 @@ import Parallax from "@/Plugins/Parallax";
 import RweInfosNok from "@/Components/Front/SVGS/RWE/RWE_infos_nok";
 import RweMiddleNok from "@/Components/Front/SVGS/RWE/RWE_middle_nok";
 import RweTopNok from "@/Components/Front/SVGS/RWE/RWE_top_nok";
+import Text from "@/Components/Front/Text";
 
 
-const ParallaxBAB = () => {
+const ParallaxBAB = ({textProps}) => {
 
     return (
         <div className={"parallax_ba_item nok"}>
+            <div className={"info-parallax-item"}>
+                <h1>
+                    <Text {...textProps} str={"health-ecosystem-with-data"}/>
+                </h1>
+            </div>
             <Parallax hoverOnly>
                 <RweInfosNok data-depth={.3}/>
                 <RweMiddleNok data-depth={0.2}/>

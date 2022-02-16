@@ -29,8 +29,11 @@
     "processing": "Procesamiento",
     "processing-text": "Aplicamos las mejores metodologías estadísticas para validar la información.",
     "real-word-evidence": "Real world evidence",
+    "real": "Real",
+    "world": "World",
+    "evidence": "Evidence",
     "real-word-evidence-text": "Generamos evidencia científica robusta alineada con estándares internacionales.",
-    "impact_part": "Impacto de la ",
+    "impact-part": "Impacto de la ",
     "rwe": "RWE",
     "in-the-health-ecosystem": "in the health ecosystem",
     "health-ecosystem-rwe-impact": "Impacto de la RWE en el ecosistema de salud",
@@ -38,7 +41,16 @@
     "the-power": "the power",
     "of-data": "of data",
     "hero-text": "Potenciamos el valor de sus datos transformándolos en evidencia científica.",
-    "hero-action": "Conoce más"
+    "hero-action": "Conoce más",
+    "services-data-generations": "Generaciones de datos",
+    "services-data-generations-text": "Diseñamos programas de registro que al ser analizados, permiten generar Evidencia del Mundo Real (RWE) de calidad.",
+    "services-data-analysis": "Análisis de datos disponibles",
+    "services-data-analysis-text": "Le ayudamos a recopilar esa evidencia científica relevante del ecosistema de salud y la transformamos en informes científico de alto impacto aplicando estadística moderna y de validación internacional.",
+    "services-database-analisys": "Análisis de base de datos",
+    "services-database-analisys-text": "Analizamos su base de datos y extraemos todo su potencial científico para la toma de decisiones en el ámbito de la salud.",
+    "health-ecosystem-with-data": "ECOSISTEMA DE SALUD CON DATOS",
+    "rwe-health-ecosystem": "ECOSISTEMA DE SALUD CON RWE"
+
 
 
 

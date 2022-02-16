@@ -49,26 +49,26 @@ export default function Header({textProps, locale, language, setLang}) {
                 <nav>
                     <ul>
                         <li>
-                            <a href="#what">
+                            <a href="#what-we-do">
 
                                 <Text {...textProps} str={"what-we-do"}/>
                             </a>
                         </li>
 
                         <li>
-                            <a href="#what">
+                            <a href="#impact">
 
                                 <Text {...textProps} str={"impact"}/>
                             </a>
                         </li>
                         <li>
-                            <a href="#what">
+                            <a href="#services">
 
                                 <Text {...textProps} str={"services"}/>
                             </a>
                         </li>
                         <li>
-                            <a href="#what">
+                            <a href="#team">
 
                                 <Text {...textProps} str={"team"}/>
                             </a>

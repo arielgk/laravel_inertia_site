@@ -34,7 +34,9 @@
         "parallax-js": "^3.1.0",
         "react-anime": "^4.1.1",
         "react-comparison-slider": "^1.1.0",
+        "react-reveal": "^1.2.2",
         "react-spring": "^9.4.2",
+        "react-visibility-sensor": "^5.1.1",
         "rive-react": "^0.0.31",
         "ziggy-js": "^1.4.3"
     }

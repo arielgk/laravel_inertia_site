@@ -5,7 +5,7 @@ import gsap from "gsap";
 import Line1 from "@/Components/Front/SVGS/Line1";
 import useNormalizedPosition from "@/Hooks/useNormalizedPosition";
 import {position} from "tailwindcss/lib/util/dataTypes";
-import Line2 from "@/Components/Front/SVGS/RWE/Line2";
+import Line2 from "@/Components/Front/SVGS/Line2";
 
 gsap.registerPlugin(ScrollTrigger, MotionPathPlugin);
 

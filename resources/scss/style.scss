@@ -6,7 +6,12 @@
 @import "components/header";
 @import "components/hero";
 @import "components/what-we-do";
-
+@import "components/services";
+@import "components/graph2";
+@import "components/graph3";
+@import "components/graph4";
+@import "components/graph5";
+@import "components/processing";
 html, body {
     width: 100%;
     height: 100%;
@@ -40,18 +45,18 @@ svg {
         //transition: stroke-dashoffset 1s linear;
     }
 }
-.graph2-container{
-    position: absolute;
-    top: 50%;
-    left: 0;
-    width: 100%;
-    display: flex;
-    justify-content: center;
-    z-index: -1;
-    .graph2{
-
-    }
-}
+//.graph2-container{
+//    position: absolute;
+//    top: 50%;
+//    left: 0;
+//    width: 100%;
+//    display: flex;
+//    justify-content: center;
+//    z-index: -1;
+//    .graph2{
+//
+//    }
+//}
 
 .hero {
     //position: relative;
@@ -145,10 +150,10 @@ svg {
 }
 
 .space {
-    height: 1100px;
+    height: 60rem;
 }
 .space2 {
-    height: 500px;
+    height: 31rem;
 }
 .active{
     //transform: translateX(40px);

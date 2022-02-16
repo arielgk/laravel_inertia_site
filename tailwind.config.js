@@ -31,12 +31,15 @@ module.exports = {
                 'bubble-gum': '#ff77e9',
                 'bermuda': '#78dcca',
                 //
-                'pink':'#F72585',
-                'darkpink':'#B5179E',
-                'darkpurple':'#480CA8',
-                'blue':'#4361EE',
-                'newwhite':'#DEDDE2',
-                'main':'#331083'
+                'pink': '#F72585',
+                'darkpink': '#B5179E',
+                'darkpurple': '#480CA8',
+                'blue': '#4361EE',
+                'newwhite': '#DEDDE2',
+                'main': '#331083',
+                "servicespurple": '#560BAD',
+                "serviceswhite": '#f8f8f8',
+                "serviceslightpurple": '#7209B7'
 
             },
             height: theme => ({
@@ -47,7 +50,7 @@ module.exports = {
                 "screen/4": "calc(100vh / 4)",
                 "screen/5": "calc(100vh / 5)",
             }),
-            padding: theme=>({
+            padding: theme => ({
                 "header": "10vh",
             })
 

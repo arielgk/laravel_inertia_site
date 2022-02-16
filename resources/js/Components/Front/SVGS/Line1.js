@@ -18,7 +18,7 @@ const Line1 = React.forwardRef((props, pathRef) => {
                 strokeDashoffset={props.normalizedPosition }
                 strokeDasharray={props.pathLength}
                 strokeWidth={2}
-                stroke="#fff"
+                stroke="#DEDDE2"
             />
         </svg>
     )

@@ -1,4 +1,4 @@
-#wdd {
+#what-we-do {
     position: relative;
     @apply h-screen/2 md:h-screen xl:pt-36;
 
@@ -11,7 +11,7 @@
         //left: 0;
         //width: 100%;
 
-        svg {
+        img {
             width: 100%;
         }
     }
@@ -65,9 +65,122 @@
         }
     }
 
+    .step-3-container {
+
+        @apply relative flex top-[3.5rem] xl:top-[3.6rem]  justify-center;
+
+
+    }
+
+    .real-world-evidence-container {
+        display: flex;
+        justify-content: space-between;
+
+        @apply xl:pt-[4.5rem] 2xl:pt-[4.5rem] relative;
+        .filler {
+            width: 45%;
+        }
+
+        .rwe-graph {
+            width: 5%;
+        }
+
+        .real-world-evidence-info {
+            width: 45%;
+            @apply relative top-[-5rem];
+
+            h1 {
+
+                span:nth-child(1) {
+                    @apply text-pink;
+                }
+
+                span:nth-child(2) {
+                    @apply text-darkpurple;
+                }
+
+                span:nth-child(3) {
+                    @apply text-newwhite;
+                }
+
+                @apply w-[14rem]  flex flex-wrap text-[4.375rem]  uppercase font-extralight pb-[1rem] leading-[5rem] ;
+
+
+            }
+            p{
+                @apply text-[1rem] font-light w-72;
+            }
+
+        }
+    }
+
+    .impact-header {
+        @apply flex flex-col items-center justify-center xl:pt-8 2xl:pt-8;
+        h1 {
+            @apply w-96 text-[1.8rem]  text-center uppercase font-normal pb-[1rem] leading-[1.85rem];
+            span {
+                @apply text-[1.8rem]  uppercase font-bold pb-[1rem] text-blue;
+
+            }
+        }
+    }
+
+    //    .processing-container {
+    //        @apply flex  ;
+    //
+    //
+    //        .processing{
+    //margin-left: 10%;
+    //    width: 50%;
+    //            aside {
+    //
+    //            }
+    //            main {
+    //
+    //
+    //                h1 {
+    //                    @apply pt-4 text-newwhite text-[1.25rem]   font-bold;
+    //
+    //                }
+    //
+    //                p {
+    //                    @apply w-72 font-light text-newwhite text-[1rem] ;
+    //                }
+    //            }
+    //        }
+    //    }
+
     .middle {
         @apply flex justify-center ;
+
+        &.processing {
+            padding-top: 11rem;
+
+            .available-data {
+
+
+                position: relative;
+
+                .step2-container {
+                    background: #191822;
+                    padding: 1rem;
+                    position: absolute;
+                    left: -5.5rem;
+                    top: 1.5rem;
+                }
+
+                h1 {
+                    @apply text-left;
+                }
+
+                p {
+
+                    @apply w-80 text-left;
+                }
+            }
+        }
     }
+
 
     .available-data, .data-generation {
         @apply mx-12;

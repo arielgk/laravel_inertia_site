@@ -24,7 +24,7 @@ header {
 
         nav {
             width: 50%;
-            //@apply hidden md:flex;
+            @apply hidden xl:block;
 
             ul {
                 display: flex;

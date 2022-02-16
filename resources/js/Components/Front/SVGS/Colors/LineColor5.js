@@ -1,26 +1,27 @@
 import * as React from "react"
 
-const Line2 = React.forwardRef((props, pathRef) => {
+const LineColor5 = React.forwardRef((props, pathRef) => {
         return (
             <svg
-                id={"line-2"}
                 width={2}
-                height={500}
+                height={44}
                 fill="none"
                 xmlns="http://www.w3.org/2000/svg"
+                viewBox={`0 0 2 44`}
+
+
             >
                 <path
+                    id={"line-color-5"}
+
                     ref={pathRef}
-                    className="line-2"
-                    d="m.5.998 1 500"
+                    d="M0 0V44H2V0H0Z" fill="#4361EE"
                     strokeDashoffset={props.normalizedPosition }
                     strokeDasharray={props.pathLength}
-                    strokeWidth={2}
-                    stroke="#fff"
                 />
             </svg>
         )
     }
 )
 
-export default Line2
+export default LineColor5

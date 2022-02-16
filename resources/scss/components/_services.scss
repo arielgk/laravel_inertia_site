@@ -1,0 +1,154 @@
+#services {
+    height: 100vh;
+.in-frame-inner{
+    position: relative;
+}
+    @apply pt-20 pb-20 relative ;
+    background-color: transparent;
+    overflow: hidden;
+
+    transition: 3s background-color;
+
+    &.active {
+
+        @apply bg-[#352EAC];
+        .services-container {
+            .service-card:nth-child(2) {
+                @apply bg-serviceswhite;
+                .services-header {
+                    h1 {
+                        @apply text-black;
+                    }
+                }
+
+                .services-content {
+                    p {
+                        @apply text-black;
+                    }
+
+                }
+            }
+        }
+
+
+    }
+
+    .services-header {
+
+
+        .dot-services {
+            @apply mt-20 relative left-[-0.25rem];
+
+            svg{
+                width: 0.7rem;
+                //@apply m
+
+            }
+
+
+        }
+
+        //@apply bg-[#352EAC];
+        h1 {
+            @apply text-[1.5rem] font-bold uppercase mb-8;
+
+        }
+
+        svg {
+
+
+        }
+    }
+
+
+    .services-container {
+        @apply flex content-center mt-8;
+
+        .service-card:nth-child(1) {
+
+            @apply bg-servicespurple xl:ml-0;
+
+        }
+
+        .service-card:nth-child(2) {
+            transition: 2s background-color;
+            //
+            @apply bg-[#3F37C9];
+            .services-content {
+                @apply text-newwhite;
+                transition: 2s color;
+
+            }
+
+            .services-header {
+                h1 {
+                    transition: 2s color;
+
+                    @apply text-newwhite;
+                }
+            }
+
+        }
+
+        .service-card:nth-child(3) {
+            @apply bg-serviceslightpurple xl:mr-0;
+
+
+        }
+
+        .service-card {
+
+            @apply p-8 pb-16 rounded-xl w-1/3 m-4;
+            .services-header {
+                .services-icon {
+
+                    svg {
+                        width: 3rem;
+                        height: 3rem;
+                    }
+                }
+
+                h1 {
+                    @apply text-[1.8rem] font-normal;
+
+                }
+            }
+
+            .services-content {
+                p {
+                    @apply text-[1.25rem] font-light;
+                }
+
+            }
+
+            .services-footer {
+
+            }
+        }
+    }
+}
+
+@-webkit-keyframes animation {
+    0% {
+        background-color: red;
+    }
+    50.0% {
+        background-color: #ff6666;
+    }
+    /* your chosen 'mid' color */
+    100.0% {
+        background-color: red;
+    }
+}
+
+@keyframes animation {
+    0% {
+        background-color: red;
+    }
+    50.0% {
+        background-color: #ff6666;
+    }
+    100.0% {
+        background-color: red;
+    }
+}

@@ -8,15 +8,20 @@ import RweFar from "@/Components/Front/SVGS/RWE/RWE_far";
 import RweInfos from "@/Components/Front/SVGS/RWE/RWE_infos";
 import RweEllipsis from "@/Components/Front/SVGS/RWE/RWE_ellipsis";
 import RWE_bg from "@/Components/Front/SVGS/RWE/RWE_bg";
+import Text from "@/Components/Front/Text";
 
 
-const ParallaxBA = () => {
+const ParallaxBA = ({textProps}) => {
 
 
     return (
 
         <div className={"parallax_ba_item"}>
-
+            <div className={"info-parallax-item"}>
+                <h1>
+                    <Text {...textProps} str={"rwe-health-ecosystem"}/>
+                </h1>
+            </div>
             <Parallax hoverOnly>
                 <RWE_bg data-depth={.7}/>
                 <RweEllipsis data-depth={.3}/>

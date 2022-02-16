@@ -1,3 +1,30 @@
 section.ba{
+    padding-top: 45rem;
     overflow: hidden;
+    .target-handler {
+        fontFamily: "MaterialIcons-Regular, Material Icons";
+
+        content: "\e5c5";
+    }
+    .parallax_ba_item {
+
+        &.nok{
+            .info-parallax-item {
+                left: 14rem;
+                h1{
+                    @apply font-light w-[9rem];
+                }
+            }
+        }
+        .info-parallax-item {
+            position: absolute;
+            top: 0rem;
+            left: 30rem;
+            h1{
+
+                @apply text-[1.5rem] w-[9rem] font-bold;
+            }
+
+        }
+    }
 }
