@@ -23,9 +23,23 @@ body{
     @apply xl:max-w-[1180px] 2xl:max-w-[1180px];
 }
 .down-arrow{
-    @apply fixed bottom-[1rem] right-[5rem] h-[4rem] w-[4rem] flex justify-center items-center rounded-full bg-main text-white p-1;
+    @apply fixed bottom-[1rem] right-[5rem] h-[4rem] w-[4rem] flex justify-center items-center rounded-full bg-main text-white p-1 z-20;
 
 
 
+
+}
+.dt-button{
+    @apply my-4 bg-newwhite w-[6.625rem] text-center  rounded-[1.25rem] px-[1rem] pt-[.2rem] pb-[.4rem] cursor-pointer;
+    span{
+        @apply text-[0.625rem] font-bold text-black;
+    }
+
+    &.pink{
+        @apply bg-[#B5179E];
+        span{
+            @apply text-newwhite;
+        }
+    }
 
 }

@@ -1,5 +1,4 @@
 import React, {useEffect} from 'react';
-import logo from '../../../../resources/assets/Logo@2x.png';
 import Text from "@/Components/Front/Text";
 import * as helpers from '@/Helpers';
 import axios from "axios";
@@ -49,6 +48,7 @@ export default function Header({textProps, locale, language, setLang, activeItem
     return (
         <header>
             <Menu textProps={textProps} active={active} open={menuOpen} setMenuOpen={setMenuOpen}/>
+
             <div className="in-frame">
                 <Link href={"/"}>
                     <div className="logo">
@@ -102,9 +102,6 @@ export default function Header({textProps, locale, language, setLang, activeItem
                     </ul>
 
                 </nav>
-
-
-                {/*<div onClick={handleLangChange}><Text {...textProps} str={'lang'}/></div>*/}
 
 
             </div>

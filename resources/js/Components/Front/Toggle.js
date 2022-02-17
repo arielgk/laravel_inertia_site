@@ -1,8 +1,6 @@
 import React, {useEffect, useMemo, useRef, useState} from 'react';
 import gsap from "gsap";
-import {TextPlugin} from 'gsap/TextPlugin'
 
-gsap.registerPlugin(TextPlugin)
 
 const Toggle = ({handleLangChange, lang}) => {
 

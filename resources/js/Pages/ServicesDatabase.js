@@ -13,6 +13,7 @@ import LineaData from "@/Components/Front/SVGS/LineaData";
 import LineaDb from "@/Components/Front/SVGS/LineaDb";
 import ChevronLeft from "@/Components/Front/SVGS/ChevronLeft";
 import ArrowBack from "@/Components/Front/SVGS/ArrowBack";
+import Header from "@/Components/Front/Header";
 
 export default function ServicesDataScience(props) {
 
@@ -26,6 +27,8 @@ export default function ServicesDataScience(props) {
 
     return (
         <AppLayout {...props}>
+            <Header textProps={textProps} locale={lang} language={props.language} setLang={setLang} activeItem={"services-database"}/>
+
             <section id="database" className={"services-page"}>
                 <div className={"back-arrow"}>
 
@@ -44,7 +47,9 @@ export default function ServicesDataScience(props) {
                             <LineaDb/>
                         </div>
                         <div className={"service-back-button"}>
-                            <ArrowBack/>
+                            <Link href={"/"}>
+                                <ArrowBack/>
+                            </Link>
                         </div>
                         <h1>
                             <span><Text {...textProps} str={"database-title-1"}/></span>
@@ -55,14 +60,16 @@ export default function ServicesDataScience(props) {
 
 
                             <p>
-                                <Text {...textProps} str={"database-text-1"}/>
+                                <Text {...textProps} str={"database-text-1"} html={true}/>
                             </p>
                             <p>
-                                <Text {...textProps} str={"database-text-2"}/>
+                                <Text {...textProps} str={"database-text-2"} html={true}/>
                             </p>
                         </div>
 
                     </div>
+
+
                     <div className={"database-services"}>
 
                         <article className={"services-link"}>

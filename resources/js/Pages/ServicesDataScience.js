@@ -5,18 +5,24 @@ import Text from "@/Components/Front/Text";
 import DataScience from "@/Components/Front/SVGS/Services/DataScience";
 import {Link} from "@inertiajs/inertia-react";
 import ChevronRight from "@/Components/Front/SVGS/ChevronRight";
+import LineaData2 from "@/Components/Front/SVGS/LineaData2";
+import ArrowBack from "@/Components/Front/SVGS/ArrowBack";
+import Masonry from "react-masonry-css";
+import Header from "@/Components/Front/Header";
+import Corner from "@/Components/Front/SVGS/Corner";
+import Gad from "@/Components/Front/PNGS/grad-registry.png";
 
 export default function ServicesDataScience(props) {
 
     const [lang, setLang] = useLang(props.locale);
 
     const [cards, setCards] = useState([
-        {id: 1},
-        {id: 2},
-        {id: 3},
-        {id: 4},
-        {id: 5},
-        {id: 6},
+        {id: 1, color:"#F72585"},
+        {id: 2, color:"#B5179E"},
+        {id: 3, color:"#7209B7"},
+        {id: 4, color:"#3F37C9"},
+        {id: 5 , color:"#4361EE"},
+        {id: 6, color:"#4895EF"},
 
 
     ])
@@ -27,42 +33,70 @@ export default function ServicesDataScience(props) {
 
     return (
         <AppLayout {...props}>
-            <section id="data-sicence" className={"services-page"}>>
+            <Header textProps={textProps} locale={lang} language={props.language} setLang={setLang} activeItem={"services-data-science"}/>
+
+            <section id="data-science" className={"services-page"}>
                 <div className={"back-arrow"}>
 
                 </div>
                 <div className="in-frame-inner">
-
+                    <div className={"section-gradient"}>
+                        <img src={Gad} alt=""/>
+                    </div>
                     <div className={"section-background"}>
 
                         <DataScience/>
                     </div>
 
                     <div className={"section-title"}>
-
+                        <div className={"service-icon"}>
+                            <LineaData2/>
+                        </div>
+                        <div className={"service-back-button"}>
+                            <Link href={"/"}>
+                                <ArrowBack/>
+                            </Link>
+                        </div>
                         <h1>
                             <span><Text {...textProps} str={"science-title-1"}/></span>
                             <span><Text {...textProps} str={"science-title-2"}/></span>
                         </h1>
                         <p>
-                            <Text {...textProps} str={"science-text"}/>
+                            <Text {...textProps} str={"science-text-1"}/>
+
+                        </p>
+                        <p>
+                            <Text {...textProps} str={"science-text-2"}/>
+                        </p>
+                        <p>
+                            <Text {...textProps} str={"science-text-3"}/>
+
                         </p>
 
                     </div>
 
                     <div className={"cards-container"}>
+                        <Masonry
+                            breakpointCols={3}
+                            className="my-masonry-grid"
+                            columnClassName="my-masonry-grid_column">
+                            {/* array of JSX items */}
 
                         {cards.map((i) => {
                             return (
                                 <article key={"card-" + i.id}>
-                                    <div className={"el-count"}>{i.id}</div>
+                                    <Corner color={i.color}/>
+                                    <div className={"el-count"}  ><span>
+                                       {i.id}
+                                    </span></div>
 
                                     <h1>
-                                        <Text {...textProps} str={"science-card-" + i.id + "-title"}/>
+                                        <Text {...textProps} str={"science-card-" + i.id + "-title"} />
 
                                     </h1>
                                     <p>
-                                        <Text {...textProps} str={"science-card-" + i.id + "-text"}/>
+
+                                        <Text {...textProps} str={"science-card-" + i.id + "-text"} html={true}/>
                                     </p>
 
                                 </article>
@@ -70,7 +104,7 @@ export default function ServicesDataScience(props) {
 
 
                         })}
-
+                        </Masonry>
                     </div>
 
                     <div className={"back-button"}>

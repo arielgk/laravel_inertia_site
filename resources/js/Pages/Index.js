@@ -37,7 +37,7 @@ import TeamUp from "@/Components/Front/SVGS/TeamUp";
 import TeamFlat from "@/Components/Front/SVGS/TeamFlat";
 import ColorBar from "@/Components/Front/SVGS/ColorBar";
 import ArrowDown from "@/Components/Front/SVGS/ArrowDown";
-
+import ScrollToTop from "react-scroll-to-top";
 
 export default function Index(props) {
 
@@ -58,12 +58,25 @@ export default function Index(props) {
     }
 
     return (<>
-        <div className={"down-arrow"}>
-            <span>
-                <ArrowDown />
+        <ScrollToTop smooth component={<ArrowDown/>} style={{
 
-            </span>
-        </div>
+            display: 'flex',
+            justifyContent: 'center',
+            alignItems: 'center',
+            background:"#331083",
+            borderRadius:'100%',
+            transform:"rotate(180deg)",
+            boxShadow:"0px 0px 0px #000",
+            width: "3.75rem",
+            height:"3.75rem",
+        }}/>
+
+        {/*<div className={"down-arrow"}>*/}
+        {/*    <span>*/}
+        {/*        <ArrowDown/>*/}
+
+        {/*    </span>*/}
+        {/*</div>*/}
         <Header textProps={textProps} locale={lang} language={props.language} setLang={setLang}
                 activeItem={activeItem}/>
         <section className="hero">
@@ -155,6 +168,16 @@ export default function Index(props) {
                         <p>
                             <Text {...textProps} str={"data-generation-text"}/>
                         </p>
+                        <Link href={"#"}>
+
+                            <div className={"dt-button pink"}>
+
+                            <span>
+                            <Text {...textProps} str={"ver-mas"}/>
+                            </span>
+                            </div>
+
+                        </Link>
                     </div>
                 </div>
 
@@ -367,7 +390,7 @@ export default function Index(props) {
         <section id={"publications"}>
             <div className={"in-frame-inner"}>
 
-                <h1><Text {...textProps} str={"publications"}/> </h1>
+                <h1><Text {...textProps} str={"publications"}/></h1>
                 <div className={"color-bar"}>
                     <Bar/>
 
@@ -402,6 +425,17 @@ export default function Index(props) {
                                             <div className="label"><Text {...textProps} str={"doi"}/>:</div>
                                             {i.doi} </div>)}
 
+
+                                    </div>
+                                    <div className={"publication-footer"}>
+                                        <br/>
+                                        <Link href={"#"}>
+                                            <div className={"dt-button "}>
+                                                 <span>
+                                                    <Text {...textProps} str={"ver-mas"}/>
+                                                 </span>
+                                            </div>
+                                        </Link>
 
                                     </div>
                                 </article>

@@ -34,7 +34,12 @@ html, body {
     @apply overflow-hidden;
 }
 
+svg{
+    position: relative;
+    //left: 50%;
+    transition  : stroke-dashoffset .3s linear;
 
+}
 .graph{
     display: flex;
     justify-content: center;
@@ -43,7 +48,7 @@ html, body {
     svg{
         position: relative;
         //left: 50%;
-        //transition  : stroke-dashoffset .3s linear;
+        transition  : stroke-dashoffset .3s linear;
 
     }
 }

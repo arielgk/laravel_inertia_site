@@ -20,7 +20,7 @@ const Menu = ({open, active, textProps, setMenuOpen}) => {
         {active: false, label: "menu-design-of-observational-protocols", link: "services-observational-protocols-design"},
 
     ]);
-
+    console.log(active)
     return (
 
         <div id={"menu"} className={open ? 'active' : ''}>
@@ -45,6 +45,7 @@ const Menu = ({open, active, textProps, setMenuOpen}) => {
                     return (
                         <div key={i.label} className={active === i.link ? "menu-item active" : 'menu-item'}>
                             <Link href={i.link}>
+
                                 <Text {...textProps} str={i.label}/>
                             </Link>
                         </div>

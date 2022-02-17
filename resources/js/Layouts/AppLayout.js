@@ -14,10 +14,7 @@ export default function AppLayout(props) {
 
     return (
        <div>
-           <Header textProps={textProps} locale={lang} language={props.language} setLang={setLang}/>
-           {lang}
                 {props.children}
-           {/*<Footer/>*/}
         </div>
     );
 }
