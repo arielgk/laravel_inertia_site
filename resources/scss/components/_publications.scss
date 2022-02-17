@@ -1,0 +1,52 @@
+#publications {
+
+    @apply md:h-screen pt-[8rem];
+    h1 {
+        @apply text-[1.5rem] text-newwhite font-bold mb-8;
+    }
+
+    .color-bar {
+        @apply w-[80px] h-[10px] mt-[.7rem] mb-[3rem];
+        svg {
+            @apply w-full;
+        }
+    }
+
+    .swiper {
+        //@apply overflow-initial;
+        overflow: initial;
+    }
+
+    .swiper-slide-active {
+        @apply bg-servicespurple;
+    }
+
+    .swiper-slide {
+        @apply w-[35.5rem] h-[30rem] p-[2.75rem] rounded-[0.625rem];
+
+    }
+
+    .publication {
+        //@apply  p-4;
+
+        .publication-header {
+            svg {
+                @apply w-[3rem] h-[3rem];
+            }
+
+            h1 {
+                @apply text-[1.875rem] leading-[1.85rem] h-[8.875rem]  mt-[2.75rem];
+            }
+        }
+
+        .publication-info {
+            @apply flex flex-row text-[0.875rem] leading-[1.25rem] font-light;
+            .label {
+                @apply font-bold mr-2;
+            }
+        }
+
+    }
+
+
+}

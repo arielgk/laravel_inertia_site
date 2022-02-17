@@ -1,0 +1,123 @@
+.services-page {
+
+    @apply md:pt-[11rem] pb-[11-rem] relative;
+    .service-icon {
+        @apply absolute top-[-3.5rem] left-0 ;
+        svg {
+            @apply w-[3rem] h-[3rem]
+        }
+
+    }
+    .service-back-button{
+        @apply absolute top-[-3.5rem] left-[-3.5rem] ;
+        svg {
+            @apply w-[3rem] h-[3rem]
+        }
+    }
+
+    .section-title {
+        @apply relative;
+        h1 {
+            @apply text-[4.063rem] uppercase font-extralight flex flex-col leading-[4rem];
+            span:nth-child(1) {
+                @apply text-[#480CA8];
+            }
+
+            span:nth-child(2), span:nth-child(3) {
+                @apply text-[#4361EE];
+            }
+        }
+
+        p {
+            @apply text-[1.375rem] text-newwhite;
+        }
+
+
+    }
+
+    .section-background {
+
+        @apply absolute top-[-10rem]  right-[3rem] w-full h-full flex justify-center items-center;
+    }
+}
+
+
+#database {
+    .section-gradient {
+        @apply absolute top-[-46rem]  right-[3rem] w-full h-full flex justify-center items-center z-[-1];
+        img {
+            @apply w-[1200px];
+        }
+    }
+
+    .section-title {
+
+
+        h1 {
+            @apply md:mb-[32rem] xl:mb-[35rem] 2xl:mb-[35rem] ;
+        }
+    }
+
+    .services-data-container {
+        @apply flex justify-between md:mb-[35rem] xl:mb-[35rem] 2xl:mb-[30rem];
+        p {
+            @apply w-[48%];
+        }
+    }
+
+    .database-services {
+        @apply flex justify-between ;
+        .services-link {
+            @apply w-[48%];
+        }
+    }
+}
+
+.back-button {
+    @apply text-white font-bold w-full py-10 flex justify-center items-center;
+    svg path {
+        fill: #F72585;
+    }
+
+    a {
+        @apply relative w-[72rem]  bg-[#282739] rounded-full text-center w-[10rem] px-[3rem] py-[.5rem];
+
+        svg {
+
+            @apply absolute top-[.2rem] left-[.5rem];
+            width: 34px !important;
+            height: 34px !important;
+
+        }
+    }
+
+
+}
+
+article.services-link {
+    .button {
+        @apply w-64 bg-[#fafafa]  inline py-[.5rem] px-[1.5rem] rounded-[1.5rem] text-[.65rem] text-main;
+    }
+
+    @apply p-[3rem] bg-[#101015] rounded-[.8rem] pb-[4rem];
+
+    .article-header {
+        h1 {
+            @apply text-[1.875rem] my-[1.5rem];
+        }
+
+        svg {
+            @apply w-[3rem] h-[3rem];
+        }
+    }
+
+    .article-content {
+        p {
+            @apply text-[1rem] text-newwhite font-light mb-[2rem];
+        }
+
+
+    }
+
+
+}

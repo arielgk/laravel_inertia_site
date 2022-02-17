@@ -1,0 +1,59 @@
+import React, {useState} from 'react'
+import AppLayout from '@/Layouts/AppLayout'
+import useLang from "@/Hooks/useLang";
+import Text from "@/Components/Front/Text";
+import DataScience from "@/Components/Front/SVGS/Services/DataScience";
+import {Link} from "@inertiajs/inertia-react";
+import ChevronRight from "@/Components/Front/SVGS/ChevronRight";
+
+export default function ServicesDataScience(props) {
+
+    const [lang, setLang] = useLang(props.locale);
+
+
+    const textProps = {
+        lang: lang, language: props.language,
+    };
+
+
+    return (
+        <AppLayout {...props}>
+            <section id="design" className={"services-page"}>
+                <div className={"back-arrow"}>
+
+                </div>
+                <div className="in-frame-inner">
+
+                    <div className={"section-background"}>
+
+                        <DataScience/>
+                    </div>
+
+                    <div className={"section-title"}>
+
+                        <h1>
+                            <span><Text {...textProps} str={"design-title-1"}/></span>
+                            <span><Text {...textProps} str={"design-title-2"}/></span>
+                            <span><Text {...textProps} str={"design-title-3"}/></span>
+                        </h1>
+                        <p>
+                            <Text {...textProps} str={"design-text"}/>
+                        </p>
+
+                    </div>
+
+
+                    <div className={"back-button"}>
+                        <Link href={"/"}>
+
+                            <button>
+                                <ChevronRight/> <Text {...textProps} str={"back"}/>
+                            </button>
+                        </Link>
+                    </div>
+                </div>
+            </section>
+        </AppLayout>
+
+    )
+}

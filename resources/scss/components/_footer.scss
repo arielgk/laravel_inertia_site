@@ -1,0 +1,39 @@
+section#footer {
+    @apply bg-[#282739] pt-[3rem] h-[25rem];
+
+    .footer-container {
+        @apply flex flex-wrap ;
+    }
+
+    .logo {
+        @apply md:w-[13.959rem];
+    }
+
+
+    .footer-info {
+        .color-bar{
+            @apply absolute top-[2.375rem] left-[-5.5rem];
+            svg{
+                transform: rotate(90deg);
+            }
+        }
+        @apply relative w-[30rem] ml-[11rem]  ;
+        .footer-block {
+            @apply mb-[2rem];
+        }
+
+        h3 {
+            @apply text-[0.75rem] font-bold uppercase;
+        }
+
+        p {
+            @apply text-[0.75rem] font-normal ;
+        }
+
+        h4{
+            @apply text-[0.75rem] font-normal uppercase;
+        }
+    }
+
+
+}

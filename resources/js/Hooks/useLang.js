@@ -6,7 +6,6 @@ const useLang = (locale) => {
     const [lang, setLang] = React.useState('');
 
     React.useEffect(() => {
-        console.log(locale)
         const lang = locale
         if (lang) {
             setLang(lang);
@@ -14,7 +13,7 @@ const useLang = (locale) => {
     }, []);
 
     const setLangToLocalStorage = (lang) => {
-        console.log(lang , 'lang')
+        console.error(2, lang)
         setLang(lang);
     };
 

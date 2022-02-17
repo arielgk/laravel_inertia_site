@@ -4,20 +4,16 @@
 
 
     .section-background {
-        @apply absolute top-0 left-0 w-full z-[-1] pt-64;
-        //z-index: -1;
-        //position: absolute;
-        //top: 0;
-        //left: 0;
-        //width: 100%;
+        @apply absolute top-0 left-0 w-full z-[-1] md:pt-[17.5rem] xl:pt-[17.5rem] 2xl:pt-[16.2rem];
+
 
         img {
-            width: 100%;
+            @apply w-full;
         }
     }
 
     .in-frame-inner {
-        //background: #2563eb;
+
         .dot {
             @apply p-4 flex items-center justify-center;
             span {
@@ -78,16 +74,16 @@
 
         @apply xl:pt-[4.5rem] 2xl:pt-[4.5rem] relative;
         .filler {
-            width: 45%;
+            @apply w-[45%];
         }
 
+
         .rwe-graph {
-            width: 5%;
+            @apply w-[5%];
         }
 
         .real-world-evidence-info {
-            width: 45%;
-            @apply relative top-[-5rem];
+            @apply w-[45%] relative top-[-5rem];
 
             h1 {
 
@@ -103,7 +99,7 @@
                     @apply text-newwhite;
                 }
 
-                @apply w-[14rem]  flex flex-wrap text-[4.375rem]  uppercase font-extralight pb-[1rem] leading-[5rem] ;
+                @apply w-[14rem]  flex flex-wrap text-[4.375rem]  uppercase font-extralight pb-[1rem] leading-[4.5rem] ;
 
 
             }
@@ -117,7 +113,7 @@
     .impact-header {
         @apply flex flex-col items-center justify-center xl:pt-8 2xl:pt-8;
         h1 {
-            @apply w-96 text-[1.8rem]  text-center uppercase font-normal pb-[1rem] leading-[1.85rem];
+            @apply w-96 text-[1.8rem] mt-[1rem] text-center uppercase font-normal pb-[1rem] leading-[1.85rem];
             span {
                 @apply text-[1.8rem]  uppercase font-bold pb-[1rem] text-blue;
 

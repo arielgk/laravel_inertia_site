@@ -1,6 +1,88 @@
-section.ba{
-    padding-top: 45rem;
-    overflow: hidden;
+section#impact{
+    @apply md:pt-[30rem]  xl:pt-[60rem]  2xl:pt-[47rem] overflow-hidden;
+
+    .container {
+        @apply w-full;
+    }
+    .elements {
+        @apply w-full;
+
+        //max-width: 500px;
+        box-sizing: border-box;
+        //padding: 20px;
+        margin: 0 auto;
+        border-radius: 10px;
+        background: #222;
+        position: relative;
+    }
+
+    .compare-compo{
+        position: absolute;
+        top:200px;
+        left: 0;
+        width: 100%;
+        //height: 100%;
+
+    }
+    .roe {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .element {
+        z-index: 11;
+        border-radius: 5px;
+    }
+    .element1 {
+        background: yellow;
+    }
+    .element2 {
+        background: orange;
+    }
+    .element3 {
+        background: yellow;
+    }
+    .element4 {
+        background: orange;
+    }
+
+    .element5 {
+        background: yellow;
+    }
+    .element6 {
+        background: orange;
+    }
+    .element7 {
+        background: yellow;
+    }
+    .element8 {
+        background: orange;
+    }
+
+    .space {
+        height: 60rem;
+    }
+    .space2 {
+        height: 31rem;
+    }
+    .parallax_ba_item{
+        display: flex;
+        justify-content: center;
+        position: relative;
+        //left:8rem;
+        background: #191822;
+        width: 100%;
+        svg{
+            @apply p-[2rem] w-full;
+            //width: 100%;
+        }
+    }
+
+    .parallax_ba_item.nok{
+        position: relative;
+        //left: -12rem;
+    }
+
     .target-handler {
         fontFamily: "MaterialIcons-Regular, Material Icons";
 

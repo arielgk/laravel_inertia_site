@@ -53,7 +53,6 @@ export const drawPath = (svg, path, startX, startY, endX, endY, animations, inde
 
             // animation is current index animation animate progress
             if (animations.index === index) {
-                console.log("is index " + index);
                 offset = Math.floor(length - (length * animations.progress))
 
             } else {
@@ -74,7 +73,6 @@ export const drawPath = (svg, path, startX, startY, endX, endY, animations, inde
 
             }
         } else {
-            console.log("no animation");
             offset = length;
         }
 

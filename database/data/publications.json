@@ -1,0 +1,562 @@
+[
+    {
+        "id": 213,
+        "date": "2021-05-19T09:28:11",
+        "date_gmt": "2021-05-19T09:28:11",
+        "guid": {
+            "rendered": "http:\/\/admin.trydatatherapy.com\/?post_type=publicaciones&#038;p=213"
+        },
+        "modified": "2021-05-19T09:28:11",
+        "modified_gmt": "2021-05-19T09:28:11",
+        "slug": "infeccion-previa-con-sars-cov-2-e-inmunogenicidad-post-vacunacion",
+        "status": "publish",
+        "type": "publicaciones",
+        "link": "https:\/\/admin.trydatatherapy.com\/publicaciones\/infeccion-previa-con-sars-cov-2-e-inmunogenicidad-post-vacunacion\/",
+        "title": {
+            "rendered": "Infecci\u00f3n previa con SARS-CoV-2 e inmunogenicidad post vacunaci\u00f3n"
+        },
+        "content": {
+            "rendered": "",
+            "protected": false
+        },
+        "featured_media": 0,
+        "template": "",
+        "acf": {
+            "highlight": false,
+            "url": ""
+        },
+        "_links": {
+            "self": [
+                {
+                    "href": "https:\/\/admin.trydatatherapy.com\/wp-json\/wp\/v2\/publicaciones\/213"
+                }
+            ],
+            "collection": [
+                {
+                    "href": "https:\/\/admin.trydatatherapy.com\/wp-json\/wp\/v2\/publicaciones"
+                }
+            ],
+            "about": [
+                {
+                    "href": "https:\/\/admin.trydatatherapy.com\/wp-json\/wp\/v2\/types\/publicaciones"
+                }
+            ],
+            "wp:attachment": [
+                {
+                    "href": "https:\/\/admin.trydatatherapy.com\/wp-json\/wp\/v2\/media?parent=213"
+                }
+            ],
+            "curies": [
+                {
+                    "name": "wp",
+                    "href": "https:\/\/api.w.org\/{rel}",
+                    "templated": true
+                }
+            ]
+        }
+    },
+    {
+        "id": 178,
+        "date": "2020-11-08T17:09:28",
+        "date_gmt": "2020-11-08T17:09:28",
+        "guid": {
+            "rendered": "http:\/\/admin.trydatatherapy.com\/?post_type=publicaciones&#038;p=178"
+        },
+        "modified": "2020-11-08T17:09:28",
+        "modified_gmt": "2020-11-08T17:09:28",
+        "slug": "economic-impact-of-multi-morbidity-in-community-acquired-pneumonia-experience-in-argentina",
+        "status": "publish",
+        "type": "publicaciones",
+        "link": "https:\/\/admin.trydatatherapy.com\/publicaciones\/economic-impact-of-multi-morbidity-in-community-acquired-pneumonia-experience-in-argentina\/",
+        "title": {
+            "rendered": "Economic impact of multi-morbidity in community-acquired pneumonia: experience in argentina"
+        },
+        "content": {
+            "rendered": "<p><b>Authors:<\/b>Giglio N; Micone P; Fernandez F; Peralta M.<\/p>\n<p><b>Journal: <\/b>Value in Health. 2016; 19(3):PA125.<\/p>\n<p><b>Year: <\/b>2016<\/p>\n<p><b>DOI<\/b>:https:\/\/doi.org\/10.1016\/j.jval.2016.03.1211<\/p>\n",
+            "protected": false
+        },
+        "featured_media": 0,
+        "template": "",
+        "acf": {
+            "highlight": false,
+            "url": ""
+        },
+        "_links": {
+            "self": [
+                {
+                    "href": "https:\/\/admin.trydatatherapy.com\/wp-json\/wp\/v2\/publicaciones\/178"
+                }
+            ],
+            "collection": [
+                {
+                    "href": "https:\/\/admin.trydatatherapy.com\/wp-json\/wp\/v2\/publicaciones"
+                }
+            ],
+            "about": [
+                {
+                    "href": "https:\/\/admin.trydatatherapy.com\/wp-json\/wp\/v2\/types\/publicaciones"
+                }
+            ],
+            "wp:attachment": [
+                {
+                    "href": "https:\/\/admin.trydatatherapy.com\/wp-json\/wp\/v2\/media?parent=178"
+                }
+            ],
+            "curies": [
+                {
+                    "name": "wp",
+                    "href": "https:\/\/api.w.org\/{rel}",
+                    "templated": true
+                }
+            ]
+        }
+    },
+    {
+        "id": 177,
+        "date": "2020-11-08T17:08:26",
+        "date_gmt": "2020-11-08T17:08:26",
+        "guid": {
+            "rendered": "http:\/\/admin.trydatatherapy.com\/?post_type=publicaciones&#038;p=177"
+        },
+        "modified": "2020-11-08T17:08:26",
+        "modified_gmt": "2020-11-08T17:08:26",
+        "slug": "comment-on-effect-of-different-mueller-hinton-agars-on-tigecycline-disc-diffusion-susceptibility-for-acinetobacter-spp",
+        "status": "publish",
+        "type": "publicaciones",
+        "link": "https:\/\/admin.trydatatherapy.com\/publicaciones\/comment-on-effect-of-different-mueller-hinton-agars-on-tigecycline-disc-diffusion-susceptibility-for-acinetobacter-spp\/",
+        "title": {
+            "rendered": "Comment on: Effect of different Mueller-Hinton agars on tigecycline disc diffusion susceptibility for Acinetobacter spp."
+        },
+        "content": {
+            "rendered": "<p><b>Authors:<\/b>Curcio, D; Fern\u00e1ndez, F<\/p>\n<p>AU\u00a0 &#8211; Fern\u00e1ndez F<\/p>\n<p><b>Journal: <\/b>J Antimicrob Chemother. 2008 Nov;62(5):1166-7.<\/p>\n<p><b>doi:<\/b> 10.1093\/jac\/dkn328.<\/p>\n",
+            "protected": false
+        },
+        "featured_media": 0,
+        "template": "",
+        "acf": {
+            "highlight": false,
+            "url": ""
+        },
+        "_links": {
+            "self": [
+                {
+                    "href": "https:\/\/admin.trydatatherapy.com\/wp-json\/wp\/v2\/publicaciones\/177"
+                }
+            ],
+            "collection": [
+                {
+                    "href": "https:\/\/admin.trydatatherapy.com\/wp-json\/wp\/v2\/publicaciones"
+                }
+            ],
+            "about": [
+                {
+                    "href": "https:\/\/admin.trydatatherapy.com\/wp-json\/wp\/v2\/types\/publicaciones"
+                }
+            ],
+            "wp:attachment": [
+                {
+                    "href": "https:\/\/admin.trydatatherapy.com\/wp-json\/wp\/v2\/media?parent=177"
+                }
+            ],
+            "curies": [
+                {
+                    "name": "wp",
+                    "href": "https:\/\/api.w.org\/{rel}",
+                    "templated": true
+                }
+            ]
+        }
+    },
+    {
+        "id": 176,
+        "date": "2020-11-08T17:07:00",
+        "date_gmt": "2020-11-08T17:07:00",
+        "guid": {
+            "rendered": "http:\/\/admin.trydatatherapy.com\/?post_type=publicaciones&#038;p=176"
+        },
+        "modified": "2020-11-08T17:07:00",
+        "modified_gmt": "2020-11-08T17:07:00",
+        "slug": "impact-of-the-infectious-disease-team-on-the-rationale-for-antibiotic-usage-an-expeditious-intervention-strategy-which-avoids-limiting-the-physicians-freedom",
+        "status": "publish",
+        "type": "publicaciones",
+        "link": "https:\/\/admin.trydatatherapy.com\/publicaciones\/impact-of-the-infectious-disease-team-on-the-rationale-for-antibiotic-usage-an-expeditious-intervention-strategy-which-avoids-limiting-the-physicians-freedom\/",
+        "title": {
+            "rendered": "Impact of the infectious disease team on the rationale for antibiotic usage: an  expeditious intervention strategy which avoids limiting the physician&#8217;s freedom"
+        },
+        "content": {
+            "rendered": "<p><b>Authors:<\/b>Jasovich A; Curcio D; Caso Nu\u00f1ez H; Fernandez F; Jetuchowitz V; Prieto S; Belloni C<\/p>\n<p><b>Journal:<\/b> Chemother. 2003 Aug;15(4):409-11.<\/p>\n<p><b>Year: <\/b>2003<\/p>\n<p><b>doi:<\/b> 10.1179\/joc.2003.15.4.409.<\/p>\n",
+            "protected": false
+        },
+        "featured_media": 0,
+        "template": "",
+        "acf": {
+            "highlight": false,
+            "url": ""
+        },
+        "_links": {
+            "self": [
+                {
+                    "href": "https:\/\/admin.trydatatherapy.com\/wp-json\/wp\/v2\/publicaciones\/176"
+                }
+            ],
+            "collection": [
+                {
+                    "href": "https:\/\/admin.trydatatherapy.com\/wp-json\/wp\/v2\/publicaciones"
+                }
+            ],
+            "about": [
+                {
+                    "href": "https:\/\/admin.trydatatherapy.com\/wp-json\/wp\/v2\/types\/publicaciones"
+                }
+            ],
+            "wp:attachment": [
+                {
+                    "href": "https:\/\/admin.trydatatherapy.com\/wp-json\/wp\/v2\/media?parent=176"
+                }
+            ],
+            "curies": [
+                {
+                    "name": "wp",
+                    "href": "https:\/\/api.w.org\/{rel}",
+                    "templated": true
+                }
+            ]
+        }
+    },
+    {
+        "id": 175,
+        "date": "2020-11-08T17:05:22",
+        "date_gmt": "2020-11-08T17:05:22",
+        "guid": {
+            "rendered": "http:\/\/admin.trydatatherapy.com\/?post_type=publicaciones&#038;p=175"
+        },
+        "modified": "2020-11-08T17:05:22",
+        "modified_gmt": "2020-11-08T17:05:22",
+        "slug": "viruses-and-atypical-bacteria-associated-with-asthma-exacerbations-in-hospitalized-children",
+        "status": "publish",
+        "type": "publicaciones",
+        "link": "https:\/\/admin.trydatatherapy.com\/publicaciones\/viruses-and-atypical-bacteria-associated-with-asthma-exacerbations-in-hospitalized-children\/",
+        "title": {
+            "rendered": "Viruses and atypical bacteria associated with asthma exacerbations in hospitalized children"
+        },
+        "content": {
+            "rendered": "<p><b>Authors:<\/b>Maffey AF; Barrero PR; Venialgo C; Fern\u00e1ndez F; Fuse VA; Saia M; Villalba A; Fermepin MR; Teper AM; Mistchenko AS<\/p>\n<p><b>Journal: <\/b>Pediatr Pulmonol. 2010 Jun;45(6):619-25. doi: 10.1002\/ppul.21236.<\/p>\n<p><b>Year: <\/b>2010<\/p>\n",
+            "protected": false
+        },
+        "featured_media": 0,
+        "template": "",
+        "acf": {
+            "highlight": false,
+            "url": ""
+        },
+        "_links": {
+            "self": [
+                {
+                    "href": "https:\/\/admin.trydatatherapy.com\/wp-json\/wp\/v2\/publicaciones\/175"
+                }
+            ],
+            "collection": [
+                {
+                    "href": "https:\/\/admin.trydatatherapy.com\/wp-json\/wp\/v2\/publicaciones"
+                }
+            ],
+            "about": [
+                {
+                    "href": "https:\/\/admin.trydatatherapy.com\/wp-json\/wp\/v2\/types\/publicaciones"
+                }
+            ],
+            "wp:attachment": [
+                {
+                    "href": "https:\/\/admin.trydatatherapy.com\/wp-json\/wp\/v2\/media?parent=175"
+                }
+            ],
+            "curies": [
+                {
+                    "name": "wp",
+                    "href": "https:\/\/api.w.org\/{rel}",
+                    "templated": true
+                }
+            ]
+        }
+    },
+    {
+        "id": 174,
+        "date": "2020-11-08T17:03:31",
+        "date_gmt": "2020-11-08T17:03:31",
+        "guid": {
+            "rendered": "http:\/\/admin.trydatatherapy.com\/?post_type=publicaciones&#038;p=174"
+        },
+        "modified": "2020-11-08T17:03:31",
+        "modified_gmt": "2020-11-08T17:03:31",
+        "slug": "tigecycline-disk-diffusion-breakpoints-of-acinetobacter-spp-a-clinical-point-of-view",
+        "status": "publish",
+        "type": "publicaciones",
+        "link": "https:\/\/admin.trydatatherapy.com\/publicaciones\/tigecycline-disk-diffusion-breakpoints-of-acinetobacter-spp-a-clinical-point-of-view\/",
+        "title": {
+            "rendered": "Tigecycline disk diffusion breakpoints of Acinetobacter spp.: a clinical point of view"
+        },
+        "content": {
+            "rendered": "<p><b>Authors:<\/b>Curcio D; Fern\u00e1ndez F; Jones RN; Ferraro MJ; Reller LB; Schreckenberger PC; Sader HS<\/p>\n<p><b>Journal: <\/b>J Clin Microbiol. 2007 Jun;45(6):2095; author reply 2095-6.<\/p>\n<p><b>Year:<\/b> 2007<\/p>\n<p><b>doi:<\/b> 10.1128\/JCM.00107-07.<\/p>\n",
+            "protected": false
+        },
+        "featured_media": 0,
+        "template": "",
+        "acf": {
+            "highlight": false,
+            "url": ""
+        },
+        "_links": {
+            "self": [
+                {
+                    "href": "https:\/\/admin.trydatatherapy.com\/wp-json\/wp\/v2\/publicaciones\/174"
+                }
+            ],
+            "collection": [
+                {
+                    "href": "https:\/\/admin.trydatatherapy.com\/wp-json\/wp\/v2\/publicaciones"
+                }
+            ],
+            "about": [
+                {
+                    "href": "https:\/\/admin.trydatatherapy.com\/wp-json\/wp\/v2\/types\/publicaciones"
+                }
+            ],
+            "wp:attachment": [
+                {
+                    "href": "https:\/\/admin.trydatatherapy.com\/wp-json\/wp\/v2\/media?parent=174"
+                }
+            ],
+            "curies": [
+                {
+                    "name": "wp",
+                    "href": "https:\/\/api.w.org\/{rel}",
+                    "templated": true
+                }
+            ]
+        }
+    },
+    {
+        "id": 173,
+        "date": "2020-11-08T17:01:07",
+        "date_gmt": "2020-11-08T17:01:07",
+        "guid": {
+            "rendered": "http:\/\/admin.trydatatherapy.com\/?post_type=publicaciones&#038;p=173"
+        },
+        "modified": "2020-11-08T17:01:43",
+        "modified_gmt": "2020-11-08T17:01:43",
+        "slug": "indications-of-a-new-antibiotic-in-clinical-practice-results-of-the-tigecycline-initial-use-registry",
+        "status": "publish",
+        "type": "publicaciones",
+        "link": "https:\/\/admin.trydatatherapy.com\/publicaciones\/indications-of-a-new-antibiotic-in-clinical-practice-results-of-the-tigecycline-initial-use-registry\/",
+        "title": {
+            "rendered": "Indications of a new antibiotic in clinical practice: results of the tigecycline initial use registry"
+        },
+        "content": {
+            "rendered": "<p><b>Authors:<\/b>Curcio D; Fern\u00e1ndez F; Can\u00e9 A; Barcelona L; Stamboulian D<\/p>\n<p><b>Journal: <\/b>Braz J Infect Dis. 2008 Jun;12(3):198-201.<\/p>\n<p><b>Year: <\/b>2008<\/p>\n<p><b>doi: <\/b>10.1590\/s1413-86702008000300007.<\/p>\n",
+            "protected": false
+        },
+        "featured_media": 0,
+        "template": "",
+        "acf": {
+            "highlight": false,
+            "url": ""
+        },
+        "_links": {
+            "self": [
+                {
+                    "href": "https:\/\/admin.trydatatherapy.com\/wp-json\/wp\/v2\/publicaciones\/173"
+                }
+            ],
+            "collection": [
+                {
+                    "href": "https:\/\/admin.trydatatherapy.com\/wp-json\/wp\/v2\/publicaciones"
+                }
+            ],
+            "about": [
+                {
+                    "href": "https:\/\/admin.trydatatherapy.com\/wp-json\/wp\/v2\/types\/publicaciones"
+                }
+            ],
+            "wp:attachment": [
+                {
+                    "href": "https:\/\/admin.trydatatherapy.com\/wp-json\/wp\/v2\/media?parent=173"
+                }
+            ],
+            "curies": [
+                {
+                    "name": "wp",
+                    "href": "https:\/\/api.w.org\/{rel}",
+                    "templated": true
+                }
+            ]
+        }
+    },
+    {
+        "id": 172,
+        "date": "2020-11-08T14:45:07",
+        "date_gmt": "2020-11-08T14:45:07",
+        "guid": {
+            "rendered": "http:\/\/admin.trydatatherapy.com\/?post_type=publicaciones&#038;p=172"
+        },
+        "modified": "2020-11-08T14:46:13",
+        "modified_gmt": "2020-11-08T14:46:13",
+        "slug": "tigecycline-use-in-critically-ill-older-patients-case-reports-and-critical-analysis",
+        "status": "publish",
+        "type": "publicaciones",
+        "link": "https:\/\/admin.trydatatherapy.com\/publicaciones\/tigecycline-use-in-critically-ill-older-patients-case-reports-and-critical-analysis\/",
+        "title": {
+            "rendered": "Tigecycline use in critically ill older patients: case reports and critical analysis."
+        },
+        "content": {
+            "rendered": "<p><b>Authors:<\/b>Curcio D; Fern\u00e1ndez F; Duret F<\/p>\n<p><b>Journal: <\/b>J Am Geriatr Soc. 2007 Feb;55(2):312-3.<\/p>\n<p><b>Year: <\/b>\u00a02007<\/p>\n<p><b>doi:<\/b> 10.1111\/j.1532-5415.2007.01056.x.<\/p>\n",
+            "protected": false
+        },
+        "featured_media": 0,
+        "template": "",
+        "acf": {
+            "highlight": false,
+            "url": ""
+        },
+        "_links": {
+            "self": [
+                {
+                    "href": "https:\/\/admin.trydatatherapy.com\/wp-json\/wp\/v2\/publicaciones\/172"
+                }
+            ],
+            "collection": [
+                {
+                    "href": "https:\/\/admin.trydatatherapy.com\/wp-json\/wp\/v2\/publicaciones"
+                }
+            ],
+            "about": [
+                {
+                    "href": "https:\/\/admin.trydatatherapy.com\/wp-json\/wp\/v2\/types\/publicaciones"
+                }
+            ],
+            "wp:attachment": [
+                {
+                    "href": "https:\/\/admin.trydatatherapy.com\/wp-json\/wp\/v2\/media?parent=172"
+                }
+            ],
+            "curies": [
+                {
+                    "name": "wp",
+                    "href": "https:\/\/api.w.org\/{rel}",
+                    "templated": true
+                }
+            ]
+        }
+    },
+    {
+        "id": 155,
+        "date": "2020-11-08T13:14:56",
+        "date_gmt": "2020-11-08T13:14:56",
+        "guid": {
+            "rendered": "http:\/\/admin.trydatatherapy.com\/?post_type=publicaciones&#038;p=155"
+        },
+        "modified": "2020-11-08T13:14:56",
+        "modified_gmt": "2020-11-08T13:14:56",
+        "slug": "what-is-the-best-denominator-with-which-to-measure-antibiotic-consumption",
+        "status": "publish",
+        "type": "publicaciones",
+        "link": "https:\/\/admin.trydatatherapy.com\/publicaciones\/what-is-the-best-denominator-with-which-to-measure-antibiotic-consumption\/",
+        "title": {
+            "rendered": "What is the best denominator with which to measure antibiotic consumption?"
+        },
+        "content": {
+            "rendered": "<p><b>Authors: <\/b>Curcio, D; Fern\u00e1ndez, F<\/p>\n<p><b>Journal: <\/b>Clin Microbiol Infect. 2006 Aug;12(8):701-4.<\/p>\n<p><b>Year: <\/b>2006<\/p>\n",
+            "protected": false
+        },
+        "featured_media": 0,
+        "template": "",
+        "acf": {
+            "highlight": false,
+            "url": ""
+        },
+        "_links": {
+            "self": [
+                {
+                    "href": "https:\/\/admin.trydatatherapy.com\/wp-json\/wp\/v2\/publicaciones\/155"
+                }
+            ],
+            "collection": [
+                {
+                    "href": "https:\/\/admin.trydatatherapy.com\/wp-json\/wp\/v2\/publicaciones"
+                }
+            ],
+            "about": [
+                {
+                    "href": "https:\/\/admin.trydatatherapy.com\/wp-json\/wp\/v2\/types\/publicaciones"
+                }
+            ],
+            "wp:attachment": [
+                {
+                    "href": "https:\/\/admin.trydatatherapy.com\/wp-json\/wp\/v2\/media?parent=155"
+                }
+            ],
+            "curies": [
+                {
+                    "name": "wp",
+                    "href": "https:\/\/api.w.org\/{rel}",
+                    "templated": true
+                }
+            ]
+        }
+    },
+    {
+        "id": 93,
+        "date": "2020-08-11T00:05:16",
+        "date_gmt": "2020-08-11T00:05:16",
+        "guid": {
+            "rendered": "http:\/\/admin.trydatatherapy.com\/?post_type=publicaciones&#038;p=93"
+        },
+        "modified": "2020-08-18T21:36:21",
+        "modified_gmt": "2020-08-18T21:36:21",
+        "slug": "clostridium-difficile-associated-diarrhea-in-developing-countries-a-systematic-review-and-meta-analysis",
+        "status": "publish",
+        "type": "publicaciones",
+        "link": "https:\/\/admin.trydatatherapy.com\/publicaciones\/clostridium-difficile-associated-diarrhea-in-developing-countries-a-systematic-review-and-meta-analysis\/",
+        "title": {
+            "rendered": "Clostridium difficile-associated Diarrhea in Developing Countries: A Systematic Review and Meta-Analysis."
+        },
+        "content": {
+            "rendered": "<p><strong>Authors:<\/strong> Curcio D; Can\u00e9 A; Fern\u00e1ndez FA; Correa J<br \/>\n<strong>Journal:<\/strong> Infect Dis Ther. 2019 Mar;8(1):87-103.<br \/>\n<strong>Year:<\/strong> 2019<br \/>\n<strong>doi:<\/strong> 10.1007\/s40121-019-0231-8.<\/p>\n",
+            "protected": false
+        },
+        "featured_media": 0,
+        "template": "",
+        "acf": {
+            "highlight": true,
+            "url": "https:\/\/pubmed.ncbi.nlm.nih.gov\/17302676"
+        },
+        "_links": {
+            "self": [
+                {
+                    "href": "https:\/\/admin.trydatatherapy.com\/wp-json\/wp\/v2\/publicaciones\/93"
+                }
+            ],
+            "collection": [
+                {
+                    "href": "https:\/\/admin.trydatatherapy.com\/wp-json\/wp\/v2\/publicaciones"
+                }
+            ],
+            "about": [
+                {
+                    "href": "https:\/\/admin.trydatatherapy.com\/wp-json\/wp\/v2\/types\/publicaciones"
+                }
+            ],
+            "wp:attachment": [
+                {
+                    "href": "https:\/\/admin.trydatatherapy.com\/wp-json\/wp\/v2\/media?parent=93"
+                }
+            ],
+            "curies": [
+                {
+                    "name": "wp",
+                    "href": "https:\/\/api.w.org\/{rel}",
+                    "templated": true
+                }
+            ]
+        }
+    }
+]

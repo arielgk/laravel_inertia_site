@@ -1,93 +1,45 @@
 import React from 'react';
 import logo from '../../../../resources/assets/Logo.png';
+import Text from "@/Components/Front/Text";
+import Bar from "@/Components/Front/SVGS/Bar";
 
 
-const Footer = () => {
+const Footer = ({textProps, locale}) => {
     return (
-        <section className={"footer"}>
-            <div className={"in-frame"}>
-                <div>
-                    <img src={logo} alt=""/>
-                </div>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-                <br/>
-            </div>
+        <section id={"footer"}>
+            <div className={"in-frame-inner"}>
+                <div className={"footer-container"}>
+                    <div className={"logo"}>
+                        <img src={logo} alt=""/>
+                    </div>
+                    <div className="footer-info">
+                        <div className="color-bar">
+                            <Bar/>
+                        </div>
+                        <div className="footer-block">
 
+                            <h3><Text {...textProps} str={"address"}/></h3>
+                            <p><Text {...textProps} str={"address_line_1"}/></p>
+                            <p><Text {...textProps} str={"address_line_2"}/></p>
+
+                        </div>
+                        <div className="footer-block">
+
+                            <h3><Text {...textProps} str={"phones"}/></h3>
+                            <p><Text {...textProps} str={"administrative"}/></p>
+                            <p><Text {...textProps} str={"tel"}/></p>
+
+                        </div>
+                        <div className="footer-block">
+                            <h3><Text {...textProps} str={"contact"}/></h3>
+                            <p><Text {...textProps} str={"email"}/></p>
+                        </div>
+
+                        <h4><Text {...textProps} str={'copyright'}/></h4>
+
+                    </div>
+                </div>
+            </div>
 
         </section>
     )

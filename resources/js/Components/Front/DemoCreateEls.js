@@ -23,7 +23,7 @@ const DemoCreateEls = ({textProps}) => {
 
     useEffect(() => {
         // console.log(animations, "animations in useEffect");
-        console.log(inc, "inc in useEffect");
+
         setOff(false);
         setTimeout(() => {
             setOff(true);
@@ -37,8 +37,8 @@ const DemoCreateEls = ({textProps}) => {
         const inframe = document.querySelectorAll(".roe");
 
         const width = inframe[0].offsetWidth;
-        console.log(width, "WIDTH");
-        setInc((width / 100 * value) )
+
+        setInc((width / 100 * value))
     }, [value])
 
     useEffect(() => {
@@ -71,7 +71,7 @@ const DemoCreateEls = ({textProps}) => {
                         start: "top center",
                         end: "bottom center",
                         onUpdate: self => {
-                           setAnimations({index: 1, progress: self.progress.toFixed(3), direction: self.direction})
+                            setAnimations({index: 1, progress: self.progress.toFixed(3), direction: self.direction})
 
 
                         },
@@ -130,7 +130,7 @@ const DemoCreateEls = ({textProps}) => {
                                     }}
                                     className="target-handler bg-white text-white h-20 w-20 rounded-full flex items-center justify-center"
                                 >
-                                  <ChevronRight/>
+                                    <ChevronRight/>
                                     <ChevronLeft/>
                                 </div>
                             );
@@ -140,41 +140,28 @@ const DemoCreateEls = ({textProps}) => {
                 </div>
                 <div className="roe">
 
-                    <div className="element element0"></div>
-                    <div
-                        className={toggle ? 'element element1' : 'element element1 '}
-                        // style={{transform: 'translateX(' + (inc * 1.5) + 'px)'}}
-                    >
-
-                    </div>
-                    <div className="element element2"></div>
+                    <div className="element element0"/>
+                    <div className='element element1'/>
+                    <div className="element element2"/>
                 </div>
             </div>
-            <div className="space"></div>
+            <div className="space"/>
 
             <div className="elements">
-
-
                 <div className="roe">
-
                     <div
                         className="element element3"
                         style={{transform: 'translateX(' + inc + 'px)'}}
                     />
                 </div>
             </div>
-            <div className="space space2"></div>
+            <div className="space space2"/>
 
             <div className="elements">
                 <div className="roe">
-
-                    <div className="element element11"></div>
-
-
-
+                    <div className="element element11"/>
                 </div>
             </div>
-            {/*{off ? (*/}
             <ReactConnectElements
                 off={off}
                 selector=".elements"
@@ -190,9 +177,7 @@ const DemoCreateEls = ({textProps}) => {
                     {from: '.element3', to: '#circle-target'},
                 ]}
             />
-            {/*) : (*/}
-            {/*    ''*/}
-            {/*)}*/}
+
         </div>
     )
 }

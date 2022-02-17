@@ -1,15 +1,16 @@
-import React, {useEffect} from 'react';
+import React, {useEffect, useRef} from 'react';
 import {Link, Head} from '@inertiajs/inertia-react';
+import 'swiper/css';
+import Member1 from '@/Components/Front/PNGS/member-1.jpg';
+
 import Header from '@/Components/Front/Header';
 import useLang from '@/Hooks/useLang';
 import Text from '@/Components/Front/Text';
-import Graph5 from "@/Components/Front/Graph5";
+import Graph5 from "@/Components/Front/Graphs/Graph5";
 import Rive, {Alignment, Fit, Layout} from 'rive-react'
 import DemoCreateEls from "@/Components/Front/DemoCreateEls";
 import Ratio from "@/Plugins/Ratio";
-import ParallaxBA from "@/Components/Front/ParallaxBA";
-import Graph2 from "@/Components/Front/Graph2";
-import ASScroll from "@ashthornton/asscroll";
+import Graph2 from "@/Components/Front/Graphs/Graph2";
 import DarkPlanet from "@/Components/Front/PNGS/DarkPlanet.png";
 import Step1 from "@/Components/Front/SVGS/Step1";
 import Footer from "@/Components/Front/Footer";
@@ -22,16 +23,30 @@ import LineaDb from "@/Components/Front/SVGS/LineaDb";
 import LineaData from "@/Components/Front/SVGS/LineaData";
 import Circle from "@/Components/Front/SVGS/Circle";
 import Bar from "@/Components/Front/SVGS/Bar";
-import Reveal from "react-reveal/Reveal";
 import VisibilitySensor from 'react-visibility-sensor';
-import Graph3 from "@/Components/Graph3";
-import Graph4 from "@/Components/Front/Graph4";
-import GraphColor from "@/Components/Front/GraphColor";
-import GraphColor2 from "@/Components/Front/GraphColor2";
+import Graph3 from "@/Components/Front/Graphs/Graph3";
+import Graph4 from "@/Components/Front/Graphs/Graph4";
+import GraphColor from "@/Components/Front/Graphs/GraphColor";
+import * as PropTypes from "prop-types";
+import GliderComponent from 'react-glider-carousel';
+import {divide} from "lodash/math";
+import {Swiper, SwiperSlide} from "swiper/react";
+import LineaPublication from "@/Components/Front/SVGS/LineaPublication";
+import TeamDown from "@/Components/Front/SVGS/TeamDown";
+import TeamUp from "@/Components/Front/SVGS/TeamUp";
+import TeamFlat from "@/Components/Front/SVGS/TeamFlat";
+import ColorBar from "@/Components/Front/SVGS/ColorBar";
+import ArrowDown from "@/Components/Front/SVGS/ArrowDown";
+
 
 export default function Index(props) {
 
     const [lang, setLang] = useLang(props.locale);
+    const [activeItem, setActiveItem] = React.useState("");
+    const wwdRef = useRef(null);
+    const impactRef = useRef(null);
+    const servicesRef = useRef(null);
+    const teamRef = useRef(null);
 
 
     const textProps = {
@@ -40,11 +55,17 @@ export default function Index(props) {
 
 
     const onSectionActive = (isVisible) => {
-        console.log(isVisible)
     }
 
     return (<>
-        <Header textProps={textProps} locale={lang} language={props.language} setLang={setLang}/>
+        <div className={"down-arrow"}>
+            <span>
+                <ArrowDown />
+
+            </span>
+        </div>
+        <Header textProps={textProps} locale={lang} language={props.language} setLang={setLang}
+                activeItem={activeItem}/>
         <section className="hero">
             <Ratio ratio={1.29 / 1} className={"rive-container"} style={{display: "flex", alignItems: 'center'}}>
                 <Rive src="assets/hero-flow.riv"
@@ -56,7 +77,6 @@ export default function Index(props) {
 
                 <div className={"hero-content"}>
 
-                    {/*<Text {...textProps} str={"lang"}/>*/}
                     <h1 className="hero-title text-1"><Text {...textProps} str={"unleash"}/></h1>
                     <h1 className="hero-title text-2"><Text {...textProps} str={"the-power"}/></h1>
                     <h1 className="hero-title text-3"><Text {...textProps} str={"of-data"}/></h1>
@@ -68,7 +88,8 @@ export default function Index(props) {
                     </h3>
                     <div className="hero-action">
                         <Fade>
-                            <button className={"btn"} role={"button"}>
+
+                            <button className={"btn"} href="/testpage" role={"button"}>
                                 <Text {...textProps} str={"hero-action"}/></button>
                         </Fade>
 
@@ -83,7 +104,7 @@ export default function Index(props) {
             </div>
         </section>
 
-        <section id="what-we-do">
+        <section id="what-we-do" ref={wwdRef}>
 
 
             <div className={"graph4-container"}>
@@ -200,7 +221,7 @@ export default function Index(props) {
                         </div>
 
                     </div>
-                    <div class={"impact-header"}>
+                    <div className={"impact-header"}>
                         <h1><Text {...textProps} str={"impact-part"}/> <span><Text {...textProps} str={"rwe"}/>  </span>
                             <Text {...textProps} str={"in-the-health-ecosystem"}/>
                         </h1>
@@ -208,13 +229,11 @@ export default function Index(props) {
                 </section>
 
 
-
             </div>
         </section>
 
 
-
-        <section id="impact" className={"ba"}>
+        <section id="impact" className={"ba"} ref={impactRef}>
             <div className={"in-frame-inner"}>
 
                 <DemoCreateEls textProps={textProps}/>
@@ -222,10 +241,10 @@ export default function Index(props) {
 
         </section>
 
-        <VisibilitySensor partialVisibility={true}>
+        <VisibilitySensor partialVisibility={true} offset={{top: 500}}>
             {({isVisible}) =>
 
-                <section id={"services"} className={isVisible ? "active " : ""}>
+                <section id={"services"} className={isVisible ? "active " : ""} ref={servicesRef}>
 
                     <div className={'in-frame-inner'}>
                         <div className={"graph3-container"}>
@@ -255,7 +274,7 @@ export default function Index(props) {
 
                                 </div>
                                 <div className={"services-footer"}>
-                                    footer
+                                    {/*footer*/}
                                 </div>
 
 
@@ -274,7 +293,7 @@ export default function Index(props) {
 
                                 </div>
                                 <div className={"services-footer"}>
-                                    footer
+                                    {/*footer*/}
                                 </div>
 
 
@@ -294,7 +313,7 @@ export default function Index(props) {
 
                                 </div>
                                 <div className={"services-footer"}>
-                                    footer
+                                    {/*footer*/}
                                 </div>
 
 
@@ -302,27 +321,99 @@ export default function Index(props) {
                         </div>
 
 
-                        {/*<LineaGraph/>*/}
-                        {/*<LineaData/>*/}
-                        {/*<LineaDb/>*/}
                     </div>
                 </section>
             }
         </VisibilitySensor>
-        {/*<VisibilitySensor>*/}
-        {/*    {({isVisible}) =>*/}
+        <VisibilitySensor partialVisibility={true} offset={{top: 500}}>
+            {({isVisible}) =>
 
-        {/*        <section id="team">*/}
+                <section id="team" ref={teamRef} className={isVisible ? "active" : ""}>
 
-        {/*            <div className={'in-frame-inner'}>*/}
+                    <div className={'in-frame-inner'}>
 
-        {/*                team*/}
+                        <div className={"team-header"}>
+                            <h1><Text {...textProps} str={'team-title'}/></h1>
+                            <p><Text {...textProps} str={'team-text'}/></p>
+                        </div>
+
+                        <div className={"team-members"}>
+                            <div className={"background-arrows"}>
+
+                                <div className={isVisible ? "team-down active" : "team-down  "}>
+                                    <TeamFlat/>
+                                </div>
+                                <div className={isVisible ? "team-up active" : "team-up "}>
+                                    <TeamFlat/>
+                                </div>
+                            </div>
+                            <div className={"member"}>
+                                <figure>
+                                    <img src={Member1} alt={"member-1"}/>
+                                </figure>
+                                <div className={"member-info"}>
+                                    <p><Text {...textProps} str={'team-member-1-text'}/></p>
+
+                                    <h2><Text {...textProps} str={'team-member-1-name'}/></h2>
+                                    <h3><Text {...textProps} str={'team-member-1-position'}/></h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            }
+        </VisibilitySensor>
+
+        <section id={"publications"}>
+            <div className={"in-frame-inner"}>
+
+                <h1><Text {...textProps} str={"publications"}/> </h1>
+                <div className={"color-bar"}>
+                    <Bar/>
+
+                </div>
+                <Swiper
+                    spaceBetween={50}
+                    slidesPerView={"auto"}
+                    onSlideChange={() => console.log('slide change')}
+                    onSwiper={(swiper) => console.log(swiper)}
+                >
+                    {props.publications.map((i, index) => {
+                        return (
+                            <SwiperSlide key={"slide-publication-" + index}>
+                                <article className="publication">
+
+                                    <div className={"publication-header"}>
+                                        <LineaPublication/>
+
+                                        <h1>{i.title}</h1>
+                                    </div>
+                                    <div className={"publication-content"}>
+                                        {i.authors !== '' && (<div className={"publication-info"}>
+                                            <div className="label"><Text {...textProps} str={"authors"}/>:</div>
+                                            {i.authors} </div>)}
+                                        {i.journal !== '' && (<div className={"publication-info"}>
+                                            <div className="label"><Text {...textProps} str={"journal"}/>:</div>
+                                            {i.journal} </div>)}
+                                        {i.year !== '' && (<div className={"publication-info"}>
+                                            <div className="label"><Text {...textProps} str={"year"}/>:</div>
+                                            {i.year} </div>)}
+                                        {i.doi !== '' && (<div className={"publication-info"}>
+                                            <div className="label"><Text {...textProps} str={"doi"}/>:</div>
+                                            {i.doi} </div>)}
 
 
-        {/*            </div>*/}
-        {/*        </section>*/}
-        {/*    }*/}
-        {/*</VisibilitySensor>*/}
-        {/*<Footer/>*/}
+                                    </div>
+                                </article>
+
+                            </SwiperSlide>)
+                    })}
+                    <SwiperSlide key={"slide-publication-last"}></SwiperSlide>
+
+
+                </Swiper>
+            </div>
+        </section>
+        <Footer textProps={textProps}/>
     </>);
 }

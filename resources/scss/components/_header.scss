@@ -1,13 +1,6 @@
 header {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    //background: #2563eb;
-    @apply h-header;
-    display: flex;
-    align-items: center;
-    z-index: 10;
+
+    @apply fixed top-0 flex items-center z-20 left-0 w-full h-[14vh] bg-[#191822];
 
     .in-frame {
 
@@ -23,22 +16,19 @@ header {
         }
 
         nav {
-            width: 50%;
-            @apply hidden xl:block;
+            //width: 50%;
+            @apply md:w-[59%]  xl:w-[57%] 2xl:w-[40%] sm:hidden md:block;
 
             ul {
-                display: flex;
-                justify-content: space-between;
+                @apply flex justify-between;
             }
 
             li {
+                @apply  flex items-center;
 
-                display: flex;
-                align-items: center;
 
                 a {
-                    text-transform: uppercase;
-                    @apply text-[.75rem] uppercase font-bold;
+                    @apply text-[.75rem] uppercase font-bold uppercase;
 
                 }
             }

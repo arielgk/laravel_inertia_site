@@ -26,7 +26,6 @@ export default class ReactConnectElements extends PureComponent {
     };
 
     componentDidMount() {
-        console.log(this.props.animations, 'animations');
         this.checkSelector();
     }
 

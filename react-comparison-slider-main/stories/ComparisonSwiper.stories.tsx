@@ -40,9 +40,9 @@ export const DOMElements = () => {
           );
         }}
         itemOne={
-          <div className="bg-red-200 flex items-center justify-center text-2xl">
+          <div className="bg-red-200 flex items-center justify-center text-2xl h-[80em]">
             <div className="absolute top-4 left-4">👍</div>
-            Before
+            Beforef
           </div>
         }
         itemTwo={
@@ -51,7 +51,7 @@ export const DOMElements = () => {
             After
           </div>
         }
-        aspectRatio={16 / 9}
+        aspectRatio={1 / 1}
       />
     </div>
   );

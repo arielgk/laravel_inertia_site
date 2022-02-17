@@ -3,6 +3,8 @@
 namespace App\Http\Middleware;
 
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Auth;
+use Inertia\Inertia;
 use Inertia\Middleware;
 
 class HandleInertiaRequests extends Middleware
@@ -35,7 +37,8 @@ class HandleInertiaRequests extends Middleware
     {
 
 
-//        dd(app()->getLocale());
+
+
         return array_merge(parent::share($request), [
             'auth' => [
                 'user' => $request->user(),
@@ -48,6 +51,13 @@ class HandleInertiaRequests extends Middleware
                 return translations(
                     lang_path( app()->getLocale() .'.json')
                 );
+            },
+
+            'flash' => function () use ($request) {
+                return [
+                    'success' => $request->session()->get('success'),
+                    'error' => $request->session()->get('error'),
+                ];
             },
         ]);
     }

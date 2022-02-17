@@ -20,7 +20,6 @@ class SliderBnA extends PureComponent {
     }
 
     onChange_handler(cb) {
-        console.log(value);
 
         cb(this.state.width);
     }
@@ -54,7 +53,6 @@ class SliderBnA extends PureComponent {
 
         const {target: {name}} = e;
 
-        console.log('interal')
 
         this.setState({image_status: "failed to load", [`${name}_loaded`]: false, [`${name}_error`]: true});
 

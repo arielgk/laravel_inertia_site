@@ -1,6 +1,17 @@
-@tailwind base;
 
+@tailwind base;
 @tailwind components;
+
+
+html, body {
+    width: 100%;
+    height: 100%;
+    font-family: "Poppins", sans-serif!important;
+    font-size: 16px;
+}
+.font-sans{
+    font-family: "Poppins", sans-serif;
+}
 @import "layouts/base";
 @import "components/toggle";
 @import "components/header";
@@ -12,22 +23,18 @@
 @import "components/graph4";
 @import "components/graph5";
 @import "components/processing";
-html, body {
-    width: 100%;
-    height: 100%;
-    font-family: "Poppins", sans-serif!important;
-    font-size: 16px;
-}
-.font-sans{
-    font-family: "Poppins", sans-serif;
-}
-button{
-
-}
-.btn{
-
-}
+@import "components/menu";
+@import "components/glider";
 @import "components/ba";
+@import "components/publications";
+@import "components/team";
+@import "components/footer";
+@import "components/services-pages";
+#app{
+    @apply overflow-hidden;
+}
+
+
 .graph{
     display: flex;
     justify-content: center;
@@ -45,119 +52,10 @@ svg {
         //transition: stroke-dashoffset 1s linear;
     }
 }
-//.graph2-container{
-//    position: absolute;
-//    top: 50%;
-//    left: 0;
-//    width: 100%;
-//    display: flex;
-//    justify-content: center;
-//    z-index: -1;
-//    .graph2{
-//
-//    }
-//}
 
-.hero {
-    //position: relative;
-}
-.rive-container{
-    position: absolute;
-    right: 0;
-    top:0;
-    width:52.4%;
-    height: 100%;
-    //height:700px;
 
-}
-.parallax_ba_item{
-    display: flex;
-    justify-content: center;
-    position: relative;
-    //left:8rem;
-    background: #191822;
-    width: 100%;
-    svg{
-        width: 100%;
-    }
-}
 
-.parallax_ba_item.nok{
-    position: relative;
-    //left: -12rem;
-}
 
-.container {
-    width: 100%;
-    //margin-bottom: 60rem;
-}
-.elements {
-    width: 100%;
-
-    //max-width: 500px;
-    box-sizing: border-box;
-    //padding: 20px;
-    margin: 0 auto;
-    border-radius: 10px;
-    background: #222;
-    position: relative;
-}
-
-.compare-compo{
-    position: absolute;
-    top:200px;
-    left: 0;
-    width: 100%;
-    //height: 100%;
-
-}
-.roe {
-    display: flex;
-    justify-content: space-between;
-}
-
-.element {
-    //background-color: #222;
-    z-index: 11;
-    border-radius: 5px;
-    //padding: 10px;
-}
-.element1 {
-    background: yellow;
-    //transform: translateX(10px);
-}
-.element2 {
-    background: orange;
-}
-.element3 {
-    background: yellow;
-}
-.element4 {
-    background: orange;
-}
-
-.element5 {
-    background: yellow;
-}
-.element6 {
-    background: orange;
-}
-.element7 {
-    background: yellow;
-}
-.element8 {
-    background: orange;
-}
-
-.space {
-    height: 60rem;
-}
-.space2 {
-    height: 31rem;
-}
-.active{
-    //transform: translateX(40px);
-}
 #rwe_line path {
     fill: none;
     //stroke: black;
@@ -184,5 +82,13 @@ svg {
 
     100% {
         stroke-dashoffset: -32;
+    }
+}
+input{
+    color:black!important;
+}
+.dashboard{
+    *{
+        color:black!important;
     }
 }

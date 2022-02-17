@@ -16,24 +16,23 @@ $border-size: 2px;
     cursor: pointer;
 
     .lang-labels {
-        position: absolute;
-        top: -$border-size;
-        left: -$border-size;
-        width: 4rem;
-        height: 2rem;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        z-index: 1;
+
+        @apply absolute top-[-0.125rem] left-[-0.125rem] w-[4rem] h-[2rem] flex justify-center items-center z-[1];
+        //position: absolute;
+        //top: -$border-size;
+        //left: -$border-size;
+        //width: 4rem;
+        //height: 2rem;
+        //display: flex;
+        //justify-content: center;
+        //align-items: center;
+        //z-index: 1;
 
         .lang-label {
-            width: 50%;
-            text-align: center;
-            font-size: 12px;
+            @apply w-[50%] text-center text-[0.688rem];
 
             &.active {
-                font-size: 12px;
-                font-weight: bold;
+                @apply text-[0.690rem] font-bold;
             }
         }
     }

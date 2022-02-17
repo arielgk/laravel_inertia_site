@@ -6,23 +6,24 @@ gsap.registerPlugin(TextPlugin)
 
 const Toggle = ({handleLangChange, lang}) => {
 
-
+    console.log("Toggle lang: ", lang);
     const [active, setActive] = useState(0);
     const el = useRef()
 
 
     const toggle = () => {
         setActive(active === 0 ? 1 : 0);
+        handleLangChange()
+
     }
 
     useEffect(() => {
-        if(lang=== 'es'){
             setActive(lang === 'es' ? 1 : 0);
-        }
 
-    },[])
+    },[lang])
+
+
     useEffect(() => {
-        handleLangChange()
         gsap.to(el.current, {
             x: active ? '2rem' : '-0rem',
             duration: 0.25,

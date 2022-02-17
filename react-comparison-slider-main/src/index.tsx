@@ -206,6 +206,7 @@ export const ComparisonSlider: FC<ComparisonSliderProps> = ({
               isFocused: focused,
             };
             return (
+
               <HandleCanvasWrap
                 {...params.props}
                 style={{

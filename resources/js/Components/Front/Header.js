@@ -1,24 +1,28 @@
-import React from 'react';
-import logo from '../../../../resources/assets/Logo.png';
+import React, {useEffect} from 'react';
+import logo from '../../../../resources/assets/Logo@2x.png';
 import Text from "@/Components/Front/Text";
 import * as helpers from '@/Helpers';
 import axios from "axios";
 import {Link} from "@inertiajs/inertia-react";
 import Toggle from "@/Components/Front/Toggle";
 import Hamburguer from "@/Components/Front/SVGS/hamburguer";
+import Menu from "@/Components/Front/Menu";
+import Logo from "@/Components/Front/SVGS/Logo";
 
-export default function Header({textProps, locale, language, setLang}) {
+export default function Header({textProps, locale, language, setLang, activeItem}) {
 
 
+    const [menuOpen, setMenuOpen] = React.useState(false);
+
+
+    const [active, setActive] = React.useState("services-database");
     const handleLangChange = () => {
-        console.log('click');
 
         const headers = new Headers({
             'Content-Type': 'x-www-form-urlencoded',
             'X-CSRF-TOKEN': helpers.getCookie("XSRF-TOKEN"),
         });
 
-        console.log(helpers.getCookie("XSRF-TOKEN"))
 
         var requestOptions = {
             method: "POST",
@@ -31,7 +35,7 @@ export default function Header({textProps, locale, language, setLang}) {
         axios(route('lang.switch', {lang: locale === 'en' ? 'es' : 'en'}), requestOptions)
             .then(result => {
                 console.log(result.data.success);
-
+                console.log(result.data.lang)
                 setLang(result.data.lang);
 
             }).catch((e) => {
@@ -39,52 +43,60 @@ export default function Header({textProps, locale, language, setLang}) {
         })
 
     };
-
+    useEffect(() => {
+        setActive(activeItem);
+    }, [activeItem])
     return (
         <header>
-
+            <Menu textProps={textProps} active={active} open={menuOpen} setMenuOpen={setMenuOpen}/>
             <div className="in-frame">
-
-                <div className="logo"><img src={logo} alt="logo"/></div>
+                <Link href={"/"}>
+                    <div className="logo">
+                        <Logo/>
+                        {/*<img src={logo} alt="logo"/>*/}
+                    </div>
+                </Link>
                 <nav>
                     <ul>
-                        <li>
-                            <a href="#what-we-do">
+                        <li className={activeItem === "wwd" ? " active item" : 'item'}>
+                            <Link href="/#what-we-do">
 
                                 <Text {...textProps} str={"what-we-do"}/>
-                            </a>
+                            </Link>
                         </li>
 
-                        <li>
-                            <a href="#impact">
+                        <li className={activeItem === "impact" ? " active item" : 'item'}>
+                            <Link href="/#impact">
 
                                 <Text {...textProps} str={"impact"}/>
-                            </a>
+                            </Link>
                         </li>
-                        <li>
-                            <a href="#services">
+                        <li className={activeItem === "services" ? " active item" : 'item'}>
+                            <Link href="/#services">
 
                                 <Text {...textProps} str={"services"}/>
-                            </a>
+                            </Link>
                         </li>
-                        <li>
-                            <a href="#team">
+                        <li className={activeItem === "team" ? " active item" : 'item'}>
+                            <Link href="/#team">
 
                                 <Text {...textProps} str={"team"}/>
-                            </a>
+                            </Link>
                         </li>
-                        <li>
-                            <a href="#what">
+                        <li className={activeItem === "publications" ? " active item" : 'item'}>
+                            <Link href="/#publications">
 
                                 <Text {...textProps} str={"publications"}/>
-                            </a>
+                            </Link>
                         </li>
                         <li>
-                            <Toggle handleLangChange={handleLangChange}/>
+                            <Toggle lang={locale}handleLangChange={handleLangChange}/>
 
                         </li>
                         <li>
-                         <Hamburguer />
+                            <Hamburguer onClick={() => {
+                                setMenuOpen(true)
+                            }}/>
 
                         </li>
                     </ul>

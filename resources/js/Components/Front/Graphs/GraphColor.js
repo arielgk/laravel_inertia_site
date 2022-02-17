@@ -27,7 +27,6 @@ const Graph = ({line}) => {
 
     useEffect(() => {
 
-        console.log(line, "line ")
         gsap.timeline({
             defaults: {duration: 1},
             scrollTrigger: {
