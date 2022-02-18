@@ -9,6 +9,9 @@ class ServicesController extends Controller
 {
     public function datascience(): \Inertia\Response
     {
+        Inertia::setRootview('app');
+
+
         return Inertia::render('ServicesDataScience', [
 
         ]);
@@ -16,6 +19,9 @@ class ServicesController extends Controller
 
     public function database(): \Inertia\Response
     {
+
+        Inertia::setRootview('app');
+
         return Inertia::render('ServicesDatabase', [
 
         ]);
@@ -23,6 +29,8 @@ class ServicesController extends Controller
 
     public function registry(): \Inertia\Response
     {
+        Inertia::setRootview('app');
+
         return Inertia::render('ServicesRegistry', [
 
         ]);
@@ -30,6 +38,8 @@ class ServicesController extends Controller
 
     public function revision(): \Inertia\Response
     {
+        Inertia::setRootview('app');
+
         return Inertia::render('ServicesRevision', [
 
         ]);
@@ -37,6 +47,8 @@ class ServicesController extends Controller
 
     public function meta(): \Inertia\Response
     {
+        Inertia::setRootview('app');
+
         return Inertia::render('ServicesMeta', [
 
         ]);
@@ -44,6 +56,8 @@ class ServicesController extends Controller
 
     public function design(): \Inertia\Response
     {
+        Inertia::setRootview('app');
+
         return Inertia::render('ServicesDesign', [
 
         ]);

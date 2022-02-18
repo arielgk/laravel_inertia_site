@@ -7,7 +7,7 @@ import Toggle from "@/Components/Front/Toggle";
 import Hamburguer from "@/Components/Front/SVGS/hamburguer";
 import Menu from "@/Components/Front/Menu";
 import Logo from "@/Components/Front/SVGS/Logo";
-
+import {Link as ScrollLink} from "react-scroll";
 export default function Header({textProps, locale, language, setLang, activeItem}) {
 
 
@@ -48,52 +48,104 @@ export default function Header({textProps, locale, language, setLang, activeItem
     return (
         <header>
             <Menu textProps={textProps} active={active} open={menuOpen} setMenuOpen={setMenuOpen}/>
+            <div className={"box"}/>
+
 
             <div className="in-frame">
-                <Link href={"/"}>
-                    <div className="logo">
+                {activeItem === "index" ?
+
+                    <ScrollLink activeClass="active" to="hero" spy smooth>
                         <Logo/>
-                        {/*<img src={logo} alt="logo"/>*/}
-                    </div>
-                </Link>
+
+                    </ScrollLink>
+                    :
+                    <Link href={"/"}>
+                        <div className="logo">
+                            <Logo/>
+                            {/*<img src={logo} alt="logo"/>*/}
+                        </div>
+                    </Link>
+                }
                 <nav>
                     <ul>
                         <li className={activeItem === "wwd" ? " active item" : 'item'}>
+
+                            {activeItem==="index" ?
+
+                            <ScrollLink activeClass="active" to="what-we-do" offset={-50} spy smooth>
+                                <Text {...textProps} str={"what-we-do"}/>
+
+                            </ScrollLink>
+                                :
                             <Link href="/#what-we-do">
 
                                 <Text {...textProps} str={"what-we-do"}/>
                             </Link>
+                            }
                         </li>
 
                         <li className={activeItem === "impact" ? " active item" : 'item'}>
-                            <Link href="/#impact">
+                            {activeItem === "index" ?
 
-                                <Text {...textProps} str={"impact"}/>
-                            </Link>
+                                <ScrollLink activeClass="active" to="impact" spy smooth>
+                                    <Text {...textProps} str={"impact"}/>
+
+                                </ScrollLink>
+                                :
+                                <Link href="/#impact">
+
+                                    <Text {...textProps} str={"impact"}/>
+                                </Link>
+                            }
                         </li>
                         <li className={activeItem === "services" ? " active item" : 'item'}>
-                            <Link href="/#services">
+                            {activeItem === "index" ?
 
-                                <Text {...textProps} str={"services"}/>
-                            </Link>
+                                <ScrollLink activeClass="active" to="services" offset={0}  spy  smooth>
+                                    <Text {...textProps} str={"services"}/>
+
+                                </ScrollLink>
+                                :
+                                <Link href="/#services">
+
+                                    <Text {...textProps} str={"services"}/>
+                                </Link>
+                            }
                         </li>
                         <li className={activeItem === "team" ? " active item" : 'item'}>
-                            <Link href="/#team">
+                            {activeItem === "index" ?
 
-                                <Text {...textProps} str={"team"}/>
-                            </Link>
+                                <ScrollLink activeClass="active" to="team" spy smooth>
+                                    <Text {...textProps} str={"team"}/>
+
+                                </ScrollLink>
+                                :
+                                <Link href="/#team">
+
+                                    <Text {...textProps} str={"team"}/>
+                                </Link>
+                            }
                         </li>
                         <li className={activeItem === "publications" ? " active item" : 'item'}>
-                            <Link href="/#publications">
+                            {activeItem === "index" ?
 
-                                <Text {...textProps} str={"publications"}/>
-                            </Link>
+                                <ScrollLink activeClass="active" to="publications" spy  smooth>
+                                    <Text {...textProps} str={"publications"}/>
+
+                                </ScrollLink>
+                                :
+                                <Link href="/#publications">
+
+                                    <Text {...textProps} str={"publications"}/>
+                                </Link>
+                            }
                         </li>
                         <li>
                             <Toggle lang={locale}handleLangChange={handleLangChange}/>
 
                         </li>
-                        <li>
+                        <li className={"hamb-container"}>
+                            <div className={"box"}/>
                             <Hamburguer onClick={() => {
                                 setMenuOpen(true)
                             }}/>

@@ -1,10 +1,10 @@
 #what-we-do {
     position: relative;
-    @apply h-screen/2 md:h-screen xl:pt-36;
+    @apply md:h-[100vh] xl:h-[85vh]  pt-[10vh] 2xl:h-[65vh];
 
 
     .section-background {
-        @apply absolute top-0 left-0 w-full z-[-1] md:pt-[8.5rem] xl:pt-[17.5rem] 2xl:pt-[16.2rem];
+        @apply absolute top-0 left-0 w-full z-[-1] pt-[28vh] ;
 
 
         img {
@@ -13,9 +13,10 @@
     }
 
     .in-frame-inner {
+        @apply relative;
 
         .dot {
-            @apply p-4 flex items-center justify-center;
+            @apply absolute top-[22vh] xl:top-[22vh] 2xl:top-[23vh] left-0 flex w-full items-center justify-center;
             span {
                 @apply w-4 h-4 bg-newwhite rounded-full;
 
@@ -24,186 +25,192 @@
         }
     }
 }
-    .what-we-do {
+
+.what-we-do {
+    h1 {
+        @apply text-pink text-[1.5rem]  uppercase font-bold pb-[1rem];
+        font-family: "Poppins", sans-serif;
+
+    }
+
+    p {
+        @apply text-newwhite text-[1rem] ;
+        font-family: "Poppins", sans-serif;
+        max-width: 24rem;
+
+
+    }
+}
+
+.rwd {
+    @apply pt-[10vh] xl:pt-[15vh] flex flex-col items-center justify-center;
+    h1 {
+        @apply text-[3.125rem]  uppercase font-extralight w-72 leading-[3rem] text-center;
+
+    }
+
+    p {
+        @apply pt-4 text-newwhite text-[1.25rem]  text-center font-light;
+        font-family: "Poppins", sans-serif;
+        max-width: 28rem;
+    }
+}
+
+.step-1-container {
+    @apply  pt-8 pb-6 flex justify-center;
+    svg {
+        width: 100%;
+    }
+}
+
+.step-3-container {
+
+    @apply relative flex top-[3.5rem] xl:top-[3.6rem]  justify-center;
+
+
+}
+
+.real-world-evidence-container {
+    display: flex;
+    justify-content: space-between;
+
+    @apply xl:pt-[4.5rem] 2xl:pt-[4.5rem] relative;
+    .filler {
+        @apply w-[45%];
+    }
+
+
+    .rwe-graph {
+        @apply w-[5%];
+        .graph {
+            @apply md:mt-[4rem] xl:mt-0;
+        }
+    }
+
+    .real-world-evidence-info {
+        @apply w-[45%] relative top-[-5rem];
+
         h1 {
-            @apply text-pink text-[1.5rem]  uppercase font-bold pb-[1rem];
-            font-family: "Poppins", sans-serif;
 
-        }
-
-        p {
-            @apply text-newwhite text-[1rem] ;
-            font-family: "Poppins", sans-serif;
-            max-width: 24rem;
-
-
-        }
-    }
-
-    .rwd {
-        @apply pt-8 flex flex-col items-center justify-center;
-        h1 {
-            @apply text-[3.125rem]  uppercase font-extralight w-72 leading-[3rem] text-center;
-
-        }
-
-        p {
-            @apply pt-4 text-newwhite text-[1.25rem]  text-center font-light;
-            font-family: "Poppins", sans-serif;
-            max-width: 28rem;
-        }
-    }
-
-    .step-1-container {
-        @apply pt-8 pb-6 flex justify-center;
-        svg {
-            width: 100%;
-        }
-    }
-
-    .step-3-container {
-
-        @apply relative flex top-[3.5rem] xl:top-[3.6rem]  justify-center;
-
-
-    }
-
-    .real-world-evidence-container {
-        display: flex;
-        justify-content: space-between;
-
-        @apply xl:pt-[4.5rem] 2xl:pt-[4.5rem] relative;
-        .filler {
-            @apply w-[45%];
-        }
-
-
-        .rwe-graph {
-            @apply w-[5%];
-            .graph{
-             @apply md:mt-[4rem] xl:mt-0;
+            span:nth-child(1) {
+                @apply text-pink;
             }
+
+            span:nth-child(2) {
+                @apply text-darkpurple;
+            }
+
+            span:nth-child(3) {
+                @apply text-newwhite;
+            }
+
+            @apply w-[14rem]  flex flex-wrap text-[4.375rem]  uppercase font-extralight pb-[1rem] leading-[4.5rem] ;
+
+
         }
 
-        .real-world-evidence-info {
-            @apply w-[45%] relative top-[-5rem];
+        p {
+            @apply text-[1rem] font-light w-72;
+        }
+
+    }
+}
+
+.impact-header {
+    @apply flex flex-col items-center justify-center xl:pt-8 2xl:pt-8;
+    h1 {
+        @apply w-96 text-[1.8rem] mt-[1rem] text-center uppercase font-normal pb-[1rem] leading-[1.85rem];
+        span {
+            @apply text-[1.8rem]  uppercase font-bold pb-[1rem] text-blue;
+
+        }
+    }
+}
+
+//    .processing-container {
+//        @apply flex  ;
+//
+//
+//        .processing{
+//margin-left: 10%;
+//    width: 50%;
+//            aside {
+//
+//            }
+//            main {
+//
+//
+//                h1 {
+//                    @apply pt-4 text-newwhite text-[1.25rem]   font-bold;
+//
+//                }
+//
+//                p {
+//                    @apply w-72 font-light text-newwhite text-[1rem] ;
+//                }
+//            }
+//        }
+//    }
+
+.middle {
+    @apply flex justify-center ;
+
+    &.processing {
+        @apply pt-[22vh]  2xl:pt-[16vh] ;
+
+
+        .available-data {
+
+
+            position: relative;
+
+            .step2-container {
+                background: #191822;
+                padding: 1rem;
+                position: absolute;
+                left: -5.5rem;
+                top: 1.5rem;
+            }
 
             h1 {
-
-                span:nth-child(1) {
-                    @apply text-pink;
-                }
-
-                span:nth-child(2) {
-                    @apply text-darkpurple;
-                }
-
-                span:nth-child(3) {
-                    @apply text-newwhite;
-                }
-
-                @apply w-[14rem]  flex flex-wrap text-[4.375rem]  uppercase font-extralight pb-[1rem] leading-[4.5rem] ;
-
-
-            }
-            p{
-                @apply text-[1rem] font-light w-72;
+                @apply text-left;
             }
 
-        }
-    }
+            p {
 
-    .impact-header {
-        @apply flex flex-col items-center justify-center xl:pt-8 2xl:pt-8;
-        h1 {
-            @apply w-96 text-[1.8rem] mt-[1rem] text-center uppercase font-normal pb-[1rem] leading-[1.85rem];
-            span {
-                @apply text-[1.8rem]  uppercase font-bold pb-[1rem] text-blue;
-
+                @apply w-80 text-left;
             }
         }
     }
-
-    //    .processing-container {
-    //        @apply flex  ;
-    //
-    //
-    //        .processing{
-    //margin-left: 10%;
-    //    width: 50%;
-    //            aside {
-    //
-    //            }
-    //            main {
-    //
-    //
-    //                h1 {
-    //                    @apply pt-4 text-newwhite text-[1.25rem]   font-bold;
-    //
-    //                }
-    //
-    //                p {
-    //                    @apply w-72 font-light text-newwhite text-[1rem] ;
-    //                }
-    //            }
-    //        }
-    //    }
-
-    .middle {
-        @apply flex justify-center ;
-
-        &.processing {
-            padding-top: 11rem;
-
-            .available-data {
+}
 
 
-                position: relative;
+.available-data, .data-generation {
+    @apply mx-12;
+    h1 {
+        @apply pt-4 text-newwhite text-[1.25rem]  text-center font-bold;
 
-                .step2-container {
-                    background: #191822;
-                    padding: 1rem;
-                    position: absolute;
-                    left: -5.5rem;
-                    top: 1.5rem;
-                }
-
-                h1 {
-                    @apply text-left;
-                }
-
-                p {
-
-                    @apply w-80 text-left;
-                }
-            }
-        }
     }
 
-
-    .available-data, .data-generation {
-        @apply mx-12;
-        h1 {
-            @apply pt-4 text-newwhite text-[1.25rem]  text-center font-bold;
-
-        }
-
-        p {
-            @apply w-72 font-light text-newwhite text-[1rem] ;
-        }
+    p {
+        @apply w-72 font-light text-newwhite text-[1rem] ;
     }
+}
 
-    .available-data {
-        h1, p {
+.available-data {
+    h1, p {
 
-            @apply text-right;
-        }
+        @apply text-right;
     }
+}
 
-    .data-generation {
-        h1, p {
+.data-generation {
+    h1, p {
 
-            @apply text-left;
-        }
+        @apply text-left;
     }
+}
 
+#processing{
+    @apply mt-[0vh] xl:mt-[0]  2xl:mt-[10vh] ;
+}

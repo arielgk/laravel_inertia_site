@@ -38,11 +38,12 @@ import TeamFlat from "@/Components/Front/SVGS/TeamFlat";
 import ColorBar from "@/Components/Front/SVGS/ColorBar";
 import ArrowDown from "@/Components/Front/SVGS/ArrowDown";
 import ScrollToTop from "react-scroll-to-top";
+import {Link as ScrollLink} from "react-scroll";
 
 export default function Index(props) {
 
     const [lang, setLang] = useLang(props.locale);
-    const [activeItem, setActiveItem] = React.useState("");
+    const [activeItem, setActiveItem] = React.useState("index");
     const wwdRef = useRef(null);
     const impactRef = useRef(null);
     const servicesRef = useRef(null);
@@ -78,7 +79,7 @@ export default function Index(props) {
         {/*    </span>*/}
         {/*</div>*/}
         <Header textProps={textProps} locale={lang} language={props.language} setLang={setLang}
-                activeItem={activeItem}/>
+                activeItem={'index'}/>
         <section className="hero">
             <Ratio ratio={1.29 / 1} className={"rive-container"} style={{display: "flex", alignItems: 'center'}}>
                 <Rive src="assets/hero-flow.riv"
@@ -101,9 +102,11 @@ export default function Index(props) {
                     </h3>
                     <div className="hero-action">
                         <Fade>
-
+                        <ScrollLink to={"what-we-do"} spy smooth>
                             <button className={"btn"} href="/testpage" role={"button"}>
                                 <Text {...textProps} str={"hero-action"}/></button>
+                        </ScrollLink>
+
                         </Fade>
 
 
@@ -153,36 +156,38 @@ export default function Index(props) {
                     </Zoom>
 
                 </div>
-                <div className={"middle"}>
+
+            </div>
+        </section>
+        <section id={"processing"}>
+
+            <div className={"middle"}>
 
 
-                    <div className={"available-data"}>
-                        <h1><Text {...textProps} str={"available-data"}/></h1>
-                        <p>
-                            <Text {...textProps} str={"available-data-text"}/>
-                        </p>
+                <div className={"available-data"}>
+                    <h1><Text {...textProps} str={"available-data"}/></h1>
+                    <p>
+                        <Text {...textProps} str={"available-data-text"}/>
+                    </p>
 
-                    </div>
-                    <div className={"data-generation"}>
-                        <h1><Text {...textProps} str={"data-generation"}/></h1>
-                        <p>
-                            <Text {...textProps} str={"data-generation-text"}/>
-                        </p>
-                        <Link href={"#"}>
+                </div>
+                <div className={"data-generation"}>
+                    <h1><Text {...textProps} str={"data-generation"}/></h1>
+                    <p>
+                        <Text {...textProps} str={"data-generation-text"}/>
+                    </p>
+                    <Link href={"services-registry-program-design"}>
 
-                            <div className={"dt-button pink"}>
+                        <div className={"dt-button pink"}>
 
                             <span>
                             <Text {...textProps} str={"ver-mas"}/>
                             </span>
-                            </div>
+                        </div>
 
-                        </Link>
-                    </div>
+                    </Link>
                 </div>
             </div>
-        </section>
-        <section id={"processing"}>
             <div className={"graph-container"}>
                 <Graph5/>
             </div>
@@ -405,8 +410,14 @@ export default function Index(props) {
 
                                     <div className={"publication-header"}>
                                         <LineaPublication/>
+                                        { lang==="es" ?
+                                            <h1>{i.title}</h1>
 
-                                        <h1>{i.title}</h1>
+                                            :
+
+                                            <h1>{i.title_en}</h1>
+                                        }
+
                                     </div>
                                     <div className={"publication-content"}>
                                         {i.authors !== '' && (<div className={"publication-info"}>
@@ -426,13 +437,15 @@ export default function Index(props) {
                                     </div>
                                     <div className={"publication-footer"}>
                                         <br/>
-                                        <Link href={"#"}>
+                                        {i.url !== "http://" && i.url !== "" ?
+                                        <Link target={"_blank"} href={i.url}>
                                             <div className={"dt-button "}>
                                                  <span>
                                                     <Text {...textProps} str={"ver-mas"}/>
                                                  </span>
                                             </div>
                                         </Link>
+                                            : <></>}
 
                                     </div>
                                 </article>

@@ -965,13 +965,32 @@ header {
   --tw-bg-opacity: 1;
   background-color: rgb(25 24 34 / var(--tw-bg-opacity));
 }
+header .hamb-container {
+  position: relative;
+}
+header .hamb-container .box {
+  position: absolute;
+  top: -5vh;
+  right: 0px;
+  height: 3px;
+  width: 100%;
+  --tw-bg-opacity: 1;
+  background-color: rgb(247 37 133 / var(--tw-bg-opacity));
+}
 header .in-frame {
   display: flex;
   flex-direction: row;
   justify-content: space-between;
 }
+header .in-frame a {
+  cursor: pointer;
+}
 header .in-frame .logo {
   width: 184px;
+  cursor: pointer;
+}
+header .in-frame .logo img {
+  cursor: pointer;
 }
 @media (min-width: 640px) {
 
@@ -1010,9 +1029,14 @@ header .in-frame nav li {
   align-items: center;
 }
 header .in-frame nav li a {
+  cursor: pointer;
   font-size: .75rem;
   font-weight: 700;
   text-transform: uppercase;
+}
+header .in-frame nav li a.active {
+  --tw-text-opacity: 1;
+  color: rgb(247 37 133 / var(--tw-text-opacity));
 }
 
 .container {
@@ -1070,13 +1094,13 @@ header .in-frame nav li a {
   position: absolute;
   right: 0px;
   top: 0px;
-  height: 100%;
+  height: 100vh;
   width: 52.4%;
 }
 @media (min-width: 768px) {
 
   .hero .hero-content {
-    padding-top: 7rem;
+    padding-top: 10rem;
   }
 }
 @media (min-width: 1366px) {
@@ -1093,10 +1117,10 @@ header .in-frame nav li a {
 }
 .hero .hero-content .hero-title {
   margin-bottom: 0px;
-  font-size: 4rem;
+  font-size: 5rem;
   font-weight: 200;
   text-transform: uppercase;
-  line-height: 4rem;
+  line-height: 5rem;
 }
 @media (min-width: 1366px) {
 
@@ -1143,6 +1167,7 @@ header .in-frame nav li a {
   margin-top: 2rem;
 }
 .hero .hero-content .hero-action button {
+  cursor: pointer;
   border-radius: 1.25rem;
   --tw-bg-opacity: 1;
   background-color: rgb(51 16 131 / var(--tw-bg-opacity));
@@ -1164,7 +1189,7 @@ header .in-frame nav li a {
 
 #what-we-do {
   position: relative;
-  height: 50vh;
+  padding-top: 10vh;
 }
 
 @media (min-width: 768px) {
@@ -1177,7 +1202,14 @@ header .in-frame nav li a {
 @media (min-width: 1366px) {
 
   #what-we-do {
-    padding-top: 9rem;
+    height: 85vh;
+  }
+}
+
+@media (min-width: 1800px) {
+
+  #what-we-do {
+    height: 65vh;
   }
 }
 #what-we-do .section-background {
@@ -1186,33 +1218,34 @@ header .in-frame nav li a {
   left: 0px;
   z-index: -1;
   width: 100%;
-}
-@media (min-width: 768px) {
-
-  #what-we-do .section-background {
-    padding-top: 8.5rem;
-  }
-}
-@media (min-width: 1366px) {
-
-  #what-we-do .section-background {
-    padding-top: 17.5rem;
-  }
-}
-@media (min-width: 1800px) {
-
-  #what-we-do .section-background {
-    padding-top: 16.2rem;
-  }
+  padding-top: 28vh;
 }
 #what-we-do .section-background img {
   width: 100%;
 }
+#what-we-do .in-frame-inner {
+  position: relative;
+}
 #what-we-do .in-frame-inner .dot {
+  position: absolute;
+  top: 22vh;
+  left: 0px;
   display: flex;
+  width: 100%;
   align-items: center;
   justify-content: center;
-  padding: 1rem;
+}
+@media (min-width: 1366px) {
+
+  #what-we-do .in-frame-inner .dot {
+    top: 22vh;
+  }
+}
+@media (min-width: 1800px) {
+
+  #what-we-do .in-frame-inner .dot {
+    top: 23vh;
+  }
 }
 #what-we-do .in-frame-inner .dot span {
   height: 1rem;
@@ -1244,7 +1277,14 @@ header .in-frame nav li a {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  padding-top: 2rem;
+  padding-top: 10vh;
+}
+
+@media (min-width: 1366px) {
+
+  .rwd {
+    padding-top: 15vh;
+  }
 }
 .rwd h1 {
   width: 18rem;
@@ -1403,7 +1443,13 @@ header .in-frame nav li a {
   justify-content: center;
 }
 .middle.processing {
-  padding-top: 11rem;
+  padding-top: 22vh;
+}
+@media (min-width: 1800px) {
+
+  .middle.processing {
+    padding-top: 16vh;
+  }
 }
 .middle.processing .available-data {
   position: relative;
@@ -1449,6 +1495,24 @@ header .in-frame nav li a {
 
 .data-generation h1, .data-generation p {
   text-align: left;
+}
+
+#processing {
+  margin-top: 0vh;
+}
+
+@media (min-width: 1366px) {
+
+  #processing {
+    margin-top: 0;
+  }
+}
+
+@media (min-width: 1800px) {
+
+  #processing {
+    margin-top: 10vh;
+  }
 }
 
 @media (min-width: 768px) {
@@ -1592,6 +1656,7 @@ header .in-frame nav li a {
 
 .graph4-container {
   position: absolute;
+  bottom: 67vh;
   left: 0px;
   z-index: 0;
   display: flex;
@@ -1599,29 +1664,23 @@ header .in-frame nav li a {
   justify-content: center;
 }
 
-@media (min-width: 768px) {
-
-  .graph4-container {
-    top: -48vh;
-  }
-}
-
 @media (min-width: 1366px) {
 
   .graph4-container {
-    top: -23vh;
+    bottom: 53vh;
   }
 }
 
 @media (min-width: 1800px) {
 
   .graph4-container {
-    top: -182px;
+    bottom: 32vh;
   }
 }
+
 .graph-container {
   position: absolute;
-  top: -94px;
+  top: 5vh;
   right: 0px;
   z-index: -1;
   width: 100%;

@@ -18,7 +18,6 @@ class PublicationsController extends Controller
     {
         Inertia::setRootview('dashboard');
 
-//        dd(123);
         return Inertia::render('Publications/Index', [
             'publications' => new PublicationCollection(
                 Publication::all()

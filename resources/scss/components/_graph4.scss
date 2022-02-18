@@ -1,20 +1,5 @@
 .graph4-container{
 
-    @apply absolute md:top-[-48vh] xl:top-[-23vh] 2xl:top-[-182px] left-0 w-full flex justify-center z-[0] ;
+    @apply absolute bottom-[67vh] xl:bottom-[53vh] 2xl:bottom-[32vh] left-0 w-full flex justify-center z-[0] ;
 
-
-
-    //position: absolute;
-    //top: -400px;
-    //left: 0;
-    //width: 100%;
-    //display: flex;
-    //justify-content: center;
-    //z-index: 0;
-    @media (min-width: 1366px) {
-        //top: -182px;
-    }
-    .graph4{
-
-    }
 }

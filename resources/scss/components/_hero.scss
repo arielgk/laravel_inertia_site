@@ -3,7 +3,7 @@
 .hero {
 
     .rive-container{
-        @apply absolute right-0 top-0 w-[52.4%] h-full;
+        @apply absolute right-0 top-0 w-[52.4%] h-[100vh];
         //position: absolute;
         //right: 0;
         //top:0;
@@ -16,9 +16,9 @@
     overflow: hidden;
 
     .hero-content {
-        @apply md:pt-[7rem] xl:pt-[10rem] 2xl:pt-[12rem];
+        @apply md:pt-[10rem] xl:pt-[10rem] 2xl:pt-[12rem];
         .hero-title {
-            @apply text-[4rem]  leading-[4rem] xl:text-[5.625rem] 2xl:text-[8.125rem] 2xl:leading-[8rem] uppercase mb-0 font-extralight xl:leading-[5rem];
+            @apply text-[5rem]  leading-[5rem] xl:text-[5.625rem] 2xl:text-[8.125rem] 2xl:leading-[8rem] uppercase mb-0 font-extralight xl:leading-[5rem];
             &.text-1{
                 @apply text-darkpink;
             }
@@ -40,7 +40,7 @@
             @apply mt-8;
             button {
 
-                @apply px-12 py-2 text-white bg-main hover:bg-main focus:bg-main rounded-[1.25rem];
+                @apply px-12 py-2 text-white bg-main hover:bg-main focus:bg-main rounded-[1.25rem] cursor-pointer;
 
 
             }

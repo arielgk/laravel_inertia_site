@@ -1,15 +1,25 @@
 header {
 
     @apply fixed top-0 flex items-center z-20 left-0 w-full h-[14vh] bg-[#191822];
+.hamb-container{
+    @apply relative;
+    .box{
+        @apply absolute top-[-5vh] right-0 w-full h-[3px] bg-pink;
+    }
+}
 
     .in-frame {
 
+        a {
+            @apply cursor-pointer;
+        }
 
         @apply flex flex-row justify-between;
         .logo {
             width: 184px;
-
+            @apply cursor-pointer;
             img {
+                @apply cursor-pointer;
             }
 
 
@@ -24,12 +34,14 @@ header {
             }
 
             li {
-                @apply  flex items-center;
+                @apply flex items-center;
 
 
                 a {
-                    @apply text-[.75rem] uppercase font-bold uppercase;
-
+                    @apply text-[.75rem] uppercase font-bold uppercase cursor-pointer;
+                    &.active {
+                        @apply text-pink ;
+                    }
                 }
             }
         }
