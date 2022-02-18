@@ -42,7 +42,7 @@
     "of-data": "of data",
     "hero-text": "Potenciamos el valor de sus datos transformándolos en evidencia científica.",
     "hero-action": "Conoce más",
-    "services-data-generation": "Generaciones de datos",
+    "services-data-generation": "Generación de datos",
     "services-data-generation-text": "Diseñamos programas de registro que al ser analizados, permiten generar Evidencia del Mundo Real (RWE) de calidad.",
     "services-data-analysis": "Análisis de datos disponibles",
     "services-data-analysis-text": "Le ayudamos a recopilar esa evidencia científica relevante del ecosistema de salud y la transformamos en informes científico de alto impacto aplicando estadística moderna y de validación internacional.",
@@ -56,10 +56,6 @@
     "menu-systematic-reviews": "Revisiones sistemáticas",
     "menu-meta-analysis": "Meta análisis",
     "menu-design-of-observational-protocols": "Diseño de protocolos observacionales",
-
-
-
-
     "database-title-1": "Análisis de base",
     "database-title-2": "de datos",
     "database-text-1": "El análisis de bases de datos, incluyendo el cada vez más utilizado análisis de Big Data, es el proceso de extracción de estos datos, la limpieza y normalización de los mismos, la fusión potencial con otros datos y el análisis posterior, cuyo el objetivo es brindar una herramienta efectiva para las necesidades del cliente. En <span class=\"dt-text\">Datatherapy®</span>, podemos analizar su base de datos utilizando algoritmos de procesamiento apropiados que mostrará de manera validada la relación entre los diversos campos.",
@@ -102,9 +98,6 @@
     "design-title-2": "PROTOCOLOS",
     "design-title-3": "OBSERVACIONALES",
     "design-text": "El equipo de estadísticos y escritores médicos (medical writers) de <span class=\"dt-text\">Datatherapy®</span> poseen una amplia experiencia en el desarrollo de protocolos observacionales (estudios de casos y controles, estudios de casos y controles anidados, estudios de cohortes, estudios transversales y estudios ecológicos, entre otros)<br/><br/> El servicio incluye el desarrollo completo del protocolo basado en las necesidades del investigador (antecedentes del estudio, [revisión completa de la literatura, justificación detallada y evaluación de viabilidad]; objetivos [criterios de valoración medibles, definición de objetivos primarios y secundarios]; diseño del estudio, métodos estadísticos para aplicar, estrategia de inscripción, diseño de formulario de informe de caso electrónico y análisis estadístico* (incluido el análisis intermedio basado en el requisito del investigador).",
-
-
-
     "back":"Volver",
     "team-title": "Team",
     "team-text": "Formamos un equipo con nuestros clientes en busca de la excelencia. Nos moviliza la comprensión de la interacción entre el contexto, las necesidades del proyecto y el propósito científico.",

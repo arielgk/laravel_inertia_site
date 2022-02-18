@@ -89,6 +89,8 @@ section#impact{
         content: "\e5c5";
     }
     .parallax_ba_item {
+        @apply pt-[5vh];
+
 
         &.nok{
             .info-parallax-item {
@@ -99,9 +101,17 @@ section#impact{
             }
         }
         .info-parallax-item {
-            position: absolute;
-            top: 0rem;
-            left: 30rem;
+            .bar-container{
+                @apply absolute top-[-8vh] left-[-2rem];
+                svg{
+                    @apply w-full;
+                    @apply h-full;
+                }
+            }
+            @apply absolute top-[5vh] left-[30rem];
+            //position: absolute;
+            //top: 0rem;
+            //left: 30rem;
             h1{
 
                 @apply text-[1.5rem] w-[9rem] font-bold;

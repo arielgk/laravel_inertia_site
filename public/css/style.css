@@ -652,6 +652,13 @@ body {
   }
 }
 
+@media (min-width: 2400px) {
+
+  .in-frame {
+    max-width: 2400px;
+  }
+}
+
 .in-frame {
   margin-left: auto;
   margin-right: auto;
@@ -724,6 +731,13 @@ section#impact .in-frame {
 
   .in-frame-inner {
     max-width: 1800px;
+  }
+}
+
+@media (min-width: 2400px) {
+
+  .in-frame-inner {
+    max-width: 2400px;
   }
 }
 
@@ -806,6 +820,13 @@ section#impact .in-frame-inner {
 
   .in-frame-nav {
     max-width: 1800px;
+  }
+}
+
+@media (min-width: 2400px) {
+
+  .in-frame-nav {
+    max-width: 2400px;
   }
 }
 
@@ -1077,6 +1098,13 @@ header .in-frame nav li a.active {
     max-width: 1800px;
   }
 }
+
+@media (min-width: 2400px) {
+
+  .container {
+    max-width: 2400px;
+  }
+}
 .hero {
   height: 50vh;
   padding-top: 10vh;
@@ -1167,6 +1195,7 @@ header .in-frame nav li a.active {
   margin-top: 2rem;
 }
 .hero .hero-content .hero-action button {
+  height: 100%;
   cursor: pointer;
   border-radius: 1.25rem;
   --tw-bg-opacity: 1;
@@ -1212,11 +1241,18 @@ header .in-frame nav li a.active {
     height: 65vh;
   }
 }
+
+@media (min-width: 2400px) {
+
+  #what-we-do {
+    height: 45vh;
+  }
+}
 #what-we-do .section-background {
   position: absolute;
   top: 0px;
   left: 0px;
-  z-index: -1;
+  z-index: -2;
   width: 100%;
   padding-top: 28vh;
 }
@@ -1658,7 +1694,7 @@ header .in-frame nav li a.active {
   position: absolute;
   bottom: 67vh;
   left: 0px;
-  z-index: 0;
+  z-index: -1;
   display: flex;
   width: 100%;
   justify-content: center;
@@ -1675,6 +1711,13 @@ header .in-frame nav li a.active {
 
   .graph4-container {
     bottom: 32vh;
+  }
+}
+
+@media (min-width: 2400px) {
+
+  .graph4-container {
+    bottom: 11vh;
   }
 }
 
@@ -2001,6 +2044,9 @@ section#impact .target-handler {
   fontFamily: "MaterialIcons-Regular, Material Icons";
   content: "\e5c5";
 }
+section#impact .parallax_ba_item {
+  padding-top: 5vh;
+}
 section#impact .parallax_ba_item.nok .info-parallax-item {
   left: 14rem;
 }
@@ -2010,8 +2056,17 @@ section#impact .parallax_ba_item.nok .info-parallax-item h1 {
 }
 section#impact .parallax_ba_item .info-parallax-item {
   position: absolute;
-  top: 0rem;
+  top: 5vh;
   left: 30rem;
+}
+section#impact .parallax_ba_item .info-parallax-item .bar-container {
+  position: absolute;
+  top: -8vh;
+  left: -2rem;
+}
+section#impact .parallax_ba_item .info-parallax-item .bar-container svg {
+  width: 100%;
+  height: 100%;
 }
 section#impact .parallax_ba_item .info-parallax-item h1 {
   width: 9rem;

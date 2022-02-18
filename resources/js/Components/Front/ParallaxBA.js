@@ -9,6 +9,7 @@ import RweInfos from "@/Components/Front/SVGS/RWE/RWE_infos";
 import RweEllipsis from "@/Components/Front/SVGS/RWE/RWE_ellipsis";
 import RWE_bg from "@/Components/Front/SVGS/RWE/RWE_bg";
 import Text from "@/Components/Front/Text";
+import Bar from "@/Components/Front/SVGS/Bar";
 
 
 const ParallaxBA = ({textProps}) => {
@@ -17,7 +18,12 @@ const ParallaxBA = ({textProps}) => {
     return (
 
         <div className={"parallax_ba_item"}>
+
             <div className={"info-parallax-item"}>
+                <div className="bar-container">
+
+                    <Bar/>
+                </div>
                 <h1>
                     <Text {...textProps} str={"rwe-health-ecosystem"}/>
                 </h1>

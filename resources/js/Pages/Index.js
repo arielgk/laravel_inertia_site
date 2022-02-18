@@ -27,15 +27,12 @@ import VisibilitySensor from 'react-visibility-sensor';
 import Graph3 from "@/Components/Front/Graphs/Graph3";
 import Graph4 from "@/Components/Front/Graphs/Graph4";
 import GraphColor from "@/Components/Front/Graphs/GraphColor";
-import * as PropTypes from "prop-types";
-import GliderComponent from 'react-glider-carousel';
-import {divide} from "lodash/math";
+
 import {Swiper, SwiperSlide} from "swiper/react";
 import LineaPublication from "@/Components/Front/SVGS/LineaPublication";
-import TeamDown from "@/Components/Front/SVGS/TeamDown";
-import TeamUp from "@/Components/Front/SVGS/TeamUp";
+
 import TeamFlat from "@/Components/Front/SVGS/TeamFlat";
-import ColorBar from "@/Components/Front/SVGS/ColorBar";
+
 import ArrowDown from "@/Components/Front/SVGS/ArrowDown";
 import ScrollToTop from "react-scroll-to-top";
 import {Link as ScrollLink} from "react-scroll";
@@ -55,10 +52,11 @@ export default function Index(props) {
     };
 
 
-    const onSectionActive = (isVisible) => {
-    }
 
     return (<>
+        {/*<Head>*/}
+        {/*    <title>Datatherapy</title>*/}
+        {/*</Head>*/}
         <ScrollToTop smooth component={<ArrowDown/>} style={{
 
             display: 'flex',

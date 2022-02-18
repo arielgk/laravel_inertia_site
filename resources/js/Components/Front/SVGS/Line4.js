@@ -17,6 +17,7 @@ const Line4 = React.forwardRef((props, pathRef) => {
                     strokeDasharray={props.pathLength}
                     strokeWidth={2}
                     stroke="#DEDDE2"
+                    fill={"#DEDDE2"}
                 />
             </svg>
         )
