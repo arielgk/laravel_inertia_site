@@ -1,6 +1,9 @@
 .graph2-container{
+
+    //@apply absolute md:top-[61%]  xl:top-[50%] left-0 w-full justify-center z-[-1];
+
     position: absolute;
-    top: 50%;
+    top: 50vh;
     left: 0;
     width: 100%;
     display: flex;

@@ -4,7 +4,7 @@
 
 
     .section-background {
-        @apply absolute top-0 left-0 w-full z-[-1] md:pt-[17.5rem] xl:pt-[17.5rem] 2xl:pt-[16.2rem];
+        @apply absolute top-0 left-0 w-full z-[-1] md:pt-[8.5rem] xl:pt-[17.5rem] 2xl:pt-[16.2rem];
 
 
         img {
@@ -23,7 +23,7 @@
             }
         }
     }
-
+}
     .what-we-do {
         h1 {
             @apply text-pink text-[1.5rem]  uppercase font-bold pb-[1rem];
@@ -80,6 +80,9 @@
 
         .rwe-graph {
             @apply w-[5%];
+            .graph{
+             @apply md:mt-[4rem] xl:mt-0;
+            }
         }
 
         .real-world-evidence-info {
@@ -203,4 +206,4 @@
             @apply text-left;
         }
     }
-}
+

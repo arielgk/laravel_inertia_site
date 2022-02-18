@@ -63,12 +63,12 @@ export default function Index(props) {
             display: 'flex',
             justifyContent: 'center',
             alignItems: 'center',
-            background:"#331083",
-            borderRadius:'100%',
-            transform:"rotate(180deg)",
-            boxShadow:"0px 0px 0px #000",
+            background: "#331083",
+            borderRadius: '100%',
+            transform: "rotate(180deg)",
+            boxShadow: "0px 0px 0px #000",
             width: "3.75rem",
-            height:"3.75rem",
+            height: "3.75rem",
         }}/>
 
         {/*<div className={"down-arrow"}>*/}
@@ -180,78 +180,75 @@ export default function Index(props) {
                         </Link>
                     </div>
                 </div>
+            </div>
+        </section>
+        <section id={"processing"}>
+            <div className={"graph-container"}>
+                <Graph5/>
+            </div>
 
-                <section id={"processing"}>
-                    <div className={"graph-container"}>
-                        <Graph5/>
-                    </div>
-
-                    <div className={"middle processing"}>
+            <div className={"middle processing"}>
 
 
-                        <div className={"available-data"}>
-                            <div className={"step2-container"}>
-                                <Zoom>
-                                    <Step2/>
-                                </Zoom>
-                            </div>
-                            <h1><Text {...textProps} str={"processing"}/></h1>
-                            <p>
-                                <Text {...textProps} str={"processing-text"}/>
-                            </p>
-
-                        </div>
-                        <div className={"data-generation"}>
-                            <h1></h1>
-                            <p>
-
-                            </p>
-                        </div>
-                    </div>
-                    <div className={"step-3-container"}>
+                <div className={"available-data"}>
+                    <div className={"step2-container"}>
                         <Zoom>
-                            <Step3/>
+                            <Step2/>
                         </Zoom>
-
                     </div>
-                    <div className={"real-world-evidence-container"}>
-                        <div className={"filler"}></div>
-                        <div className={"rwe-graph"}>
+                    <h1><Text {...textProps} str={"processing"}/></h1>
+                    <p>
+                        <Text {...textProps} str={"processing-text"}/>
+                    </p>
 
-                            <GraphColor line={2}/>
+                </div>
+                <div className={"data-generation"}>
+                    <h1></h1>
+                    <p>
 
-                        </div>
-                        <div className={"real-world-evidence-info"}
-                        >
+                    </p>
+                </div>
+            </div>
+            <div className={"step-3-container"}>
+                <Zoom>
+                    <Step3/>
+                </Zoom>
 
-                            <h1>
+            </div>
+            <div className={"real-world-evidence-container"}>
+                <div className={"filler"}></div>
+                <div className={"rwe-graph"}>
+
+                    <GraphColor line={2}/>
+
+                </div>
+                <div className={"real-world-evidence-info"}
+                >
+
+                    <h1>
                                 <span>
                                 <Text {...textProps} str={"real"}/>
                                 </span>
-                                <span>
+                        <span>
                                 <Text {...textProps} str={"world"}/>
                                 </span>
-                                <span>
+                        <span>
                                 <Text {...textProps} str={"evidence"}/>
                                 </span>
-                            </h1>
-                            <p>
-                                <Text {...textProps} str={"real-word-evidence-text"}/>
+                    </h1>
+                    <p>
+                        <Text {...textProps} str={"real-word-evidence-text"}/>
 
-                            </p>
-
-
-                        </div>
-
-                    </div>
-                    <div className={"impact-header"}>
-                        <h1><Text {...textProps} str={"impact-part"}/> <span><Text {...textProps} str={"rwe"}/>  </span>
-                            <Text {...textProps} str={"in-the-health-ecosystem"}/>
-                        </h1>
-                    </div>
-                </section>
+                    </p>
 
 
+                </div>
+
+            </div>
+            <div className={"impact-header"}>
+                <h1><Text {...textProps} str={"impact-part"}/> <span><Text {...textProps} str={"rwe"}/>  </span>
+                    <Text {...textProps} str={"in-the-health-ecosystem"}/>
+                </h1>
             </div>
         </section>
 

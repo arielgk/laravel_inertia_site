@@ -15,7 +15,7 @@ body{
 
 .in-frame-inner{
     @apply container mx-auto sm:px-6 md:px-0;
-    @apply xl:max-w-[1180px] 2xl:max-w-[1180px];
+    @apply md:max-w-[1180px] xl:max-w-[1180px] 2xl:max-w-[1180px];
 
 }
 .in-frame-nav{

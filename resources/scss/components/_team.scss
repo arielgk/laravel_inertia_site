@@ -4,7 +4,7 @@
     @apply pt-[8rem] relative md:h-screen;
     .background-arrows {
 
-        @apply absolute top-0 left-0 w-[100%] h-[100%] z-[0] xl:overflow-hidden ;
+        @apply absolute top-0 left-0 w-[100%] h-[100%] z-[0] overflow-hidden ;
         .team-up {
             @apply absolute;
             top: 50%;

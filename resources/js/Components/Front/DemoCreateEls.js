@@ -120,7 +120,7 @@ const DemoCreateEls = ({textProps}) => {
 
                         handleAfter={<div className=" w-1 bottom-0 h-full"/>}
                         handleBefore={<div className=" w-1 bottom-0 h-full"/>}
-                        aspectRatio={1 / 1}
+                        aspectRatio={1/ 1}
                         onlyHandleDraggable={true}
                         handle={(props) => {
                             return (
