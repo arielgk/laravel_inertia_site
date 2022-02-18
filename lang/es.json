@@ -118,5 +118,14 @@
     "address_line_2": "Calle Alameda, 22",
     "administrative:" : "Administrative",
     "tel": "Tel. (+34) 625 751 427",
-    "email":"contact@trydatatherapy.com"
+    "email":"contact@trydatatherapy.com",
+    "available-data-analysis": "ANÁLISIS DE DATOS DISPONIBLES",
+    "available-data-analysis-text": "El análisis de bases de datos, incluyendo el cada vez más utilizado análisis de Big Data, es el proceso de extracción de estos datos, la limpieza y normalización de los mismos, la fusión potencial con otros datos y el análisis posterior, cuyo el objetivo es brindar una herramienta efectiva para las necesidades del cliente.",
+    "data-generation-title-1": "GENERACIÓN",
+    "data-generation-title-2": "DE DATOS",
+    "data-generation-text-1": "Un registro de pacientes es un sistema organizado de datos que utiliza métodos de estudios observacionales para recoger uniformemente datos (clínicos, epidemiológicos, y otros) para evaluar resultados específicos para una población definida por una enfermedad particular, condición o exposición, con uno o más propósitos predeterminados científica, clínica o políticamente."
+    "data-generation-text-2": "El equipo de Datatherapy® es capaz de construir tal estructura de estudio, con la consecuente adaptación del sistema y su funcionalidad de acuerdo a las diferentes necesidades del cliente.",
+
+
+
 }
