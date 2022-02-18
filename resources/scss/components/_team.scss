@@ -1,7 +1,7 @@
 #team {
 
 
-    @apply pt-[8rem] relative md:h-screen;
+    @apply pt-[8rem] relative md:h-screen 3xl:h-[70vh];
     .background-arrows {
 
         @apply absolute top-0 left-0 w-[100%] h-[100%] z-[0] overflow-hidden ;

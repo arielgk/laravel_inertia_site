@@ -11,7 +11,7 @@
         //height: 100%;
 
     }
-    @apply h-screen/2 md:h-screen pt-header;
+    @apply h-screen/2 md:h-screen pt-header 3xl:h-[80vh];
 
     overflow: hidden;
 

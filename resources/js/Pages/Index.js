@@ -283,7 +283,8 @@ export default function Index(props) {
                         </div>
 
                         <div className={"services-container"}>
-                            <article className={"service-card"}>
+                            <Link href={"services-generation"}  className={"service-card"}>
+                            <article>
                                 <div className={"services-header"}>
                                     <div className={"services-icon"}>
                                         <LineaGraph/>
@@ -302,7 +303,9 @@ export default function Index(props) {
 
 
                             </article>
-                            <article className={"service-card"}>
+                            </Link>
+                            <Link href={"services-available"}  className={"service-card"}>
+                            <article className={""}>
                                 <div className={"services-header"}>
                                     <div className={"services-icon"}>
                                         <LineaData/>
@@ -321,8 +324,10 @@ export default function Index(props) {
 
 
                             </article>
+                            </Link>
+                            <Link href={"services-database"}  className={"service-card"}>
 
-                            <article className={"service-card"}>
+                            <article className={""}>
                                 <div className={"services-header"}>
                                     <div className={"services-icon"}>
                                         <LineaDb/>
@@ -341,6 +346,7 @@ export default function Index(props) {
 
 
                             </article>
+                            </Link>
                         </div>
 
 

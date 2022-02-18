@@ -54,13 +54,20 @@ class ServicesController extends Controller
         ]);
     }
 
-    public function design(): \Inertia\Response
+    public function generation(): \Inertia\Response
     {
         Inertia::setRootview('app');
 
-        return Inertia::render('ServicesDesign', [
+        return Inertia::render('ServicesGeneration', [
 
         ]);
     }
+    public function available(): \Inertia\Response
+    {
+        Inertia::setRootview('app');
 
+        return Inertia::render('ServicesAvailable', [
+
+        ]);
+    }
 }

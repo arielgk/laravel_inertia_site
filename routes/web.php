@@ -25,6 +25,8 @@ Route::group(['middleware' => 'web'], function () {
     Route::get('/services-systematic-reviews', [ServicesController::class, 'revision']);
     Route::get('/services-meta-analysis', [ServicesController::class, 'meta']);
     Route::get('/services-database', [ServicesController::class, 'database']);
+    Route::get('/services-available', [ServicesController::class, 'available']);
+    Route::get('/services-generation', [ServicesController::class, 'generation']);
 });
 //Route::get('/dashboard', function () {
 //    return Inertia::render('Publications/Index');

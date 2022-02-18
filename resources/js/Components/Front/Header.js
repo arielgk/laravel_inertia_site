@@ -59,7 +59,7 @@ export default function Header({textProps, locale, language, setLang, activeItem
 
                     </ScrollLink>
                     :
-                    <Link href={"/"}>
+                    <Link href={"/"} >
                         <div className="logo">
                             <Logo/>
                             {/*<img src={logo} alt="logo"/>*/}
@@ -106,7 +106,7 @@ export default function Header({textProps, locale, language, setLang, activeItem
 
                                 </ScrollLink>
                                 :
-                                <Link href="/#services">
+                                <Link href="/#services" className={"active"}>
 
                                     <Text {...textProps} str={"services"}/>
                                 </Link>

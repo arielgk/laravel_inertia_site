@@ -19,7 +19,7 @@
     .section-title {
         @apply relative;
         h1 {
-            @apply text-[4.063rem] mt-[2rem] 2xl:mt-[4.5rem] uppercase font-extralight flex flex-col leading-[4rem];
+            @apply text-[4.063rem] mt-[2rem] 2xl:mt-[4.5rem] 3xl:mt-[8rem] uppercase font-extralight flex flex-col leading-[4rem];
             span:nth-child(1) {
                 @apply text-[#480CA8];
             }
@@ -64,7 +64,47 @@
 
     }
 }
+#data-science.services-page.available {
+    .section-gradient {
+        top: -67rem;
+        right: -14rem;
+        @apply absolute top-[-9rem] 2xl:top-[-11rem] right-[-14rem] w-full h-full flex justify-center items-center z-[-1];
+        img {
+            @apply w-[1200px];
+        }
+    }
+}
+#data-science.services-page.generation{
+    .section-title {
+        //@apply h-[80vh];
+        h1 {
 
+        }
+        p{
+            @apply mb-[14rem];
+        }
+    }
+
+    .section-background {
+        @apply absolute top-[14rem]  right-[-14rem] w-full h-auto  flex justify-center items-center;
+
+    }
+    .section-gradient {
+        top: -67rem;
+        right: -14rem;
+        @apply absolute top-[-35rem] 2xl:top-[-35.5rem] right-[-4rem] w-full h-full flex justify-center items-center z-[-1];
+        img {
+            @apply w-[1200px];
+        }
+    }
+    .services-data-container {
+        @apply  mt-[7rem] flex justify-between md:mb-[3rem] xl:mb-[3rem] 2xl:mb-[2rem];
+        p {
+
+            @apply text-[1rem] font-light w-[33%] pr-4;
+        }
+    }
+}
 
 #data-science.services-page {
 

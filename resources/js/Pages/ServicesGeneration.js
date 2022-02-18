@@ -1,0 +1,110 @@
+import React, {useState} from 'react'
+import AppLayout from '@/Layouts/AppLayout'
+import useLang from "@/Hooks/useLang";
+import Text from "@/Components/Front/Text";
+import DataScience from "@/Components/Front/SVGS/Services/DataScience";
+import {Link} from "@inertiajs/inertia-react";
+import ChevronRight from "@/Components/Front/SVGS/ChevronRight";
+import LineaData2 from "@/Components/Front/SVGS/LineaData2";
+import ArrowBack from "@/Components/Front/SVGS/ArrowBack";
+import Masonry from "react-masonry-css";
+import Header from "@/Components/Front/Header";
+import Corner from "@/Components/Front/SVGS/Corner";
+import Gad from "@/Components/Front/PNGS/grad-ma.png";
+import Generation from "@/Components/Front/SVGS/Services/Generation";
+
+export default function ServicesAvailable(props) {
+
+    const [lang, setLang] = useLang(props.locale);
+
+
+    const textProps = {
+        lang: lang, language: props.language,
+    };
+
+
+    return (
+        <AppLayout {...props}>
+            <Header textProps={textProps} locale={lang} language={props.language} setLang={setLang} activeItem={"services-available"}/>
+
+            <section id="data-science" className={"services-page generation"}>
+                <div className={"back-arrow"}>
+
+                </div>
+                <div className="in-frame-inner">
+                    <div className={"section-gradient"}>
+                        <img src={Gad} alt=""/>
+                    </div>
+                    <div className={"section-background"}>
+
+                        <Generation/>
+                    </div>
+
+                    <div className={"section-title"}>
+                        <div className={"service-icon"}>
+                            <LineaData2/>
+                        </div>
+                        <div className={"service-back-button"}>
+                            <Link href={"/"}>
+                                <ArrowBack/>
+                            </Link>
+                        </div>
+                        <h1>
+                            <span><Text {...textProps} str={"data-generation-title-1"}/></span>
+                            <span><Text {...textProps} str={"data-generation-title-2"}/></span>
+                        </h1>
+                        <p>
+                            <Text {...textProps} str={"data-generation-text-0"}/>
+
+                        </p>
+
+
+                    </div>
+                    <div className="video-responsive">
+                        {lang && props.language &&
+                            <iframe
+                                width="853"
+                                height="480"
+                                src={`https://www.youtube.com/embed/` + props.language[lang]['data-generation-video-id']}
+                                frameBorder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                allowFullScreen
+                                title="Embedded youtube"
+                            />
+                        }
+                    </div>
+
+
+
+                    <div className={"services-data-container"}>
+
+
+                        <p>
+                            <Text {...textProps} str={"data-generation-text-1"} html={true}/>
+                        </p>
+                        <p>
+                            <Text {...textProps} str={"data-generation-text-2"} html={true}/>
+                        </p>
+                        <p>
+
+                        </p>
+                    </div>
+
+
+
+
+
+                    <div className={"back-button"}>
+                        <Link href={"/"}>
+
+                            <button>
+                                <ChevronRight/> <Text {...textProps} str={"back"}/>
+                            </button>
+                        </Link>
+                    </div>
+                </div>
+            </section>
+        </AppLayout>
+
+    )
+}
