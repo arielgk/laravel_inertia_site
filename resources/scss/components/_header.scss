@@ -35,7 +35,10 @@ header {
 
             li {
                 @apply flex items-center;
+            &:hover{
+                @apply text-pink ;
 
+            }
 
                 a {
                     @apply text-[.75rem] uppercase font-bold uppercase cursor-pointer;

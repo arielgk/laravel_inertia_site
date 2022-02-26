@@ -54,7 +54,7 @@ export default function ServicesAvailable(props) {
                             <span><Text {...textProps} str={"data-generation-title-2"}/></span>
                         </h1>
                         <p>
-                            <Text {...textProps} str={"data-generation-text-0"}/>
+                            <Text {...textProps} str={"data-generation-text-0"} html={true}/>
 
                         </p>
 

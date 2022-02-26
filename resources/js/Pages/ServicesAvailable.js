@@ -53,7 +53,7 @@ export default function ServicesAvailable(props) {
                             <span><Text {...textProps} str={"available-data-analysis-title-2"}/></span>
                         </h1>
                         <p>
-                            <Text {...textProps} str={"available-data-analysis-text"}/>
+                            <Text {...textProps} str={"available-data-analysis-text"} html/>
 
                         </p>
 

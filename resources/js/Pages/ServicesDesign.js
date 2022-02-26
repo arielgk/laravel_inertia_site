@@ -53,7 +53,7 @@ export default function ServicesDataScience(props) {
                             <span><Text {...textProps} str={"design-title-3"}/></span>
                         </h1>
                         <p>
-                            <Text {...textProps} str={"design-text"} html/>
+                            <Text {...textProps} str={"design-text"} html={true}/>
                         </p>
 
                     </div>

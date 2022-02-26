@@ -4,14 +4,16 @@
     @apply pt-0 pb-20 relative overflow-hidden bg-[transparent];
 
     transition: 2s background-color;
-
+&:hover{
+    @apply bg-[#352EAC];
+}
     .in-frame-inner {
         position: relative;
     }
 
     &.active {
 
-        @apply bg-[#352EAC];
+
         .services-container {
             //.service-card:nth-child(2) {
             //    @apply bg-serviceswhite;

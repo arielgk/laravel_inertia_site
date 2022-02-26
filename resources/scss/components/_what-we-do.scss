@@ -93,7 +93,7 @@
         h1 {
 
             span:nth-child(1) {
-                @apply text-pink;
+                @apply text-pink ;
             }
 
             span:nth-child(2) {
@@ -198,6 +198,9 @@
 }
 
 .available-data {
+    h1{
+        @apply uppercase;
+    }
     h1, p {
 
         @apply text-right;
@@ -205,6 +208,11 @@
 }
 
 .data-generation {
+    h1{
+        @apply uppercase;
+
+    }
+
     h1, p {
 
         @apply text-left;

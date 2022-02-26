@@ -139,7 +139,10 @@ export default function Index(props) {
                         <p><Text {...textProps} str={'what-we-do-text'}/></p>
                     </div>
                 </Fade>
+
+                <Fade offset={'50vh'} opposite >
                 <div className="dot"><span></span></div>
+                </Fade>
 
                 <div className={"rwd"}>
                     <h1><Text {...textProps} str={"real-word-data"}/></h1>
