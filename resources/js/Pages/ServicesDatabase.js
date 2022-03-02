@@ -76,21 +76,19 @@ export default function ServicesDataScience(props) {
                             <div className={"article-header"}>
                                 <LineaOption/>
 
-                                <h1><Text {...textProps} str={"database-meta-analysis"}/></h1>
+                                <h1><Text {...textProps} str={"database-systematic-review"}/></h1>
 
                             </div>
                             <div className={"article-content"}>
 
-                                <p><Text {...textProps} str={"database-meta-analysis-text"}/></p>
+                                <p><Text {...textProps} str={"database-systematic-review-text"}/></p>
                             </div>
-                            <Link href={"/services-meta-analysis"}>
+                            <Link href={"/services-systematic-reviews"}>
                                 <div className={"article-footer"}>
-                                    <Link href={"/"}>
                                         <div className={"button"}>
 
                                             <Text {...textProps} str={"ver-mas"}/>
                                         </div>
-                                    </Link>
 
                                 </div>
                             </Link>
@@ -109,12 +107,10 @@ export default function ServicesDataScience(props) {
                             </div>
                             <Link href={"/services-meta-analysis"}>
                                 <div className={"article-footer"}>
-                                    <Link href={"/"}>
                                         <div className={"button"}>
 
                                             <Text {...textProps} str={"ver-mas"}/>
                                         </div>
-                                    </Link>
 
                                 </div>
                             </Link>

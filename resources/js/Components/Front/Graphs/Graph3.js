@@ -26,8 +26,9 @@ const Graph3= () => {
                 trigger: "#line-3",
                 // markers: {startColor: "white", endColor: "white"},
                 scrub: true,
-                start: "top center",
-                end: "bottom center",
+                start: "top bottom-=100px",
+                end: "bottom bottom",
+
                 onUpdate: self => {
                     setProgress(self.progress.toFixed(3));
                     setScrollProgress(self.progress.toFixed(3));

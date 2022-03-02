@@ -1,12 +1,22 @@
 header {
 
     @apply fixed top-0 flex items-center z-20 left-0 w-full h-[14vh] bg-[#191822];
-.hamb-container{
-    @apply relative;
-    .box{
-        @apply absolute top-[-5vh] right-0 w-full h-[3px] bg-pink;
+    .hamb-container {
+        &:hover{
+            @apply cursor-pointer;
+            svg{
+                #hamb-lines {
+
+
+                    @apply fill-pink;
+                }
+            }
+        }
+        @apply relative ;
+        .box {
+            @apply absolute top-[-5vh] right-0 w-full h-[3px] bg-pink;
+        }
     }
-}
 
     .in-frame {
 
@@ -27,7 +37,7 @@ header {
 
         nav {
             //width: 50%;
-            @apply md:w-[59%]  xl:w-[57%] 2xl:w-[40%] sm:hidden md:block;
+            @apply md:w-[59%]  xl:w-[57%] 2xl:w-[40%] hidden xl:block md:block;
 
             ul {
                 @apply flex justify-between;
@@ -35,10 +45,10 @@ header {
 
             li {
                 @apply flex items-center;
-            &:hover{
-                @apply text-pink ;
+                &:hover {
+                    @apply text-pink ;
 
-            }
+                }
 
                 a {
                     @apply text-[.75rem] uppercase font-bold uppercase cursor-pointer;

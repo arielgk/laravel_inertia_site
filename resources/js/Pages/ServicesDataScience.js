@@ -11,6 +11,7 @@ import Masonry from "react-masonry-css";
 import Header from "@/Components/Front/Header";
 import Corner from "@/Components/Front/SVGS/Corner";
 import Gad from "@/Components/Front/PNGS/grad-registry.png";
+import {useMediaQuery} from "react-responsive";
 
 export default function ServicesDataScience(props) {
 
@@ -26,6 +27,9 @@ export default function ServicesDataScience(props) {
 
 
     ])
+
+    const isMobile = useMediaQuery({query: '(max-width: 639px)'});
+    const isSm = useMediaQuery({query: '(min-width: 640px)'});
     const textProps = {
         lang: lang, language: props.language,
     };
@@ -77,7 +81,7 @@ export default function ServicesDataScience(props) {
 
                     <div className={"cards-container"}>
                         <Masonry
-                            breakpointCols={3}
+                            breakpointCols={isMobile ? 1 : 3 }
                             className="my-masonry-grid"
                             columnClassName="my-masonry-grid_column">
                             {/* array of JSX items */}

@@ -1,12 +1,14 @@
 #services {
-    @apply md:h-[140vh] xl:h-[120vh] 2xl:h-[100vh] 3xl:h-[70vh];
+    @apply sm:h-[140vh] md:h-[140vh] lg:h-[140vh] xl:h-[100vh] 2xl:h-[100vh] 3xl:h-[70vh];
 
-    @apply pt-0 pb-20 relative overflow-hidden bg-[transparent];
+    @apply pt-0 pb-20 relative sm:overflow-hidden bg-[transparent];
 
     transition: 2s background-color;
-&:hover{
-    @apply bg-[#352EAC];
-}
+
+    &:hover {
+        @apply bg-[#352EAC];
+    }
+
     .in-frame-inner {
         position: relative;
     }
@@ -37,11 +39,16 @@
 
     .services-header {
         .dot-services {
-            @apply mt-20 relative left-[-0.25rem];
+            @apply sm:mt-20 relative left-[-0.25rem];
 
             svg {
                 width: 0.7rem;
                 //@apply m
+
+            }
+
+            .serv-target {
+
 
             }
 
@@ -60,7 +67,37 @@
 
 
     .services-container {
+        .swiper {
+            .swiper-pagination{
+                bottom:-50px;
+                .swiper-pagination-bullet{
+                    @apply bg-[#ADABB9];
+                }
+
+                .swiper-pagination-bullet-active{
+                    @apply bg-newwhite w-[16px] rounded-[4px];
+
+                }
+            }
+
+            overflow: visible;
+            .swiper-slide-active{
+                .overlay{
+                    @apply hidden;
+                }
+            }
+            .swiper-slide{
+                .overlay{
+                    @apply absolute top-[0] left-[0] right-[0] bottom-[0] rounded-[.75rem] bg-[#000] opacity-[0.5] sm:hidden;
+                }
+            }
+        }
         @apply flex content-center mt-8;
+
+
+        .swiper {
+            @apply w-full;
+        }
 
         .service-card:nth-child(1) {
 
@@ -89,7 +126,7 @@
         }
 
         .service-card:nth-child(3) {
-            @apply bg-serviceslightpurple xl:mr-0;
+            @apply bg-serviceslightpurple ;
 
 
         }
@@ -97,7 +134,7 @@
         .service-card {
             transition: .3s background-color;
 
-            @apply p-8 pb-16 rounded-xl w-[28.333333%] m-4 cursor-pointer;
+            @apply p-8 pb-16 rounded-xl w-[28.333333%]  cursor-pointer;
             .services-header {
                 .services-icon {
 
@@ -141,5 +178,6 @@
             }
         }
     }
-}
 
+
+}

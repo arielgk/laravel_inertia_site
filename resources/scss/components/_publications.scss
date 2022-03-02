@@ -1,8 +1,20 @@
 #publications {
 
-    @apply md:h-[133vh] xl:h-screen pt-[8rem] 3xl:h-[70vh];
+    @apply pt-[8rem] ;
+
+.publications-container {
+    @apply flex flex-wrap justify-between;
+    article{
+        @apply w-full sm:w-[49%] bg-[#101015] p-[1rem] sm:p-[2.75rem] rounded-[0.625rem] mb-[2rem] ;
+        &:hover{
+            @apply bg-[#560BAD];
+        }
+    }
+
+
+}
     h1 {
-        @apply text-[1.5rem] text-newwhite font-bold mb-8;
+        @apply text-[1.5rem] text-newwhite uppercase font-bold mb-8;
     }
 
     .color-bar {
@@ -35,12 +47,12 @@
             }
 
             h1 {
-                @apply text-[1.875rem] leading-[1.85rem] h-[8.875rem]  mt-[2.75rem];
+                @apply text-[1rem] sm:text-[1.875rem] leading-[1.1rem] sm:leading-[1.85rem] sm:h-[8.875rem]  mt-[2.75rem];
             }
         }
 
         .publication-info {
-            @apply flex flex-row text-[0.875rem] leading-[1.25rem] font-light;
+            @apply flex flex-row text-[.7rem]  sm:text-[0.875rem] leading-[.75rem] sm:leading-[1.25rem] font-light;
             .label {
                 @apply font-bold mr-2;
             }
@@ -49,4 +61,10 @@
     }
 
 
+}
+.load-more-container {
+        @apply flex justify-center items-center w-full my-[5rem];
+    .load-more {
+        @apply bg-[#282739] text-newwhite rounded-[1.5rem] text-center font-bold text-[1rem] w-full px-[1rem] py-[.8rem] cursor-pointer max-w-[15rem];
+    }
 }

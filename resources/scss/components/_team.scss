@@ -1,10 +1,10 @@
 #team {
 
 
-    @apply pt-[8rem] relative md:h-screen 3xl:h-[70vh];
+    @apply pt-0 sm:pt-[8rem] relative sm:h-[60vh] md:h-[80vh]  lg:h-screen 3xl:h-[70vh];
     .background-arrows {
 
-        @apply absolute top-0 left-0 w-[100%] h-[100%] z-[0] overflow-hidden ;
+        @apply absolute top-0 left-0 w-[100%] h-[100%] z-[0] overflow-visible ;
         .team-up {
             @apply absolute;
             top: 50%;
@@ -51,35 +51,35 @@
     .team-header {
         h1 {
 
-            @apply text-[1.5rem] text-pink font-bold mb-[2rem];
+            @apply text-[1.5rem] uppercase text-pink font-bold mb-[2rem];
         }
 
         p {
-            @apply text-[1rem] text-newwhite w-[15rem];
+            @apply text-[1rem] text-newwhite w-full sm:w-[15rem];
         }
     }
 
     .team-members {
-        @apply absolute w-full h-full top-0 left-0 flex items-center justify-center;
+        @apply relative sm:absolute w-full h-full top-0 left-0 flex items-center justify-center pt-[6rem] sm:pt-0;
         .member {
             @apply md:mt-[9rem] xl:mt-0 flex flex-col text-center  items-center justify-center w-full h-full;
             figure {
-                @apply rounded-full w-[20rem] h-[20rem] m-[1rem] bg-white overflow-hidden;
+                @apply rounded-full w-[12.5rem] h-[12.5rem] sm:w-[20rem] sm:h-[20rem] m-[1rem] bg-white overflow-hidden;
                 img {
                     @apply w-full h-full object-cover;
                 }
             }
 
             h2 {
-                @apply text-[1rem] text-pink font-bold mt-[.5rem];
+                @apply text-[1.25rem] sm:text-[1rem] pt-4 sm:pt-0 text-pink font-bold mt-[.5rem];
             }
 
             h3 {
-                @apply text-[0.813rem] text-newwhite ;
+                @apply text-[.9rem] sm:text-[0.813rem] text-newwhite ;
             }
 
             p {
-                @apply w-[22.688rem] text-[1rem] text-newwhite italic;
+                @apply  w-full sm:w-[22.688rem] text-[1rem] text-newwhite italic;
             }
         }
 

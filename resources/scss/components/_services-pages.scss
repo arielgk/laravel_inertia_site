@@ -1,8 +1,8 @@
 .services-page {
 
-    @apply md:pt-[11rem] pb-[11-rem] relative;
+    @apply pt-[24rem] sm:pt-[11rem] pb-[5rem] relative;
     .service-icon {
-        @apply absolute top-[-5.5rem] left-0 ;
+        @apply hidden sm:block absolute top-[-5.5rem] left-0 ;
         svg {
             @apply w-[3.5rem] h-[3.5rem]
         }
@@ -19,7 +19,7 @@
     .section-title {
         @apply relative;
         h1 {
-            @apply text-[4.063rem] mt-[2rem] 2xl:mt-[4.5rem] 3xl:mt-[8rem] uppercase font-extralight flex flex-col leading-[4rem];
+            @apply text-[2.875rem] sm:text-[4.063rem] mt-[2rem] 2xl:mt-[4.5rem] 3xl:mt-[8rem] uppercase font-extralight flex flex-col leading-[3rem] sm:leading-[4rem];
             span:nth-child(1) {
                 @apply text-[#480CA8];
             }
@@ -30,7 +30,7 @@
         }
 
         p {
-            @apply text-[1.375rem] text-newwhite font-light;
+            @apply text-[1rem] mb-[1rem] sm:mb-0 sm:text-[1.375rem] text-newwhite font-light;
         }
 
 
@@ -38,26 +38,26 @@
 
     .section-background {
 
-        @apply absolute top-[-10rem]  right-[3rem] w-full h-full flex justify-center items-center;
+        @apply hidden sm:flex absolute top-[-10rem]  right-[3rem] w-full h-full flex justify-center items-center z-[-1];
     }
 }
 
 #revision.services-page {
     .section-background {
 
-        @apply absolute top-[26rem]  right-[15rem] w-full h-auto flex justify-center items-center;
+        @apply hidden sm:flex absolute top-[26rem]  right-[15rem] w-full h-auto  justify-center items-center;
     }
 
     .section-title {
         h1 {
-            @apply mb-[20rem];
+            @apply mb-[3rem] sm:mb-[20rem];
 
         }
 
         .services-data-container {
-            @apply flex justify-between md:mb-[35rem] xl:mb-[4rem] 2xl:mb-[4rem];
+            @apply flex flex-wrap justify-between md:mb-[35rem] xl:mb-[4rem] 2xl:mb-[4rem];
             p {
-                @apply w-[48%];
+               @apply w-full sm:w-[48%];
             }
         }
 
@@ -68,7 +68,7 @@
     .section-gradient {
         top: -67rem;
         right: -14rem;
-        @apply absolute top-[-9rem] 2xl:top-[-11rem] right-[-14rem] w-full h-full flex justify-center items-center z-[-1];
+        @apply hidden sm:flex absolute top-[-9rem] 2xl:top-[-11rem] right-[-14rem] w-full h-full  justify-center items-center z-[-1];
         img {
             @apply w-[1200px];
         }
@@ -86,22 +86,22 @@
     }
 
     .section-background {
-        @apply absolute top-[14rem]  right-[-14rem] w-full h-auto  flex justify-center items-center;
+        @apply hidden sm:flex absolute top-[14rem]  right-[-14rem] w-full h-auto   justify-center items-center;
 
     }
     .section-gradient {
         top: -67rem;
         right: -14rem;
-        @apply absolute top-[-35rem] 2xl:top-[-35.5rem] right-[-4rem] w-full h-full flex justify-center items-center z-[-1];
+        @apply hidden sm:flex absolute top-[-35rem] 2xl:top-[-35.5rem] right-[-4rem] w-full h-full  justify-center items-center z-[-1];
         img {
             @apply w-[1200px];
         }
     }
     .services-data-container {
-        @apply  mt-[7rem] flex justify-between md:mb-[3rem] xl:mb-[3rem] 2xl:mb-[2rem];
+        @apply  mt-[7rem] flex flex-wrap justify-between md:mb-[3rem] xl:mb-[3rem] 2xl:mb-[2rem];
         p {
 
-            @apply text-[1rem] font-light w-[33%] pr-4;
+            @apply text-[1rem] font-light w-full sm:w-[33%] pr-4;
         }
     }
 }
@@ -109,14 +109,14 @@
 #data-science.services-page {
 
     .section-background {
-        @apply absolute top-[24rem]  right-[-14rem] w-full h-auto  flex justify-center items-center;
+        @apply hidden sm:flex absolute top-[24rem]  right-[-14rem] w-full h-auto   justify-center items-center;
 
     }
 
     .section-gradient {
         top: -67rem;
         right: -14rem;
-        @apply absolute top-[-67rem] 2xl:top-[-68rem] right-[-14rem] w-full h-full flex justify-center items-center z-[-1];
+        @apply hidden sm:flex absolute top-[-67rem] 2xl:top-[-68rem] right-[-14rem] w-full h-full  justify-center items-center z-[-1];
         img {
             @apply w-[1200px];
         }
@@ -128,7 +128,7 @@
         }
 
         p {
-            @apply w-[30rem] mb-[2rem];
+            @apply w-full sm:w-[30rem] mb-[2rem];
 
         }
 
@@ -186,12 +186,12 @@
 
 #registry.services-page {
     .section-background {
-        @apply absolute top-[-6rem]  right-[-17rem] w-full h-full flex justify-center items-center;
+        @apply hidden sm:flex absolute top-[-6rem]  right-[-17rem] w-full h-full  justify-center items-center;
     }
 
     .section-gradient {
 
-        @apply absolute top-[-17rem]  right-[-20rem] w-full h-full flex justify-center items-center z-[-1];
+        @apply hidden sm:flex absolute top-[-17rem]  right-[-20rem] w-full h-full  justify-center items-center z-[-1];
         img {
             @apply w-[1200px];
         }
@@ -203,7 +203,7 @@
         }
 
         p {
-            @apply w-[30rem] mb-[2rem];
+            @apply w-full  sm:w-[30rem] mb-[2rem];
 
         }
 
@@ -212,7 +212,7 @@
 }
 #design.services-page{
     .section-background {
-        @apply absolute top-[-6rem]  right-[-17rem] w-full h-full flex justify-center items-center;
+        @apply hidden sm:flex absolute top-[-6rem]  right-[-17rem] w-full h-full  justify-center items-center;
     }
 //    top: -22.5rem
 //    rem
@@ -220,18 +220,18 @@
 //    right: -8rem;
     .section-gradient {
 
-        @apply absolute top-[-25rem]  right-[-12rem] w-full h-full flex justify-center items-center z-[-1];
+        @apply hidden sm:flex absolute top-[-25rem]  right-[-12rem] w-full h-full  justify-center items-center z-[-1];
         img {
             @apply w-[1200px];
         }
     }
     .section-title {
         h1 {
-            @apply pb-[3rem];
+            @apply text-[2rem] leading-[2.1rem] pb-[3rem] sm:text-[4rem] sm:leading-[4.5rem];
         }
 
         p {
-            @apply w-[30rem] mb-[2rem];
+            @apply w-full sm:w-[30rem] mb-[2rem];
 
         }
     }
@@ -242,11 +242,11 @@
 
     .section-background {
 
-        @apply absolute top-[8rem] 2xl:top-[10rem]  right-[3rem] w-full h-[auto] flex justify-center items-center;
+        @apply hidden sm:flex absolute top-[8rem] 2xl:top-[10rem]  right-[3rem] w-full h-[auto]  justify-center items-center;
     }
 
     .section-gradient {
-        @apply absolute  top-[-4.5rem] 2xl:top-[-2.5rem] right-[10rem] w-full h-auto flex justify-center items-center z-[-1];
+        @apply  hidden sm:flex absolute  top-[-4.5rem] 2xl:top-[-2.5rem] right-[10rem] w-full h-auto  justify-center items-center z-[-1];
         img {
             @apply w-[1200px];
         }
@@ -256,14 +256,14 @@
 
 
         h1 {
-            @apply md:mb-[27rem] xl:mb-[27rem] 2xl:mb-[25rem] ;
+            @apply mb-[3rem] sm:mb-[27rem] xl:mb-[27rem] 2xl:mb-[25rem] ;
         }
     }
 
     .services-data-container {
-        @apply flex justify-between md:mb-[3rem] xl:mb-[3rem] 2xl:mb-[2rem];
+        @apply flex flex-wrap justify-between md:mb-[3rem] xl:mb-[3rem] 2xl:mb-[2rem];
         p {
-            @apply w-[48%];
+            @apply w-full  sm:w-[48%];
         }
     }
 
@@ -272,11 +272,11 @@
 #database {
     .section-background {
 
-        @apply absolute top-[-10rem] 2xl:top-[-10rem]  right-[3rem] w-full h-full flex justify-center items-center;
+        @apply hidden sm:flex absolute top-[-10rem] 2xl:top-[-10rem]  right-[3rem] w-full h-full  justify-center items-center z-[-1];
     }
 
     .section-gradient {
-        @apply absolute top-[-46rem]  right-[3rem] w-full h-full flex justify-center items-center z-[-1];
+        @apply hidden sm:flex absolute top-[-46rem]  right-[3rem] w-full h-full  justify-center items-center z-[-1];
         img {
             @apply w-[1200px];
         }
@@ -286,21 +286,21 @@
 
 
         h1 {
-            @apply md:mb-[32rem] xl:mb-[35rem] 2xl:mb-[25rem] ;
+            @apply mb-[4rem] md:mb-[32rem] xl:mb-[35rem] 2xl:mb-[25rem] ;
         }
     }
 
     .services-data-container {
-        @apply flex justify-between md:mb-[35rem] xl:mb-[35rem] 2xl:mb-[30rem];
+        @apply flex flex-wrap justify-between md:mb-[35rem] xl:mb-[35rem] 2xl:mb-[30rem];
         p {
-            @apply w-[48%];
+            @apply w-full sm:w-[48%];
         }
     }
 
     .database-services {
-        @apply flex justify-between ;
+        @apply flex flex-wrap justify-between ;
         .services-link {
-            @apply w-[48%];
+            @apply w-full sm:w-[48%] mb-[2rem] sm:mb-[0];
         }
     }
 }

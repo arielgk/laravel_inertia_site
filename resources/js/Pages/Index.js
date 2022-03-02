@@ -1,6 +1,8 @@
 import React, {useEffect, useRef} from 'react';
 import {Link, Head} from '@inertiajs/inertia-react';
 import 'swiper/css';
+import "swiper/css/pagination";
+
 import Member1 from '@/Components/Front/PNGS/member-1.jpg';
 
 import Header from '@/Components/Front/Header';
@@ -35,436 +37,587 @@ import TeamFlat from "@/Components/Front/SVGS/TeamFlat";
 
 import ArrowDown from "@/Components/Front/SVGS/ArrowDown";
 import ScrollToTop from "react-scroll-to-top";
-import {Link as ScrollLink} from "react-scroll";
+import {Link as ScrollLink, Scroll} from "react-scroll";
+import {useMediaQuery} from "react-responsive";
+import Article from "@/Components/Article";
+import GraphS1 from "@/Components/Front/Graphs/GraphS1";
+import GraphS2 from "@/Components/Front/Graphs/GraphS2";
+import GraphS3 from "@/Components/Front/Graphs/GraphS3";
+import {Pagination} from "swiper";
+import FadeWrapper from "@/Components/Front/FadeWrapper";
+import ZoomWrapper from "@/Components/Front/ZoomWrapper";
+
 
 export default function Index(props) {
-
+    const [currentActiveSection, setCurrentActiveSection] = React.useState(null);
     const [lang, setLang] = useLang(props.locale);
     const [activeItem, setActiveItem] = React.useState("index");
     const wwdRef = useRef(null);
     const impactRef = useRef(null);
     const servicesRef = useRef(null);
     const teamRef = useRef(null);
+    const isMobile = useMediaQuery({query: '(max-width: 639px)'});
+    const isSm = useMediaQuery({query: '(min-width: 640px)'})
+    const isMd = useMediaQuery({query: '(min-width: 768px)'})
+    const isXl = useMediaQuery({query: '(min-width: 1366px)'})
+    const is2Xl = useMediaQuery({query: '(min-width: 1800px)'})
+    const is3Xl = useMediaQuery({query: '(min-width: 2400px)'})
 
+
+    const [postLoaded, setPostLoaded] = React.useState(false);
 
     const textProps = {
         lang: lang, language: props.language,
     };
 
+    const handleActiveSection = (section) => {
+        console.log(currentActiveSection, section)
+        if (section !== currentActiveSection) {
+            console.log("in")
 
+            setCurrentActiveSection(section);
+        }else{
+            console.log("out")}
+        }
+    ;
 
     return (<>
-        {/*<Head>*/}
-        {/*    <title>Datatherapy</title>*/}
-        {/*</Head>*/}
-        <ScrollToTop smooth component={<ArrowDown/>} style={{
+            {/*<Head>*/}
+            {/*    <title>Datatherapy</title>*/}
+            {/*</Head>*/}
+            <ScrollToTop smooth component={<ArrowDown/>} style={{
 
-            display: 'flex',
-            justifyContent: 'center',
-            alignItems: 'center',
-            background: "#331083",
-            borderRadius: '100%',
-            transform: "rotate(180deg)",
-            boxShadow: "0px 0px 0px #000",
-            width: "3.75rem",
-            height: "3.75rem",
-        }}/>
+                display: 'flex',
+                justifyContent: 'center',
+                alignItems: 'center',
+                background: "#331083",
+                borderRadius: '100%',
+                transform: "rotate(180deg)",
+                boxShadow: "0px 0px 0px #000",
+                width: "3.75rem",
+                height: "3.75rem",
+            }}/>
 
-        {/*<div className={"down-arrow"}>*/}
-        {/*    <span>*/}
-        {/*        <ArrowDown/>*/}
 
-        {/*    </span>*/}
-        {/*</div>*/}
-        <Header textProps={textProps} locale={lang} language={props.language} setLang={setLang}
-                activeItem={'index'}/>
-        <section className="hero">
-            <Ratio ratio={1.29 / 1} className={"rive-container"} style={{display: "flex", alignItems: 'center'}}>
-                <Rive src="assets/hero-flow.riv"
-                      layout={new Layout({fit: Fit.Fill, alignment: Alignment.TopCenter})}
-                />
+            <Header textProps={textProps} locale={lang} language={props.language} setLang={setLang}
+                    activeItem={'index'} setCurrentActiveSection={handleActiveSection}/>
+            <section className="hero">
 
-            </Ratio>
-            <div className="in-frame">
+                {isSm &&
 
-                <div className={"hero-content"}>
+                    <Ratio ratio={1.29 / 1} className={"rive-container"}>
+                        <Rive src="assets/hero-flow-right-slow.riv"
+                              layout={new Layout({fit: Fit.Cover, alignment: Alignment.TopCenter})}
+                        />
 
-                    <h1 className="hero-title text-1"><Text {...textProps} str={"unleash"}/></h1>
-                    <h1 className="hero-title text-2"><Text {...textProps} str={"the-power"}/></h1>
-                    <h1 className="hero-title text-3"><Text {...textProps} str={"of-data"}/></h1>
-                    <h3 className="hero-subtitle">
-                        <Fade>
+                    </Ratio>
+                }
 
-                            <Text {...textProps} str={"hero-text"}/>
-                        </Fade>
-                    </h3>
-                    <div className="hero-action">
-                        <Fade>
-                        <ScrollLink to={"what-we-do"} spy smooth>
-                            <button className={"btn"} href="/testpage" role={"button"}>
-                                <Text {...textProps} str={"hero-action"}/></button>
-                        </ScrollLink>
 
-                        </Fade>
+                <div className="in-frame">
 
+                    <div className={"hero-content"}>
+
+                        <h1 className="hero-title text-1"><Text {...textProps} str={"unleash"}/></h1>
+                        <h1 className="hero-title text-2"><Text {...textProps} str={"the-power"}/></h1>
+                        <h1 className="hero-title text-3"><Text {...textProps} str={"of-data"}/></h1>
+                        <h3 className="hero-subtitle">
+                            <FadeWrapper>
+
+                                <Text {...textProps} str={"hero-text"}/>
+                            </FadeWrapper>
+                        </h3>
+                        <div className="hero-action">
+                            <FadeWrapper>
+                                <ScrollLink to={"what-we-do"} spy smooth>
+                                    <button className={"btn"} href="/testpage" role={"button"}>
+                                        <Text {...textProps} str={"hero-action"}/></button>
+                                </ScrollLink>
+
+                            </FadeWrapper>
+
+
+                        </div>
+                    </div>
+
+                </div>
+                {isSm &&
+
+                    <div className={"graph2-container"}>
+
+                        <Graph2/>
+                    </div>
+                }
+
+            </section>
+
+            <section id="what-we-do" ref={wwdRef}>
+                {isMobile &&
+
+                    // <Ratio ratio={1/ 1} className={"rive-container mobile-rive"}>
+
+                    <Rive src="assets/dt-hero-small.riv" className={"mobile-rive"}
+                          layout={new Layout({fit: Fit.FitWidth, alignment: Alignment.CenterLeft})}
+                    />
+
+                    // </Ratio>
+                }
+                {isSm &&
+
+                    <div className={"graph4-container"}>
+
+                        <Graph4/>
+                    </div>
+                }
+                {isMobile &&
+
+                    <div className={"graph-s-1-container"}>
+
+                        <GraphS1/>
 
                     </div>
+                }
+
+                <div className={'section-background'}>
+                    {/*<DarkPlanet/>*/}
+                    <img src={DarkPlanet} alt=""/>
                 </div>
+                <div className={"in-frame-inner"}>
 
-            </div>
-            <div className={"graph2-container"}>
+                    <FadeWrapper bottom opposite className={'top'}>
+                        <div className={"what-we-do"}>
+                            <h1><Text {...textProps} str={'what-we-do'}/></h1>
+                            <p><Text {...textProps} str={'what-we-do-text'}/></p>
+                        </div>
+                    </FadeWrapper>
 
-                <Graph2/>
-            </div>
-        </section>
+                    <FadeWrapper offset={'50vh'} opposite >
+                        <div className="dot"><span></span></div>
+                    </FadeWrapper>
 
-        <section id="what-we-do" ref={wwdRef}>
-
-
-            <div className={"graph4-container"}>
-
-                <Graph4/>
-            </div>
-
-
-            <div className={'section-background'}>
-                {/*<DarkPlanet/>*/}
-                <img src={DarkPlanet} alt=""/>
-            </div>
-            <div className={"in-frame-inner"}>
-
-                <Fade bottom opposite className={'top'}>
-                    <div className={"what-we-do"}>
-                        <h1><Text {...textProps} str={'what-we-do'}/></h1>
-                        <p><Text {...textProps} str={'what-we-do-text'}/></p>
+                    <div className={"rwd"}>
+                        <h1><Text {...textProps} str={"real-word-data"}/></h1>
+                        <p>
+                            <Text {...textProps} str={"real-word-data-text"}/>
+                        </p>
                     </div>
-                </Fade>
 
-                <Fade offset={'50vh'} opposite >
-                <div className="dot"><span></span></div>
-                </Fade>
+                    <div className={"step-1-container"}>
+                        <ZoomWrapper>
+                            <Step1/>
+                        </ZoomWrapper>
 
-                <div className={"rwd"}>
-                    <h1><Text {...textProps} str={"real-word-data"}/></h1>
-                    <p>
-                        <Text {...textProps} str={"real-word-data-text"}/>
-                    </p>
+                    </div>
+                    {isMobile &&
+
+                        <div className={"graph-s-2-container"}>
+
+                            <GraphS2/>
+                        </div>
+                    }
                 </div>
+            </section>
+            <section id={"processing"}>
 
-                <div className={"step-1-container"}>
-                    <Zoom>
-                        <Step1/>
-                    </Zoom>
-
-                </div>
-
-            </div>
-        </section>
-        <section id={"processing"}>
-
-            <div className={"middle"}>
+                <div className={"middle"}>
 
 
-                <div className={"available-data"}>
-                    <h1><Text {...textProps} str={"available-data"}/></h1>
-                    <p>
-                        <Text {...textProps} str={"available-data-text"}/>
-                    </p>
+                    <div className={"available-data"}>
+                        <h1><Text {...textProps} str={"available-data"}/></h1>
+                        <p>
+                            <Text {...textProps} str={"available-data-text"}/>
+                        </p>
 
-                </div>
-                <div className={"data-generation"}>
-                    <h1><Text {...textProps} str={"data-generation"}/></h1>
-                    <p>
-                        <Text {...textProps} str={"data-generation-text"}/>
-                    </p>
-                    <Link href={"services-registry-program-design"}>
+                    </div>
+                    <div className={"data-generation"}>
+                        <h1><Text {...textProps} str={"data-generation"}/></h1>
+                        <p>
+                            <Text {...textProps} str={"data-generation-text"}/>
+                        </p>
+                        <Link href={"services-registry-program-design"} className={"data-generation-button"}>
 
-                        <div className={"dt-button pink"}>
+                            <div className={"dt-button pink"}>
 
                             <span>
                             <Text {...textProps} str={"ver-mas"}/>
                             </span>
-                        </div>
+                            </div>
 
-                    </Link>
-                </div>
-            </div>
-            <div className={"graph-container"}>
-                <Graph5/>
-            </div>
-
-            <div className={"middle processing"}>
-
-
-                <div className={"available-data"}>
-                    <div className={"step2-container"}>
-                        <Zoom>
-                            <Step2/>
-                        </Zoom>
+                        </Link>
                     </div>
-                    <h1><Text {...textProps} str={"processing"}/></h1>
-                    <p>
-                        <Text {...textProps} str={"processing-text"}/>
-                    </p>
-
                 </div>
-                <div className={"data-generation"}>
-                    <h1></h1>
-                    <p>
+                {isMobile &&
 
-                    </p>
+                    <div className={"graph-s-3-container"}>
+
+                        <GraphS3/>
+                    </div>
+                }
+                {isSm &&
+
+                    <div className={"graph-container"}>
+                        <Graph5/>
+                    </div>
+
+                }
+                {isMobile &&
+                    <div className={"mobile-processing"}>
+                        <div className={"step2-container"}>
+                            <ZoomWrapper>
+                                <Step2/>
+                            </ZoomWrapper>
+                        </div>
+                        <div className={'processing-container'}>
+                            <h1><Text {...textProps} str={"processing"}/></h1>
+                            <p>
+                                <Text {...textProps} str={"processing-text"}/>
+                            </p>
+                        </div>
+                    </div>
+
+                }
+                <div className={"middle processing"}>
+
+                    {isSm &&
+
+                        <div className={"available-data processing-item"}>
+                            <div className={"step2-container"}>
+                                <ZoomWrapper>
+                                    <Step2/>
+                                </ZoomWrapper>
+                            </div>
+                            <h1><Text {...textProps} str={"processing"}/></h1>
+                            <p>
+                                <Text {...textProps} str={"processing-text"}/>
+                            </p>
+
+                        </div>
+                    }
+                    <div className={"data-generation"}>
+                        <h1></h1>
+                        <p>
+
+                        </p>
+                    </div>
                 </div>
-            </div>
-            <div className={"step-3-container"}>
-                <Zoom>
-                    <Step3/>
-                </Zoom>
+                {isSm &&
+                    <div className={"step-3-container"}>
+                        <ZoomWrapper>
 
-            </div>
-            <div className={"real-world-evidence-container"}>
-                <div className={"filler"}></div>
-                <div className={"rwe-graph"}>
+                            <Step3/>
+                        </ZoomWrapper>
 
-                    <GraphColor line={2}/>
 
-                </div>
-                <div className={"real-world-evidence-info"}
-                >
+                    </div>
+                }
+                <div className={"real-world-evidence-container"}>
+                    <div className={"filler"}>
+                        {isMobile &&
+                            <ZoomWrapper>
 
-                    <h1>
+                            <Step3/>
+
+
+                            </ZoomWrapper>
+                        }
+
+
+                    </div>
+                    <div className={"rwe-graph"}>
+
+                        <GraphColor line={2}/>
+
+                    </div>
+                    <div className={"real-world-evidence-info"}
+                    >
+
+                        <h1>
                                 <span>
                                 <Text {...textProps} str={"real"}/>
                                 </span>
-                        <span>
+                            <span>
                                 <Text {...textProps} str={"world"}/>
                                 </span>
-                        <span>
+                            <span>
                                 <Text {...textProps} str={"evidence"}/>
                                 </span>
+                        </h1>
+                        <p>
+                            <Text {...textProps} str={"real-word-evidence-text"}/>
+
+                        </p>
+
+
+                    </div>
+
+                </div>
+                <div className={"impact-header"}>
+                    <h1><Text {...textProps} str={"impact-part"}/> <span><Text {...textProps} str={"rwe"}/>  </span>
+                        <Text {...textProps} str={"in-the-health-ecosystem"}/>
                     </h1>
-                    <p>
-                        <Text {...textProps} str={"real-word-evidence-text"}/>
-
-                    </p>
-
-
                 </div>
+            </section>
 
-            </div>
-            <div className={"impact-header"}>
-                <h1><Text {...textProps} str={"impact-part"}/> <span><Text {...textProps} str={"rwe"}/>  </span>
-                    <Text {...textProps} str={"in-the-health-ecosystem"}/>
-                </h1>
-            </div>
-        </section>
+            <FadeWrapper opposite >
 
+                <section id="impact" className={"ba"} ref={impactRef}>
+                    <div className={"in-frame-ba"}>
 
-        <section id="impact" className={"ba"} ref={impactRef}>
-            <div className={"in-frame-inner"}>
-
-                <DemoCreateEls textProps={textProps}/>
-            </div>
-
-        </section>
-
-        <VisibilitySensor partialVisibility={true} offset={{top: 500}}>
-            {({isVisible}) =>
-
-                <section id={"services"} className={isVisible ? "active " : ""} ref={servicesRef}>
-
-                    <div className={'in-frame-inner'}>
-                        <div className={"graph3-container"}>
-
-                            <Graph3/>
-                        </div>
-                        <div className="services-header">
-                            <div className={"dot-services"}><span className={"serv-target"}>
-                         <Circle/>
-                    </span></div>
-                            <h1><Text {...textProps} str={"services"}/></h1>
-                            <Bar/>
-                        </div>
-
-                        <div className={"services-container"}>
-                            <Link href={"services-generation"}  className={"service-card"}>
-                            <article>
-                                <div className={"services-header"}>
-                                    <div className={"services-icon"}>
-                                        <LineaGraph/>
-                                    </div>
-                                    <h1><Text {...textProps} str={'services-data-generation'}/></h1>
-                                </div>
-                                <div className="services-content">
-                                    <p>
-                                        <Text {...textProps} str={'services-data-generation-text'}/>
-                                    </p>
-
-                                </div>
-                                <div className={"services-footer"}>
-                                    {/*footer*/}
-                                </div>
-
-
-                            </article>
-                            </Link>
-                            <Link href={"services-available"}  className={"service-card"}>
-                            <article className={""}>
-                                <div className={"services-header"}>
-                                    <div className={"services-icon"}>
-                                        <LineaData/>
-                                    </div>
-                                    <h1><Text {...textProps} str={'services-data-analysis'}/></h1>
-                                </div>
-                                <div className="services-content">
-                                    <p>
-                                        <Text {...textProps} str={'services-data-analysis-text'}/>
-                                    </p>
-
-                                </div>
-                                <div className={"services-footer"}>
-                                    {/*footer*/}
-                                </div>
-
-
-                            </article>
-                            </Link>
-                            <Link href={"services-database"}  className={"service-card"}>
-
-                            <article className={""}>
-                                <div className={"services-header"}>
-                                    <div className={"services-icon"}>
-                                        <LineaDb/>
-                                    </div>
-                                    <h1><Text {...textProps} str={'services-database-analysis'}/></h1>
-                                </div>
-                                <div className="services-content">
-                                    <p>
-                                        <Text {...textProps} str={'services-database-analysis-text'}/>
-                                    </p>
-
-                                </div>
-                                <div className={"services-footer"}>
-                                    {/*footer*/}
-                                </div>
-
-
-                            </article>
-                            </Link>
-                        </div>
-
-
+                        <DemoCreateEls textProps={textProps}/>
                     </div>
+
                 </section>
-            }
-        </VisibilitySensor>
-        <VisibilitySensor partialVisibility={true} offset={{top: 500}}>
-            {({isVisible}) =>
+            </FadeWrapper>
+            <VisibilitySensor partialVisibility={true} offset={{top: 500}}>
+                {({isVisible}) =>
 
-                <section id="team" ref={teamRef} className={isVisible ? "active" : ""}>
+                    <section id={"services"} className={isVisible ? "active " : ""} ref={servicesRef}>
 
-                    <div className={'in-frame-inner'}>
+                        <div className={'in-frame-inner'}>
+                            <div className={"graph3-container"}>
 
-                        <div className={"team-header"}>
-                            <h1><Text {...textProps} str={'team-title'}/></h1>
-                            <p><Text {...textProps} str={'team-text'}/></p>
-                        </div>
-
-                        <div className={"team-members"}>
-                            <div className={"background-arrows"}>
-
-                                <div className={isVisible ? "team-down active" : "team-down  "}>
-                                    <TeamFlat/>
-                                </div>
-                                <div className={isVisible ? "team-up active" : "team-up "}>
-                                    <TeamFlat/>
-                                </div>
+                                <Graph3/>
                             </div>
-                            <div className={"member"}>
-                                <figure>
-                                    <img src={Member1} alt={"member-1"}/>
-                                </figure>
-                                <div className={"member-info"}>
-                                    <p><Text {...textProps} str={'team-member-1-text'}/></p>
-
-                                    <h2><Text {...textProps} str={'team-member-1-name'}/></h2>
-                                    <h3><Text {...textProps} str={'team-member-1-position'}/></h3>
+                            <div className="services-header">
+                                <div className={"dot-services"}>
+                                <span className={"serv-target"}>
+                                    {isSm &&
+                                        <Circle/>
+                                    }
+                                </span>
                                 </div>
+                                <h1><Text {...textProps} str={"services"}/></h1>
+                                <Bar/>
                             </div>
-                        </div>
-                    </div>
-                </section>
-            }
-        </VisibilitySensor>
 
-        <section id={"publications"}>
-            <div className={"in-frame-inner"}>
+                            <div className={"services-container"}>
+                                <Swiper
+                                    spaceBetween={10}
+                                    slidesPerView={1}
+                                    pagination={true}
+                                    modules={[Pagination]}
+                                    onSlideChange={() => console.log('slide change')}
+                                    onSwiper={(swiper) => console.log(swiper)}
 
-                <h1><Text {...textProps} str={"publications"}/></h1>
-                <div className={"color-bar"}>
-                    <Bar/>
-
-                </div>
-                <Swiper
-                    spaceBetween={50}
-                    slidesPerView={"auto"}
-                    onSlideChange={() => console.log('slide change')}
-                    onSwiper={(swiper) => console.log(swiper)}
-                >
-                    {props.publications.map((i, index) => {
-                        return (
-                            <SwiperSlide key={"slide-publication-" + index}>
-                                <article className="publication">
-
-                                    <div className={"publication-header"}>
-                                        <LineaPublication/>
-                                        { lang==="es" ?
-                                            <h1>{i.title}</h1>
-
-                                            :
-
-                                            <h1>{i.title_en}</h1>
+                                    breakpoints={{
+                                        640: {
+                                            slidesPerView: 2,
+                                            spaceBetween: 10
+                                        },
+                                        1024: {
+                                            slidesPerView: 3,
+                                            spaceBetween: 15
+                                        },
+                                        1300: {
+                                            slidesPerView: 3.3,
+                                            spaceBetween: 15
                                         }
+                                    }
+                                    }
+                                >
 
-                                    </div>
-                                    <div className={"publication-content"}>
-                                        {i.authors !== '' && (<div className={"publication-info"}>
-                                            <div className="label"><Text {...textProps} str={"authors"}/>:</div>
-                                            {i.authors} </div>)}
-                                        {i.journal !== '' && (<div className={"publication-info"}>
-                                            <div className="label"><Text {...textProps} str={"journal"}/>:</div>
-                                            {i.journal} </div>)}
-                                        {i.year !== '' && (<div className={"publication-info"}>
-                                            <div className="label"><Text {...textProps} str={"year"}/>:</div>
-                                            {i.year} </div>)}
-                                        {i.doi !== '' && (<div className={"publication-info"}>
-                                            <div className="label"><Text {...textProps} str={"doi"}/>:</div>
-                                            {i.doi} </div>)}
+                                    < SwiperSlide className={"service-card"}>
+                                        <div className={"overlay"}/>
+                                        <Link href={"services-generation"}>
+                                            <article>
+                                                <div className={"services-header"}>
+                                                    <div className={"services-icon"}>
+                                                        <LineaGraph/>
+                                                    </div>
+                                                    <h1><Text {...textProps} str={'services-data-generation'}/></h1>
+                                                </div>
+                                                <div className="services-content">
+                                                    <p>
+                                                        <Text {...textProps} str={'services-data-generation-text'}/>
+                                                    </p>
+
+                                                </div>
+                                                <div className={"services-footer"}>
+                                                    {/*footer*/}
+                                                </div>
 
 
-                                    </div>
-                                    <div className={"publication-footer"}>
-                                        <br/>
-                                        {i.url !== "http://" && i.url !== "" ?
-                                        <Link target={"_blank"} href={i.url}>
-                                            <div className={"dt-button "}>
-                                                 <span>
-                                                    <Text {...textProps} str={"ver-mas"}/>
-                                                 </span>
-                                            </div>
+                                            </article>
                                         </Link>
-                                            : <></>}
+                                    </SwiperSlide>
+                                    <SwiperSlide className={"service-card"}>
+                                        <div className={"overlay"}/>
 
+                                        <Link href={"services-available"}>
+                                            <article className={""}>
+                                                <div className={"services-header"}>
+                                                    <div className={"services-icon"}>
+                                                        <LineaData/>
+                                                    </div>
+                                                    <h1><Text {...textProps} str={'services-data-analysis'}/></h1>
+                                                </div>
+                                                <div className="services-content">
+                                                    <p>
+                                                        <Text {...textProps} str={'services-data-analysis-text'}/>
+                                                    </p>
+
+                                                </div>
+                                                <div className={"services-footer"}>
+                                                    {/*footer*/}
+                                                </div>
+
+
+                                            </article>
+                                        </Link>
+
+                                    </SwiperSlide>
+                                    <SwiperSlide className={"service-card"}>
+                                        <div className={"overlay"}/>
+
+                                        <Link href={"services-database"}>
+
+                                            <article className={""}>
+                                                <div className={"services-header"}>
+                                                    <div className={"services-icon"}>
+                                                        <LineaDb/>
+                                                    </div>
+                                                    <h1><Text {...textProps} str={'services-database-analysis'}/></h1>
+                                                </div>
+                                                <div className="services-content">
+                                                    <p>
+                                                        <Text {...textProps} str={'services-database-analysis-text'}/>
+                                                    </p>
+
+                                                </div>
+                                                <div className={"services-footer"}>
+                                                    {/*footer*/}
+                                                </div>
+
+
+                                            </article>
+                                        </Link>
+                                    </SwiperSlide>
+
+                                </Swiper>
+                            </div>
+
+
+                        </div>
+                    </section>
+                }
+            </VisibilitySensor>
+            <VisibilitySensor partialVisibility={true} offset={{top: 500}}>
+                {({isVisible}) =>
+
+                    <section id="team" ref={teamRef} className={isVisible ? "active" : ""}>
+
+                        <div className={'in-frame-inner'}>
+
+                            <div className={"team-header"}>
+                                <h1><Text {...textProps} str={'team-title'}/></h1>
+                                <p><Text {...textProps} str={'team-text'}/></p>
+                            </div>
+
+                            <div className={"team-members"}>
+                                <div className={"background-arrows"}>
+
+                                    <div className={isVisible ? "team-down active" : "team-down  "}>
+                                        <TeamFlat/>
                                     </div>
-                                </article>
+                                    <div className={isVisible ? "team-up active" : "team-up "}>
+                                        <TeamFlat/>
+                                    </div>
+                                </div>
+                                <div className={"member"}>
+                                    <figure>
+                                        <img src={Member1} alt={"member-1"}/>
+                                    </figure>
+                                    <div className={"member-info"}>
+                                        <p><Text {...textProps} str={'team-member-1-text'}/></p>
 
-                            </SwiperSlide>)
-                    })}
-                    <SwiperSlide key={"slide-publication-last"}></SwiperSlide>
+                                        <h2><Text {...textProps} str={'team-member-1-name'}/></h2>
+                                        <h3><Text {...textProps} str={'team-member-1-position'}/></h3>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                }
+            </VisibilitySensor>
+
+            <section id={"publications"}>
+                <div className={"in-frame-inner"}>
+
+                    <h1><Text {...textProps} str={"publications"}/></h1>
+                    <div className={"color-bar"}>
+                        <Bar/>
+
+                    </div>
 
 
-                </Swiper>
-            </div>
-        </section>
-        <Footer textProps={textProps}/>
-    </>);
+                    {postLoaded ?
+
+
+                        <div className={"publications-container"}>
+                            {props.publications.map((i, index) => {
+                                return (
+                                    <Article key={"publication--" + index} item={i} textProps={textProps} lang={lang}/>
+
+                                )
+                            })}
+                        </div> :
+                        <div>
+                            {isMobile &&
+
+
+                                <div className={"publications-container"}>
+
+                                    {props.publications.filter((p, index) => index < 2).map((i, index) => {
+                                        return (
+                                            <Article key={"publication---" + index} item={i} textProps={textProps}
+                                                     lang={lang}/>
+
+                                        )
+                                    })}
+                                </div>
+                            }
+                            {isSm &&
+
+                                <Swiper
+                                    spaceBetween={50}
+                                    slidesPerView={"auto"}
+                                    onSlideChange={() => console.log('slide change')}
+                                    onSwiper={(swiper) => console.log(swiper)}
+                                >
+                                    {props.publications.map((i, index) => {
+                                        return (
+                                            <SwiperSlide key={"slide-publication-" + index}>
+                                                <Article key={"publication---" + index} item={i} textProps={textProps}
+                                                         lang={lang}/>
+
+
+                                            </SwiperSlide>)
+                                    })}
+                                    <SwiperSlide key={"slide-publication-last"}></SwiperSlide>
+
+
+                                </Swiper>
+                            }
+
+                            <div className={"load-more-container"}>
+
+                                <div className={"load-more"} onClick={() => {
+                                    setPostLoaded(true);
+                                }}>
+
+
+                                    <span><Text {...textProps} str={"load-all-posts"}/> </span>
+                                </div>
+                            </div>
+
+                        </div>
+
+                    }
+
+
+                </div>
+            </section>
+            <Footer textProps={textProps}/>
+        </>
+    );
 }

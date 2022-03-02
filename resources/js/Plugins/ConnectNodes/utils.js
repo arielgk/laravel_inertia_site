@@ -13,8 +13,14 @@ export const drawPath = (svg, path, startX, startY, endX, endY, animations, inde
         if (svg.getAttribute('width') < endX + stroke)
             svg.setAttribute('width', endX + stroke);
 
-        const deltaX = (endX - startX) * 0.17;
-        const deltaY = (endY - startY) * 0.17;
+        let deltaX = (endX - startX) * 0.30;
+        let deltaY = (endY - startY) * 0.30;
+        if (animations && animations.show === false) {
+            deltaX = (endX - startX) * 0.17;
+            deltaY = (endY - startY) * 0.17;
+        }else{
+        }
+
 
         // for further calculations which ever is the shortest distance
         const delta = deltaY < absolute(deltaX) ? deltaY : absolute(deltaX);
@@ -42,50 +48,57 @@ export const drawPath = (svg, path, startX, startY, endX, endY, animations, inde
 
         const length = path.getTotalLength();
         path.setAttribute("stroke-dasharray", length);
+        if (animations && animations.show) {
+            path.setAttribute("stroke-dashoffset", 0);
+        } else {
+
+            // is offset is equal to the path's length, the stroke will be visible
+            // if it isn't equal, the path is not yet drawn entirely
+            let offset = 0;
 
 
-        // is offset is equal to the path's length, the stroke will be visible
-        // if it isn't equal, the path is not yet drawn entirely
-        let offset = 0;
+            if (animations) {
 
 
-        if (animations ) {
+                // animation is current index animation animate progress
+                if (animations.index === index) {
+                    offset = Math.floor(length - (length * animations.progress))
 
-            // animation is current index animation animate progress
-            if (animations.index === index) {
-                offset = Math.floor(length - (length * animations.progress))
+                } else {
+
+
+                    // if direction is up (-1) and index is greater than current animation index
+                    // path should be shown
+                    if (animations.direction === -1 && index > animations.index) {
+                        offset = length;
+                    }
+
+                    if (animations.direction === 1 && index > animations.index) {
+                        offset = length;
+                    }
+                    if (animations.direction === 1 && index < animations.index) {
+                        offset = 0;
+                    }
+
+                }
 
             } else {
-
-
-                // if direction is up (-1) and index is greater than current animation index
-                // path should be shown
-                if (animations.direction === -1 && index > animations.index) {
-                    offset = length;
-                }
-
-                if (animations.direction === 1 && index > animations.index) {
-                    offset = length;
-                }
-                if (animations.direction === 1 && index < animations.index) {
-                    offset = 0;
-                }
-
+                offset = length;
             }
-        } else {
-            offset = length;
+
+
+            path.setAttribute("stroke-dashoffset", offset + .9);
+
         }
-
-
-        path.setAttribute("stroke-dashoffset", offset+.9);
-
     }
 ;
 
 export const connectElements = (container, svg, path, startElem, endElem, animations, index) => {
     // console.log(animations, "animations in utils");
     // if first element is lower than the second, swap!
+    if(startElem== null || endElem == null) return;
     if (
+
         startElem.getBoundingClientRect().top > endElem.getBoundingClientRect().top
     ) {
         const temp = startElem;

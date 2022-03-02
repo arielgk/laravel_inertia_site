@@ -1,9 +1,8 @@
-.graph-s-1-container {
+.graph-s-2-container {
 
-    @apply block sm:hidden absolute top-[-200px] left-[0] w-full z-[-1] ;
+    @apply block sm:hidden  ;
     svg{
-        width: 88%;
-        height: 800px!important;
+
     }
 
 }

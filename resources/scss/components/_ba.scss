@@ -1,31 +1,25 @@
 section#impact{
-    @apply md:pt-[3rem]  xl:pt-[3rem]  2xl:pt-[3rem] overflow-hidden;
+    @apply md:pt-[1rem]  xl:pt-[1rem]  2xl:pt-[1rem] overflow-hidden;
 
     .container {
         @apply w-full;
     }
     .elements {
-        @apply w-full;
+        @apply w-full rounded-[10px] relative;
 
-        //max-width: 500px;
         box-sizing: border-box;
-        //padding: 20px;
         margin: 0 auto;
-        border-radius: 10px;
-        background: #222;
-        position: relative;
     }
 
+
     .compare-compo{
-        position: absolute;
-        top:200px;
-        left: 0;
-        width: 100%;
-        //height: 100%;
+
+        @apply absolute top-[200px] left-0 w-full;
+
 
     }
     .roe {
-        display: flex;
+        @apply flex ;
         justify-content: space-between;
     }
 
@@ -33,48 +27,47 @@ section#impact{
         z-index: 11;
         border-radius: 5px;
     }
+    .element0{
+        @apply hidden  sm:block;
+    }
     .element1 {
-        background: yellow;
+        @apply ml-[3rem] sm:ml-0;
     }
     .element2 {
-        background: orange;
     }
     .element3 {
-        background: yellow;
     }
     .element4 {
-        background: orange;
     }
 
     .element5 {
-        background: yellow;
     }
     .element6 {
-        background: orange;
     }
     .element7 {
-        background: yellow;
     }
     .element8 {
-        background: orange;
+    }
+    .element11{
+        @apply relative ml-[3rem] top-[-20px] w-[30px] h-[30px] sm:top-0 sm:w-0 h-0;
+        svg{
+            @apply w-[.5rem] h-[.5rem];
+        }
     }
 
     .space {
-        height: 60rem;
+        @apply h-[60rem] sm:h-[60rem];
     }
     .space2 {
-        height: 31rem;
+        @apply h-[31rem] sm:h-[31rem];
+
     }
     .parallax_ba_item{
-        display: flex;
-        justify-content: center;
-        position: relative;
-        //left:8rem;
-        background: #191822;
-        width: 100%;
+
+        @apply flex justify-center relative bg-[#191822] w-[200%] sm:w-full right-[25%] sm:right-0;
+
         svg{
             @apply p-[2rem] w-full;
-            //width: 100%;
         }
     }
 
@@ -89,12 +82,15 @@ section#impact{
         content: "\e5c5";
     }
     .parallax_ba_item {
-        @apply pt-[5vh];
-
+        @apply pt-0 sm:pt-[100px];
+        >div:nth-child(2){
+            @apply w-full ;
+        }
 
         &.nok{
             .info-parallax-item {
-                left: 14rem;
+                @apply left-[5rem] sm:left-[14rem];
+
                 h1{
                     @apply font-light w-[9rem];
                 }
@@ -102,18 +98,14 @@ section#impact{
         }
         .info-parallax-item {
             .bar-container{
-                @apply absolute top-[-8vh] left-[-2rem];
+                @apply absolute top-[-60px] left-[-2rem];
                 svg{
                     @apply w-full;
                     @apply h-full;
                 }
             }
-            @apply absolute top-[5vh] left-[30rem];
-            //position: absolute;
-            //top: 0rem;
-            //left: 30rem;
+            @apply absolute hidden sm:block top-0  sm:top-[45px] left-0 sm:left-[30rem];
             h1{
-
                 @apply text-[1.5rem] w-[9rem] font-bold;
             }
 

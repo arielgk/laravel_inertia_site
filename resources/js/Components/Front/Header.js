@@ -8,13 +8,22 @@ import Hamburguer from "@/Components/Front/SVGS/hamburguer";
 import Menu from "@/Components/Front/Menu";
 import Logo from "@/Components/Front/SVGS/Logo";
 import {Link as ScrollLink} from "react-scroll";
-export default function Header({textProps, locale, language, setLang, activeItem}) {
+import {useMediaQuery} from "react-responsive";
+export default function Header({textProps, locale, language, setLang, activeItem, setCurrentActiveSection}) {
 
 
     const [menuOpen, setMenuOpen] = React.useState(false);
 
 
     const [active, setActive] = React.useState("services-database");
+
+    const isMobile = useMediaQuery({query: '(max-width: 639px)'});
+    const isSm = useMediaQuery({query: '(min-width: 640px)'});
+
+    const onLinkActive = (activeItem) => {
+        console.log("activeItem", activeItem);
+    }
+
     const handleLangChange = () => {
 
         const headers = new Headers({
@@ -54,7 +63,7 @@ export default function Header({textProps, locale, language, setLang, activeItem
             <div className="in-frame">
                 {activeItem === "index" ?
 
-                    <ScrollLink activeClass="active" to="hero" spy smooth>
+                    <ScrollLink activeClass="active" to="hero" spy smooth onSetActive={setCurrentActiveSection}>
                         <Logo/>
 
                     </ScrollLink>
@@ -66,13 +75,18 @@ export default function Header({textProps, locale, language, setLang, activeItem
                         </div>
                     </Link>
                 }
+                {isMobile &&
+                    <Hamburguer onClick={() => {
+                        setMenuOpen(true)
+                    }}/>
+                }
                 <nav>
                     <ul>
                         <li className={activeItem === "wwd" ? " active item" : 'item'}>
 
                             {activeItem==="index" ?
 
-                            <ScrollLink activeClass="active" to="what-we-do" offset={-50} spy smooth>
+                            <ScrollLink activeClass="active" to="what-we-do" offset={-50} spy smooth onSetActive={setCurrentActiveSection}>
                                 <Text {...textProps} str={"what-we-do"}/>
 
                             </ScrollLink>
@@ -87,7 +101,7 @@ export default function Header({textProps, locale, language, setLang, activeItem
                         <li className={activeItem === "impact" ? " active item" : 'item'}>
                             {activeItem === "index" ?
 
-                                <ScrollLink activeClass="active" to="impact" spy smooth>
+                                <ScrollLink activeClass="active" to="impact" spy smooth onSetActive={setCurrentActiveSection}>
                                     <Text {...textProps} str={"impact"}/>
 
                                 </ScrollLink>
@@ -101,7 +115,7 @@ export default function Header({textProps, locale, language, setLang, activeItem
                         <li className={activeItem === "services" ? " active item" : 'item'}>
                             {activeItem === "index" ?
 
-                                <ScrollLink activeClass="active" to="services" offset={0}  spy  smooth>
+                                <ScrollLink activeClass="active" to="services" offset={0}  spy  smooth onSetActive={setCurrentActiveSection}>
                                     <Text {...textProps} str={"services"}/>
 
                                 </ScrollLink>
@@ -115,7 +129,7 @@ export default function Header({textProps, locale, language, setLang, activeItem
                         <li className={activeItem === "team" ? " active item" : 'item'}>
                             {activeItem === "index" ?
 
-                                <ScrollLink activeClass="active" to="team" spy smooth>
+                                <ScrollLink activeClass="active" to="team" spy smooth onSetActive={setCurrentActiveSection}>
                                     <Text {...textProps} str={"team"}/>
 
                                 </ScrollLink>
@@ -129,7 +143,7 @@ export default function Header({textProps, locale, language, setLang, activeItem
                         <li className={activeItem === "publications" ? " active item" : 'item'}>
                             {activeItem === "index" ?
 
-                                <ScrollLink activeClass="active" to="publications" spy  smooth>
+                                <ScrollLink activeClass="active" to="publications" spy  smooth onSetActive={setCurrentActiveSection}>
                                     <Text {...textProps} str={"publications"}/>
 
                                 </ScrollLink>

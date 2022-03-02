@@ -3,6 +3,14 @@
 
 $border-size: 2px;
 .toggle-el {
+
+    &:hover{
+        .lang-label {
+
+
+            @apply text-white;
+        }
+    }
     > * {
         user-select: none;
     }

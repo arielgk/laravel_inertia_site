@@ -17,7 +17,7 @@ section#footer {
                 transform: rotate(90deg);
             }
         }
-        @apply relative w-[30rem] ml-[11rem]  ;
+        @apply relative w-[30rem] mt-[2rem] sm:mt-0 ml-[4rem] sm:ml-[11rem]  ;
         .footer-block {
             @apply mb-[2rem];
         }

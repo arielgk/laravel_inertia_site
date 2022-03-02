@@ -11,11 +11,12 @@ module.exports = {
     theme: {
         extend: {
             screens: {
+
                 'xl': '1366px',
-                // => @media (min-width: 1280px) { ... }
+
 
                 '2xl': '1800px',
-                // => @media (min-width: 1536px) { ... }
+
                 '3xl': '2400px',
             },
 

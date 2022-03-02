@@ -8,18 +8,22 @@ import ParallaxBA from "@/Components/Front/ParallaxBA";
 import ParallaxBAB from "@/Components/Front/ParallaxBAB";
 import ChevronLeft from "@/Components/Front/SVGS/ChevronLeft";
 import ChevronRight from "@/Components/Front/SVGS/ChevronRight";
+import Circle from "@/Components/Front/SVGS/Circle";
+import {useMediaQuery} from "react-responsive";
 
 
 const DemoCreateEls = ({textProps}) => {
 
     const [toggle, setToggle] = useState(false);
     const [, updateState] = useState();
-    const [value, setValue] = useState(35);
 
     const [inc, setInc] = useState(0);
     const [off, setOff] = useState(true);
     const [loaded, setLoaded] = useState(false);
     const [animations, setAnimations] = useState(null);
+    const isSm = useMediaQuery({query: '(min-width: 640px)'})
+    const isMobile = useMediaQuery({query: '(max-width: 639px)'});
+    const [value, setValue] = useState(isMobile ? 50 : 35);
 
     useEffect(() => {
         // console.log(animations, "animations in useEffect");
@@ -50,11 +54,15 @@ const DemoCreateEls = ({textProps}) => {
                             // markers: {startColor: "white", endColor: "white"},
                             scrub: true,
                             start: "top center",
-                            end: "bottom center",
+                            end: "bottom bottom",
                             onUpdate: self => {
-                                setAnimations({index: 0, progress: self.progress.toFixed(3), direction: self.direction})
+                                if (isSm) {
+                                    setAnimations({index: 0, progress: self.progress.toFixed(3), direction: self.direction, show:false})
 
+                                } else {
+                                    setAnimations({index: 0, progress: 100, direction: self.direction, show:true})
 
+                                }
                             },
 
 
@@ -68,12 +76,17 @@ const DemoCreateEls = ({textProps}) => {
                         trigger: "#path2",
                         // markers: {startColor: "white", endColor: "white"},
                         scrub: true,
-                        start: "top center",
-                        end: "bottom center",
+                        start: "top bottom-=100px",
+                        end: "bottom bottom",
                         onUpdate: self => {
-                            setAnimations({index: 1, progress: self.progress.toFixed(3), direction: self.direction})
 
+                            if (isSm) {
+                                setAnimations({index: 1, progress: self.progress.toFixed(3), direction: self.direction, show:false})
 
+                            } else {
+                                setAnimations({index: 1, progress: 100, direction: self.direction,show:true})
+
+                            }
                         },
 
 
@@ -87,12 +100,17 @@ const DemoCreateEls = ({textProps}) => {
                             trigger: "#path3",
                             // markers: {startColor: "white", endColor: "white"},
                             scrub: true,
-                            start: "top center",
-                            end: "bottom center",
+                            start: "top bottom-=100px",
+                            end: "bottom bottom",
                             onUpdate: self => {
-                                setAnimations({index: 2, progress: self.progress.toFixed(3), direction: self.direction})
 
+                                if (isSm) {
+                                    setAnimations({index: 2, progress: self.progress.toFixed(3), direction: self.direction, show:false})
 
+                                } else {
+                                    setAnimations({index: 2, progress: 100, direction: self.direction, show: true})
+
+                                }
                             },
 
 
@@ -101,7 +119,7 @@ const DemoCreateEls = ({textProps}) => {
                     }
                 )
             }
-        }, [loaded]
+        }, [loaded, isSm]
     )
     return (
         <div className="container-el">
@@ -120,7 +138,7 @@ const DemoCreateEls = ({textProps}) => {
 
                         handleAfter={<div className=" w-1 bottom-0 h-full"/>}
                         handleBefore={<div className=" w-1 bottom-0 h-full"/>}
-                        aspectRatio={1/ 1}
+                        aspectRatio={1 / (isSm ? 1 : 2)}
                         onlyHandleDraggable={true}
                         handle={(props) => {
                             return (
@@ -159,7 +177,11 @@ const DemoCreateEls = ({textProps}) => {
 
             <div className="elements">
                 <div className="roe">
-                    <div className="element element11"/>
+                    <div className="element element11">
+                        {isMobile &&
+                            <Circle/>
+                        }
+                    </div>
                 </div>
             </div>
             <ReactConnectElements
