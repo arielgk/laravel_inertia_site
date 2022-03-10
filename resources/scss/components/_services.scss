@@ -9,7 +9,12 @@
         @apply bg-[#352EAC];
     }
 
-    .in-frame-inner {
+
+    .background-arrows {
+        @apply top-[961px] ;
+    }
+
+        .in-frame-inner {
         position: relative;
     }
 

@@ -31,11 +31,11 @@ const ParallaxBA = ({textProps}) => {
             <Parallax hoverOnly>
                 <RWE_bg data-depth={.7}/>
                 <RweEllipsis data-depth={.3}/>
-                <RweInfos data-depth={.3}/>
+                <RweInfos lang={textProps.lang} data-depth={.3}/>
                 <RweFar data-depth={.4}/>
                 <RweBack data-depth={.3}/>
                 <RweMiddle data-depth={0.2}/>
-                <RweTop data-depth={.1}/>
+                <RweTop lang={textProps.lang}  data-depth={.1}/>
 
                 {/*<img src="https://p.kindpng.com/picc/s/119-1198500_transparent-red-moon-clipart-blood-moon-transparent-background.png" data-depth="0.5"/>*/}
             </Parallax>

@@ -18,9 +18,9 @@ const ParallaxBAB = ({textProps}) => {
                 </h1>
             </div>
             <Parallax hoverOnly>
-                <RweInfosNok data-depth={.3}/>
-                <RweMiddleNok data-depth={0.2}/>
-                <RweTopNok data-depth={.1}/>
+                <RweInfosNok lang={textProps.lang} data-depth={.3}/>
+                <RweMiddleNok lang={textProps.lang} data-depth={0.2}/>
+                <RweTopNok lang={textProps.lang} data-depth={.1}/>
             </Parallax>
         </div>
     )

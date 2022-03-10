@@ -498,6 +498,15 @@ export default function Index(props) {
 
 
                         </div>
+                        {/*<div className={"background-arrows"}>*/}
+
+                        {/*    <div className={isVisible ? "team-down active" : "team-down  "}>*/}
+                        {/*        <TeamFlat/>*/}
+                        {/*    </div>*/}
+                        {/*    <div className={isVisible ? "team-up active" : "team-up "}>*/}
+                        {/*        <TeamFlat/>*/}
+                        {/*    </div>*/}
+                        {/*</div>*/}
                     </section>
                 }
             </VisibilitySensor>
@@ -528,9 +537,9 @@ export default function Index(props) {
                                         <img src={Member1} alt={"member-1"}/>
                                     </figure>
                                     <div className={"member-info"}>
-                                        <p><Text {...textProps} str={'team-member-1-text'}/></p>
+                                        <p> <Text {...textProps} str={'team-member-1-text'}/></p>
 
-                                        <h2><Text {...textProps} str={'team-member-1-name'}/></h2>
+                                        <h2><a target={"_blank"} href={textProps.language['es']['team-member-1-linkedin']}><Text {...textProps} str={'team-member-1-name'}/></a></h2>
                                         <h3><Text {...textProps} str={'team-member-1-position'}/></h3>
                                     </div>
                                 </div>

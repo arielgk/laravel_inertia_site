@@ -38,7 +38,7 @@ const RweTop = (props) => (
                 letterSpacing="0em"
             >
                 <tspan x={350.337} y={420.6}>
-                    {"PACIENTES"}
+                    {props.lang === "es" ? "PACIENTES": "PATIENTS"}
                 </tspan>
             </text>
         </svg>

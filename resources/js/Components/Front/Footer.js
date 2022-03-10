@@ -32,7 +32,8 @@ const Footer = ({textProps, locale}) => {
                         </div>
                         <div className="footer-block">
                             <h3><Text {...textProps} str={"contact"}/></h3>
-                            <p><Text {...textProps} str={"email"}/></p>
+                            <p><a href={"mailto:"+textProps.language['es'].email}><Text {...textProps} str={"email"}/></a>
+                            </p>
                         </div>
 
                         <h4><Text {...textProps} str={'copyright'}/></h4>

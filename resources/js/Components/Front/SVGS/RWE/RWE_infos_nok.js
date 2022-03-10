@@ -24,7 +24,7 @@ const RweInfosNok = (props) => (
             letterSpacing="0em"
         >
             <tspan x={226.412} y={204.5}>
-                {"PROFESIONALES"}
+                {props.lang === "es" ? "PROFESIONALES": "PROFESSIONALS"}
             </tspan>
         </text>
         <path
@@ -42,7 +42,7 @@ const RweInfosNok = (props) => (
             letterSpacing="0em"
         >
             <tspan x={528.086} y={199}>
-                {"COMPA\xD1\xCDAS"}
+                {props.lang === 'es'? "COMPA\xD1\xCDAS": "COMPANIES"}
             </tspan>
         </text>
         <path
@@ -60,7 +60,7 @@ const RweInfosNok = (props) => (
             letterSpacing="0em"
         >
             <tspan x={646.267} y={425}>
-                {"ASOCIACIONES"}
+                {props.lang === "es" ? "ASOCIACIONES": "ASSOCIATIONS"}
             </tspan>
         </text>
         <path
@@ -73,7 +73,7 @@ const RweInfosNok = (props) => (
                 style={{
                     whiteSpace: "pre",
                 }}
-                fontWeight="bold"
+
             >
                 <tspan x={530.194} y={638}>
                     {"MAKERS"}
@@ -104,8 +104,8 @@ const RweInfosNok = (props) => (
             fontSize={10}
             letterSpacing="0em"
         >
-            <tspan x={248.382} y={629}>
-                {"FINANCIADORES"}
+            <tspan x={props.lang ==="es"? 248.382: 270} y={629}>
+                {props.lang ==="es"? "FINANCIADORES": "PAYERS"}
             </tspan>
         </text>
         <path
@@ -118,10 +118,10 @@ const RweInfosNok = (props) => (
                 style={{
                     whiteSpace: "pre",
                 }}
-                fontWeight="bold"
+
             >
-                <tspan x={136.299} y={433.5}>
-                    {"DE SALUD"}
+                <tspan x={props.lang==="es" ? 136.299: 129 } y={433.5}>
+                    {props.lang==="es" ?"DE SALUD":"INSTITUTIONS"}
                 </tspan>
             </text>
             <text
@@ -130,8 +130,8 @@ const RweInfosNok = (props) => (
                     whiteSpace: "pre",
                 }}
             >
-                <tspan x={124.268} y={418.5}>
-                    {"INSTITUCIONES\n"}
+                <tspan x={props.lang==="es"? 124.268: 130 } y={418.5}>
+                    {props.lang==="es"? "INSTITUCIONES\n": "HEALTHCARE\n"}
                 </tspan>
             </text>
         </g>
