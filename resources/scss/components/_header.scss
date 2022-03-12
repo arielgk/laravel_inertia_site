@@ -2,6 +2,7 @@ header {
 
     @apply fixed top-0 flex items-center z-20 left-0 w-full h-[14vh] bg-[#191822];
     .hamb-container {
+        width: 30px;
         &:hover{
             @apply cursor-pointer;
             svg{

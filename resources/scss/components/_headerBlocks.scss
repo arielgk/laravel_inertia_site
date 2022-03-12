@@ -1,0 +1,66 @@
+.blocks {
+    @apply w-[80%] sm:hidden h-[4px] fixed top-0 right-0 z-[30] overflow-hidden;
+
+    .block {
+
+        @apply w-[30px] h-[4px] absolute top-0 right-[45px] z-[1];
+    }
+
+    &.open .block {
+
+        transform: translateX(0);
+        transition: .75s ease-in;
+        transition-delay: .5s;
+
+
+    }
+
+    .block {
+
+        transition: .50s ease-out;
+        transition-delay: 0s;
+    }
+
+
+    .block:nth-child(1) {
+        @apply bg-[#383dc6]
+    }
+
+    .block:nth-child(2) {
+        @apply bg-[#5218aa]
+    }
+
+    .block:nth-child(3) {
+        @apply bg-[#b2179c]
+    }
+
+    .block:nth-child(4) {
+        @apply bg-pink
+    }
+
+    &.open {
+        .block {
+
+        }
+
+        .block:nth-child(1) {
+            transform: translateX(50px);
+            width: 30%;
+        }
+        .block:nth-child(2) {
+            transform: translateX(20px);
+            width: 260px;
+        }
+
+        .block:nth-child(3) {
+            transform: translateX(-114px);
+            width: 150px;
+        }
+
+        .block:nth-child(4) {
+            transform: translateX(-200%);
+            width: 30%;
+        }
+    }
+
+}

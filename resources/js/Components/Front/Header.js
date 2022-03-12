@@ -56,7 +56,20 @@ export default function Header({textProps, locale, language, setLang, activeItem
     }, [activeItem])
     return (
         <header>
-            <Menu textProps={textProps} active={active} open={menuOpen} setMenuOpen={setMenuOpen}/>
+
+            <div className={ menuOpen ? "blocks open" : "blocks"}>
+                <span className={"block"}></span>
+                <span className={"block"}></span>
+                <span className={"block"}></span>
+                <span className={"block"}></span>
+
+            </div>
+
+
+            <Menu  lang={locale} handleLangChange={handleLangChange} textProps={textProps} active={active} open={menuOpen} setMenuOpen={setMenuOpen}/>
+
+
+
             <div className={"box"}/>
 
 
@@ -76,9 +89,11 @@ export default function Header({textProps, locale, language, setLang, activeItem
                     </Link>
                 }
                 {isMobile &&
-                    <Hamburguer onClick={() => {
-                        setMenuOpen(true)
-                    }}/>
+                    <div id={"nav-icon"} className={menuOpen ? "open mobile": "mobile"} onClick={()=>{setMenuOpen(!menuOpen)}}>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
                 }
                 <nav>
                     <ul>
@@ -155,14 +170,22 @@ export default function Header({textProps, locale, language, setLang, activeItem
                             }
                         </li>
                         <li>
-                            <Toggle lang={locale}handleLangChange={handleLangChange}/>
+                            <Toggle lang={locale} handleLangChange={handleLangChange}/>
 
                         </li>
                         <li className={"hamb-container"}>
                             <div className={"box"}/>
-                            <Hamburguer onClick={() => {
-                                setMenuOpen(true)
-                            }}/>
+
+                            <div id={"nav-icon"} className={menuOpen ? "open": ""} onClick={()=>{setMenuOpen(!menuOpen)}}>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+
+
+                            {/*<Hamburguer onClick={() => {*/}
+                            {/*    setMenuOpen(true)*/}
+                            {/*}}/>*/}
 
                         </li>
                     </ul>

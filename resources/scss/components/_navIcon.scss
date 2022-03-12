@@ -1,0 +1,77 @@
+#nav-icon {
+    position: absolute;
+    z-index: 20;
+    width: 30px;
+    height: 21px;
+    margin: 10px auto;
+
+    transform: rotate(0deg);
+
+    transition: .75s ease-in-out;
+    cursor: pointer;
+}
+
+#nav-icon span {
+    display: block;
+    position: absolute;
+    height: 2px;
+    width: 100%;
+    background: #adabb9;
+    border-radius: 1px;
+    opacity: 1;
+    left: 0;
+
+    transform: rotate(0deg);
+
+    transition: .75s ease-in-out;
+}
+
+/* Icon 4 */
+
+#nav-icon4 {
+}
+
+#nav-icon span:nth-child(1) {
+    top: 0px;
+    -webkit-transform-origin: left center;
+
+    transform-origin: left center;
+}
+
+#nav-icon span:nth-child(2) {
+    top: 10px;
+    -webkit-transform-origin: left center;
+
+    transform-origin: left center;
+}
+
+#nav-icon span:nth-child(3) {
+    top: 21px;
+    -webkit-transform-origin: left center;
+
+    transform-origin: left center;
+}
+
+#nav-icon.open span:nth-child(1) {
+
+    transform: rotate(45deg);
+    top: 0px;
+    left: 0px;
+}
+
+#nav-icon.open span:nth-child(2) {
+    width: 0%;
+    opacity: 0;
+}
+
+#nav-icon.open span:nth-child(3) {
+
+    transform: rotate(-45deg);
+    top: 21px;
+    left: 0px;
+}
+
+#nav-icon.mobile {
+    right: 45px;
+    top: 35px;
+}
