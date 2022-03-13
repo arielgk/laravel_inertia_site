@@ -3,7 +3,7 @@
 
 #what-we-do {
     position: relative;
-    @apply md:h-[790px] xl:h-[840px]  2xl:h-[778px] 3xl:h-[750px] ;
+    @apply md:h-[790px] xl:h-[840px]  2xl:h-[778px] 3xl:h-[750px] sm:overflow-hidden xl:overflow-visible;
     @apply md:pt-[200px] xl:pt-[200px]  2xl:pt-[200px] 3xl:pt-[200px];
 
 
@@ -32,7 +32,7 @@
 
 .what-we-do {
 
-    @apply ml-[2rem] sm:ml-0 relative top-[5rem] sm:top-0;
+    @apply ml-[2rem] sm:ml-[2rem] md:ml-[2rem] lg:ml-[2rem] xl:ml-0 relative top-[5rem] sm:top-0;
     h1 {
         @apply text-pink text-[1.5rem]  uppercase font-bold pt-[3rem] ;
         font-family: "Poppins", sans-serif;
@@ -40,9 +40,9 @@
     }
 
     p {
-        @apply text-newwhite text-[1rem] ;
+        @apply text-newwhite text-[1rem] w-[24rem] sm:w-[20rem] md:w-[20rem] lg:w-[24rem];
         font-family: "Poppins", sans-serif;
-        max-width: 24rem;
+        //max-width: 24rem;
 
 
     }
@@ -125,7 +125,7 @@
 }
 
 .impact-header {
-    @apply pt-32 sm:pt-0 px-8 sm:px-0 flex flex-col items-center justify-center xl:pt-8 2xl:pt-8;
+    @apply pt-[10rem] sm:pt-0 px-8 sm:px-0 flex flex-col items-center justify-center xl:pt-8 2xl:pt-8;
     h1 {
         @apply w-full sm:w-96 text-[1.8rem] mt-[1rem] text-left  sm:text-center uppercase font-normal pb-[1rem] leading-[2.2rem] sm:leading-[1.85rem];
         span {
@@ -164,7 +164,7 @@
     @apply flex justify-center flex-wrap pt-0 sm:pt-0;
 
     &.processing {
-        @apply pt-[162px]  2xl:pt-[162px] 3xl:pt-[162px] ;
+        @apply pt-[162px]  sm:pt-[1.5rem] md:pt-[2rem] xl:pt-[162px]  2xl:pt-[162px] 3xl:pt-[162px] ;
 
         //.available-data.processing-item{
         //    width: 80%;
@@ -193,7 +193,7 @@
 
             p {
 
-                @apply w-80 text-center sm:text-left;
+                @apply w-80 sm:w-[16rem] xl:w-80 text-center sm:text-left;
             }
         }
     }
@@ -208,7 +208,7 @@
     }
 
     p {
-        @apply w-72 font-light text-newwhite text-[1rem] ;
+        @apply w-72 sm:w-[10rem] xl:w-72 font-light text-newwhite text-[1rem] ;
     }
 }
 

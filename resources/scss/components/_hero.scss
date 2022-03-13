@@ -1,7 +1,7 @@
 
 @tailwind components;
 .hero {
-    @apply h-[900px] md:h-screen pt-header 3xl:h-[80vh];
+    @apply h-[900px] sm:h-[700px] md:h-[700px] lg:h-screen pt-header 3xl:h-[80vh] overflow-hidden;
 
     .rive-container{
         @apply absolute flex items-end sm:items-center top-[-10px] right-0 sm:top-0 w-[100%] sm:w-[52.4%] h-[100vh];
@@ -14,12 +14,11 @@
 
     }
 
-    overflow: hidden;
 
     .hero-content {
         @apply pt-[4.4rem] md:pt-[10rem] xl:pt-[10rem] 2xl:pt-[12rem];
         .hero-title {
-            @apply  text-[4rem] sm:text-[5rem]  leading-[3.75rem] sm:leading-[5rem] xl:text-[5.625rem] 2xl:text-[8.125rem] 2xl:leading-[8rem] uppercase mb-0 font-extralight xl:leading-[5rem];
+            @apply  text-[4rem] leading-[3.75rem]   sm:text-[4rem] sm:leading-[4rem]  md:text-[5rem]   md:leading-[5rem] xl:text-[5.625rem] 2xl:text-[8.125rem] 2xl:leading-[8rem] uppercase mb-0 font-extralight xl:leading-[5rem];
             &.text-1{
                 @apply text-darkpink;
             }
@@ -33,7 +32,8 @@
 
 
         .hero-subtitle {
-            @apply mt-8 text-[1rem] sm:text-[1.375rem] text-newwhite leading-[1.5rem] font-light  w-[20rem] sm:w-[29.125rem];
+            @apply mt-8 text-[1rem] leading-[1.5rem]  sm:text-[1.3rem] sm:leading-[1.5rem]
+            md:text-[1.375rem] md:leading-[1.5rem] text-newwhite font-light  w-[20rem]  sm:w-[20rem] md:w-[20rem] lg:w-[30rem];
 
         }
 

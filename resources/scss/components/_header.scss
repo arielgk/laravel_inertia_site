@@ -38,7 +38,7 @@ header {
 
         nav {
             //width: 50%;
-            @apply md:w-[59%]  xl:w-[57%] 2xl:w-[40%] hidden xl:block md:block;
+            @apply  md:w-[67%] lg:w-[59%]  xl:w-[57%] 2xl:w-[40%] hidden xl:block md:block;
 
             ul {
                 @apply flex justify-between;

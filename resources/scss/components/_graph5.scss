@@ -1,5 +1,5 @@
 .graph-container {
-    @apply absolute hidden sm:block top-[3rem] w-full right-0 z-[-1];
+    @apply absolute hidden sm:block sm:px-[2rem] top-[3rem] sm:top-0 md:top-[-1rem] lg:top-[3rem]  sm:px-[2rem] xl:px-0 w-full right-0 z-[-1];
     //position: absolute;
     //top: -94px;
     //

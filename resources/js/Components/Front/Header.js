@@ -21,7 +21,6 @@ export default function Header({textProps, locale, language, setLang, activeItem
     const isSm = useMediaQuery({query: '(min-width: 640px)'});
 
     const onLinkActive = (activeItem) => {
-        console.log("activeItem", activeItem);
     }
 
     const handleLangChange = () => {
@@ -42,8 +41,7 @@ export default function Header({textProps, locale, language, setLang, activeItem
 
         axios(route('lang.switch', {lang: locale === 'en' ? 'es' : 'en'}), requestOptions)
             .then(result => {
-                console.log(result.data.success);
-                console.log(result.data.lang)
+
                 setLang(result.data.lang);
 
             }).catch((e) => {

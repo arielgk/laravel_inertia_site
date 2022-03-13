@@ -11,7 +11,6 @@ import TrashedMessage from '@/Shared/TrashedMessage';
 
 const Edit = () => {
     const {publication} = usePage().props;
-    console.log(publication);
     const {data, setData, errors, put, processing} = useForm(()=>{
 
         return {

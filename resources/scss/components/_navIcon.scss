@@ -1,14 +1,8 @@
 #nav-icon {
-    position: absolute;
-    z-index: 20;
-    width: 30px;
-    height: 21px;
-    margin: 10px auto;
 
     transform: rotate(0deg);
-
     transition: .75s ease-in-out;
-    cursor: pointer;
+    @apply absolute z-[20] w-[30px] h-[21px] mx-auto my-[10px] cursor-pointer 3xl:z-[1];
 }
 
 #nav-icon span {

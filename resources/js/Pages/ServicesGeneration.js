@@ -3,7 +3,7 @@ import AppLayout from '@/Layouts/AppLayout'
 import useLang from "@/Hooks/useLang";
 import Text from "@/Components/Front/Text";
 import DataScience from "@/Components/Front/SVGS/Services/DataScience";
-import {Link} from "@inertiajs/inertia-react";
+import {Head, Link} from "@inertiajs/inertia-react";
 import ChevronRight from "@/Components/Front/SVGS/ChevronRight";
 import LineaData2 from "@/Components/Front/SVGS/LineaData2";
 import ArrowBack from "@/Components/Front/SVGS/ArrowBack";
@@ -24,7 +24,10 @@ export default function ServicesAvailable(props) {
 
 
     return (
-        <AppLayout {...props}>
+        <>
+
+
+
             <Header textProps={textProps} locale={lang} language={props.language} setLang={setLang} activeItem={"services-available"}/>
 
             <section id="data-science" className={"services-page generation"}>
@@ -104,7 +107,6 @@ export default function ServicesAvailable(props) {
                     </div>
                 </div>
             </section>
-        </AppLayout>
-
+</>
     )
 }

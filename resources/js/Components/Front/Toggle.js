@@ -4,7 +4,6 @@ import gsap from "gsap";
 
 const Toggle = ({handleLangChange, lang}) => {
 
-    console.log("Toggle lang: ", lang);
     const [active, setActive] = useState(0);
     const el = useRef()
 

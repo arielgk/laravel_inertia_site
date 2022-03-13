@@ -7,7 +7,6 @@ import Pagination from '@/Shared/Pagination';
 
 const Index = () => {
     const { publications } = usePage().props;
-    console.log(publications)
     const {
         data,
     } = publications;

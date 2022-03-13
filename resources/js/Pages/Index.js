@@ -396,8 +396,7 @@ export default function Index(props) {
                                     slidesPerView={1}
                                     pagination={true}
                                     modules={[Pagination]}
-                                    onSlideChange={() => console.log('slide change')}
-                                    onSwiper={(swiper) => console.log(swiper)}
+
 
                                     breakpoints={{
                                         640: {
@@ -590,8 +589,7 @@ export default function Index(props) {
                                 <Swiper
                                     spaceBetween={50}
                                     slidesPerView={"auto"}
-                                    onSlideChange={() => console.log('slide change')}
-                                    onSwiper={(swiper) => console.log(swiper)}
+
                                 >
                                     {props.publications.map((i, index) => {
                                         return (

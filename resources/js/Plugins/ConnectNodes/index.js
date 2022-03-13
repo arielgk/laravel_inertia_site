@@ -67,7 +67,7 @@ export default class ReactConnectElements extends PureComponent {
         //     console.log(this.props.animations[index].progress, 'progress');
         //     return this.props.animations[index].progress;
         // }
-        console.log(this.state.animations.find(i => i.index = index), 'progress');
+        // console.log(this.state.animations.find(i => i.index = index), 'progress');
 
         // //
         //  console.log(this.props.animations.filter(i=>i.index === index), "this");

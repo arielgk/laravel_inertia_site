@@ -6,7 +6,7 @@ import useLang from "@/Hooks/useLang";
 export default function AppLayout(props) {
     const [lang, setLang] = useLang(props.locale);
 
-    console.log(props.locale)
+
     const textProps = {
         lang: lang, language: props.language,
     };

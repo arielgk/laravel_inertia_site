@@ -59,7 +59,9 @@ section#impact{
         @apply h-[60rem] sm:h-[60rem];
     }
     .space2 {
-        @apply h-[31rem] sm:h-[31rem];
+        //@apply h-[31rem] sm:h-[31rem];
+        @apply h-[31rem] sm:h-[15rem] xl:h-[31rem] ;
+
 
     }
     .parallax_ba_item{
