@@ -11,6 +11,8 @@ import Masonry from "react-masonry-css";
 import Header from "@/Components/Front/Header";
 import Corner from "@/Components/Front/SVGS/Corner";
 import Gad from "@/Components/Front/PNGS/grad-registry.png";
+import ChevronRightAlt from "@/Components/Front/SVGS/ChevronRightAlt";
+import {useMediaQuery} from "react-responsive";
 
 export default function ServicesAvailable(props) {
 
@@ -20,6 +22,14 @@ export default function ServicesAvailable(props) {
     const textProps = {
         lang: lang, language: props.language,
     };
+    const isMobile = useMediaQuery({query: '(max-width: 639px)'});
+    const isMobileAndTabletPortrait = useMediaQuery({query: '(max-width: 1023px)'});
+    const isSm = useMediaQuery({query: '(min-width: 640px)'})
+    const isMd = useMediaQuery({query: '(min-width: 768px)'})
+    const isLg = useMediaQuery({query: '(min-width: 1024px)'})
+    const isXl = useMediaQuery({query: '(min-width: 1366px)'})
+    const is2Xl = useMediaQuery({query: '(min-width: 1800px)'})
+    const is3Xl = useMediaQuery({query: '(min-width: 2400px)'})
 
 
     return (
@@ -27,17 +37,34 @@ export default function ServicesAvailable(props) {
             <Header textProps={textProps} locale={lang} language={props.language} setLang={setLang} activeItem={"services-available"}/>
 
             <section id="data-science" className={"services-page available"}>
-                <div className={"back-arrow"}>
+                {isMobileAndTabletPortrait &&
+                    <>
 
-                </div>
+                        <div className={"back-arrow"}>
+                            <Link href={"/"}>
+                                <ChevronRightAlt/>
+                            </Link>
+                        </div>
+
+                        <div className={"mobile-image"}>
+                            <img src="images/DataScienceSmall.svg" alt=""/>
+
+
+                        </div>
+                    </>
+                }
                 <div className="in-frame-inner">
-                    <div className={"section-gradient"}>
-                        <img src={Gad} alt=""/>
-                    </div>
-                    <div className={"section-background"}>
+                    {isLg &&
+                        <>
 
-                        <DataScience/>
-                    </div>
+
+                            <div className={"section-background"}>
+                                <img src="images/DataScienceSmall.svg" alt=""/>
+
+                            </div>
+
+                        </>
+                    }
 
                     <div className={"section-title"}>
                         <div className={"service-icon"}>

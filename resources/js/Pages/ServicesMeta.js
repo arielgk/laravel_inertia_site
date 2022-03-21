@@ -12,12 +12,20 @@ import ArrowBack from "@/Components/Front/SVGS/ArrowBack";
 import LineaMeta from "@/Components/Front/SVGS/LineaMeta";
 import MetaAnalysis from "@/Components/Front/SVGS/Services/MetaAnalysis";
 import Gad from "@/Components/Front/PNGS/grad-ma.png";
+import {useMediaQuery} from "react-responsive";
 
 export default function ServicesDataScience(props) {
 
     const [lang, setLang] = useLang(props.locale);
 
-
+    const isMobile = useMediaQuery({query: '(max-width: 639px)'});
+    const isMobileAndTabletPortrait = useMediaQuery({query: '(max-width: 767px)'});
+    const isSm = useMediaQuery({query: '(min-width: 640px)'})
+    const isMd = useMediaQuery({query: '(min-width: 768px)'})
+    const isLg = useMediaQuery({query: '(min-width: 1024px)'})
+    const isXl = useMediaQuery({query: '(min-width: 1366px)'})
+    const is2Xl = useMediaQuery({query: '(min-width: 1800px)'})
+    const is3Xl = useMediaQuery({query: '(min-width: 2400px)'})
     const textProps = {
         lang: lang, language: props.language,
     };
@@ -29,16 +37,27 @@ export default function ServicesDataScience(props) {
 
             <section id="meta" className={"services-page"}>
                 <div className={"back-arrow"}>
-
                 </div>
-                <div className="in-frame-inner">
-                    <div className={"section-gradient"}>
-                        <img src={Gad} alt=""/>
+                {isMobileAndTabletPortrait &&
+                    <div className={"mobile-image"}>
+                        <img src="images/Meta.png" alt=""/>
+
                     </div>
-                    <div className={"section-background"}>
+                }
+
+
+                <div className="in-frame-inner">
+                    {isMd &&
+                        <>
+                        {/*<div className={"section-gradient"}>*/}
+                        {/*    <img src={Gad} alt=""/>*/}
+                        {/*</div>*/}
+                        <div className={"section-background"}>
 
                         <MetaAnalysis/>
-                    </div>
+                        </div>
+                        </>
+                    }
 
                     <div className={"section-title"}>
                         <div className={"service-icon"}>

@@ -12,10 +12,19 @@ import Header from "@/Components/Front/Header";
 import Corner from "@/Components/Front/SVGS/Corner";
 import Gad from "@/Components/Front/PNGS/grad-registry.png";
 import {useMediaQuery} from "react-responsive";
+import ChevronRightAlt from "@/Components/Front/SVGS/ChevronRightAlt";
 
 export default function ServicesDataScience(props) {
 
     const [lang, setLang] = useLang(props.locale);
+    const isMobile = useMediaQuery({query: '(max-width: 639px)'});
+    const isMobileAndTabletPortrait = useMediaQuery({query: '(max-width: 1023px)'});
+    const isSm = useMediaQuery({query: '(min-width: 640px)'})
+    const isMd = useMediaQuery({query: '(min-width: 768px)'})
+    const isLg = useMediaQuery({query: '(min-width: 1024px)'})
+    const isXl = useMediaQuery({query: '(min-width: 1366px)'})
+    const is2Xl = useMediaQuery({query: '(min-width: 1800px)'})
+    const is3Xl = useMediaQuery({query: '(min-width: 2400px)'})
 
     const [cards, setCards] = useState([
         {id: 1, color:"#F72585"},
@@ -28,8 +37,6 @@ export default function ServicesDataScience(props) {
 
     ])
 
-    const isMobile = useMediaQuery({query: '(max-width: 639px)'});
-    const isSm = useMediaQuery({query: '(min-width: 640px)'});
     const textProps = {
         lang: lang, language: props.language,
     };
@@ -40,17 +47,38 @@ export default function ServicesDataScience(props) {
             <Header textProps={textProps} locale={lang} language={props.language} setLang={setLang} activeItem={"services-data-science"}/>
 
             <section id="data-science" className={"services-page"}>
-                <div className={"back-arrow"}>
+                {isMobileAndTabletPortrait &&
+                    <>
 
-                </div>
+                    <div className={"back-arrow"}>
+                        <Link href={"/"}>
+                        <ChevronRightAlt/>
+                        </Link>
+                    </div>
+
+                    <div className={"mobile-image"}>
+                        <img src="images/DataScienceSmall.svg" alt=""/>
+
+
+                    </div>
+                    </>
+                }
                 <div className="in-frame-inner">
-                    <div className={"section-gradient"}>
-                        <img src={Gad} alt=""/>
-                    </div>
-                    <div className={"section-background"}>
 
-                        <DataScience/>
-                    </div>
+                    {isLg &&
+                    <>
+
+                        {/*<div className={"section-gradient"}>*/}
+                        {/*    <img src={Gad} alt=""/>*/}
+                        {/*</div>*/}
+                        <div className={"section-background"}>
+                            <img src="images/DataScienceSmall.svg" alt=""/>
+
+                            {/*<DataScience/>*/}
+                        </div>
+
+                    </>
+                    }
 
                     <div className={"section-title"}>
                         <div className={"service-icon"}>

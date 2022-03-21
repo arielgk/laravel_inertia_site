@@ -10,6 +10,7 @@ import LineaData2 from "@/Components/Front/SVGS/LineaData2";
 import ArrowBack from "@/Components/Front/SVGS/ArrowBack";
 import Design from "@/Components/Front/SVGS/Services/Design";
 import Gad from "@/Components/Front/PNGS/grad-design.png";
+import {useMediaQuery} from "react-responsive";
 
 export default function ServicesDataScience(props) {
 
@@ -20,6 +21,17 @@ export default function ServicesDataScience(props) {
         lang: lang, language: props.language,
     };
 
+    const isMobile = useMediaQuery({query: '(max-width: 639px)'});
+    const isMobileAndTabletPortrait = useMediaQuery({query: '(max-width: 1023px)'});
+    const isSm = useMediaQuery({query: '(min-width: 640px)'})
+    const isMd = useMediaQuery({query: '(min-width: 768px)'})
+    const isLg = useMediaQuery({query: '(min-width: 1024px)'})
+    const isXl = useMediaQuery({query: '(min-width: 1366px)'})
+    const is2Xl = useMediaQuery({query: '(min-width: 1800px)'})
+    const is3Xl = useMediaQuery({query: '(min-width: 2400px)'})
+
+
+
 
     return (
         <AppLayout {...props}>
@@ -29,14 +41,24 @@ export default function ServicesDataScience(props) {
                 <div className={"back-arrow"}>
 
                 </div>
-                <div className="in-frame-inner">
-                    <div className={"section-gradient"}>
-                        <img src={Gad} alt=""/>
-                    </div>
-                    <div className={"section-background"}>
 
-                        <Design/>
+                {isMobileAndTabletPortrait &&
+                    <div className={"mobile-image"}>
+                        <img src="images/Design.png" alt=""/>
+
                     </div>
+                }
+                <div className="in-frame-inner">
+                    {/*<div className={"section-gradient"}>*/}
+                    {/*    <img src={Gad} alt=""/>*/}
+                    {/*</div>*/}
+
+                    {isLg &&
+                        <div className={"section-background"}>
+
+                            <Design/>
+                        </div>
+                    }
 
                     <div className={"section-title"}>
                         <div className={"service-icon"}>

@@ -9,6 +9,8 @@ import Header from "@/Components/Front/Header";
 import Revisions from "@/Components/Front/SVGS/Services/Revisions";
 import LineaData2 from "@/Components/Front/SVGS/LineaData2";
 import ArrowBack from "@/Components/Front/SVGS/ArrowBack";
+import {useMediaQuery} from "react-responsive";
+import ChevronRightAlt from "@/Components/Front/SVGS/ChevronRightAlt";
 
 export default function ServicesDataScience(props) {
 
@@ -19,21 +21,45 @@ export default function ServicesDataScience(props) {
         lang: lang, language: props.language,
     };
 
+    const isMobile = useMediaQuery({query: '(max-width: 639px)'});
+    const isMobileAndTabletPortrait = useMediaQuery({query: '(max-width: 767px)'});
+    const isSm = useMediaQuery({query: '(min-width: 640px)'})
+    const isMd = useMediaQuery({query: '(min-width: 768px)'})
+    const isLg = useMediaQuery({query: '(min-width: 1024px)'})
+    const isXl = useMediaQuery({query: '(min-width: 1366px)'})
+    const is2Xl = useMediaQuery({query: '(min-width: 1800px)'})
+    const is3Xl = useMediaQuery({query: '(min-width: 2400px)'})
+
+
 
     return (
         <AppLayout {...props}>
             <Header textProps={textProps} locale={lang} language={props.language} setLang={setLang} activeItem={"services-systematic-reviews"}/>
 
             <section id="revision" className={"services-page"}>
-                <div className={"back-arrow"}>
 
-                </div>
-                <div className="in-frame-inner">
 
-                    <div className={"section-background"}>
+                {isMobile &&
 
-                        <Revisions/>
+                    <>
+                    <div className={"back-arrow"}>
+                        <Link href={"/"}>
+                            <ChevronRightAlt/>
+                        </Link>
                     </div>
+                    <div className={"mobile-image"}>
+                        <img src="images/Revisions.svg" alt=""/>
+
+                    </div>
+                    </>
+                }
+                <div className="in-frame-inner">
+                    {isSm &&
+                        <div className={"section-background"}>
+
+                            <Revisions/>
+                        </div>
+                    }
 
                     <div className={"section-title"}>
                         <div className={"service-icon"}>

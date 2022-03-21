@@ -1,6 +1,6 @@
 .services-page {
 
-    @apply pt-[24rem] sm:pt-[11rem] pb-[5rem] relative;
+    @apply pt-[5rem] sm:pt-[5rem] md:pt-[3rem]  lg:pt-[11rem] pb-[5rem] relative;
     .service-icon {
         @apply hidden sm:block absolute top-[-5.5rem] left-0 ;
         svg {
@@ -16,7 +16,7 @@
         }
     }
 
-    .mobile-service-back-button{
+    .mobile-service-back-button {
 
     }
 
@@ -47,9 +47,10 @@
 }
 
 #revision.services-page {
+    @apply md:pt-[12rem];
     .section-background {
 
-        @apply hidden sm:flex absolute top-[26rem]  right-[15rem] w-full h-auto  justify-center items-center;
+        @apply hidden sm:flex absolute sm:top-[20rem] md:top-[25rem]  md:left-[-3rem]  lg:left-[-10rem] lg:top-[26rem] xl:top-[24rem] xl:left-[-15.8rem] w-full h-auto  justify-center items-center;
     }
 
     .section-title {
@@ -61,13 +62,14 @@
         .services-data-container {
             @apply flex flex-wrap justify-between md:mb-[35rem] xl:mb-[4rem] 2xl:mb-[4rem];
             p {
-               @apply w-full sm:w-[48%];
+                @apply w-full sm:w-[48%];
             }
         }
 
 
     }
 }
+
 #data-science.services-page.available {
     .section-gradient {
         top: -67rem;
@@ -78,21 +80,24 @@
         }
     }
 }
-#data-science.services-page.generation{
+
+#data-science.services-page.generation {
     .section-title {
         //@apply h-[80vh];
         h1 {
 
         }
-        p{
+
+        p {
             @apply mb-[14rem];
         }
     }
 
     .section-background {
-        @apply hidden sm:flex absolute top-[14rem]  right-[-14rem] w-full h-auto   justify-center items-center;
+        @apply hidden sm:flex absolute top-[2rem]  right-[-14rem] w-full h-auto   justify-center items-center;
 
     }
+
     .section-gradient {
         top: -67rem;
         right: -14rem;
@@ -101,8 +106,9 @@
             @apply w-[1200px];
         }
     }
+
     .services-data-container {
-        @apply  mt-[7rem] flex flex-wrap justify-between md:mb-[3rem] xl:mb-[3rem] 2xl:mb-[2rem];
+        @apply mt-[7rem] flex flex-wrap justify-between md:mb-[3rem] xl:mb-[3rem] 2xl:mb-[2rem];
         p {
 
             @apply text-[1rem] font-light w-full sm:w-[33%] pr-4;
@@ -113,7 +119,7 @@
 #data-science.services-page {
 
     .section-background {
-        @apply hidden sm:flex absolute top-[24rem]  right-[-14rem] w-full h-auto   justify-center items-center;
+        @apply hidden sm:flex absolute top-[10rem]  right-[-14rem] xl:top-[10rem] w-full h-auto   justify-center items-center;
 
     }
 
@@ -214,14 +220,16 @@
 
     }
 }
-#design.services-page{
+
+#design.services-page {
     .section-background {
         @apply hidden sm:flex absolute top-[-6rem]  right-[-17rem] w-full h-full  justify-center items-center;
     }
-//    top: -22.5rem
-//    rem
-//;
-//    right: -8rem;
+
+    //    top: -22.5rem
+    //    rem
+    //;
+    //    right: -8rem;
     .section-gradient {
 
         @apply hidden sm:flex absolute top-[-25rem]  right-[-12rem] w-full h-full  justify-center items-center z-[-1];
@@ -229,6 +237,7 @@
             @apply w-[1200px];
         }
     }
+
     .section-title {
         h1 {
             @apply text-[2rem] leading-[2.1rem] pb-[3rem] sm:text-[4rem] sm:leading-[4.5rem];
@@ -247,14 +256,17 @@
     .section-background {
 
         @apply hidden sm:flex absolute top-[8rem] 2xl:top-[10rem]  right-[3rem] w-full h-[auto]  justify-center items-center;
-    }
-
-    .section-gradient {
-        @apply  hidden sm:flex absolute  top-[-4.5rem] 2xl:top-[-2.5rem] right-[10rem] w-full h-auto  justify-center items-center z-[-1];
-        img {
-            @apply w-[1200px];
+        svg{
+            @apply w-[80%] lg:w-[60%] lg:w-[60%] xl:w-[50%]
         }
     }
+
+    //.section-gradient {
+    //    @apply hidden sm:flex absolute  top-[-4.5rem] 2xl:top-[-2.5rem] right-[10rem] w-full h-auto  justify-center items-center z-[-1];
+    //    img {
+    //        @apply w-[1200px];
+    //    }
+    //}
 
     .section-title {
 
@@ -276,11 +288,15 @@
 #database {
     .section-background {
 
-        @apply hidden sm:flex absolute top-[-10rem] 2xl:top-[-10rem]  right-[3rem] w-full h-full  justify-center items-center z-[-1];
+        @apply hidden sm:flex absolute top-[-14rem] md:top-[-30rem] lg:top-[-20rem] xl:top-[-16rem]  2xl:top-[-12rem] w-full h-full  justify-center items-center z-[-1];
+        img {
+            @apply md:w-[85%] lg:w-[65%] xl:w-[45%] 2xl:w-[30%] ;
+
+        }
     }
 
     .section-gradient {
-        @apply hidden sm:flex absolute top-[-46rem]  right-[3rem] w-full h-full  justify-center items-center z-[-1];
+        @apply hidden sm:flex absolute top-[-46rem] md:top-[-59.5rem] lg:top-[-46rem] right-[3rem] w-[500px] xl:w-full h-full  justify-center items-center z-[-1];
         img {
             @apply w-[1200px];
         }
@@ -290,7 +306,7 @@
 
 
         h1 {
-            @apply mb-[4rem] md:mb-[32rem] xl:mb-[35rem] 2xl:mb-[25rem] ;
+            @apply mb-[4rem] md:mb-[24rem] lg:mb-[24rem] xl:mb-[35rem] 2xl:mb-[25rem] ;
         }
     }
 
@@ -358,4 +374,62 @@ article.services-link {
 
 }
 
+//#app > div > div > div.section-background > svg
 
+#revision{
+    .mobile-image{
+        @apply mt-[3rem];
+    }
+}
+#registry, #data-science {
+    .mobile-image {
+        img {
+            @apply w-full;
+
+        }
+
+        svg {
+            @apply w-full;
+        }
+    }
+}
+
+.mobile-image {
+    img {
+        @apply w-[85%]
+    }
+
+    .section-gradient {
+
+
+        @apply flex absolute top-0 left-0 pt-[4rem];
+
+
+        .section-background {
+            @apply absolute w-full top-[11rem] left-0 flex px-[3rem] items-center justify-center;
+            > svg {
+                @apply w-[84%];
+            }
+        }
+    }
+}
+.services-page {
+    .back-arrow {
+
+        position: absolute;
+        top: 9rem;
+        left: 1rem;
+        color: white;
+
+        svg {
+            width: 50px;
+            height: 50px;
+            path{
+
+                fill: #ADABB9;
+            }
+        }
+
+
+    }
+}

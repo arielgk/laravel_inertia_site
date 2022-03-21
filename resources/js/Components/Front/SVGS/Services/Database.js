@@ -6,7 +6,8 @@ const SvgComponent = (props) => (
         height={1182}
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
-        {...props}
+        viewBox={`0 0 566 1182`}
+
     >
         <g clipPath="url(#a)">
             <path d="m565.072 2.399-500 290.548 500-290.548Z" fill="#35404D" />
