@@ -47,10 +47,10 @@
 }
 
 #revision.services-page {
-    @apply md:pt-[12rem];
+    @apply sm:pt-[12rem];
     .section-background {
 
-        @apply hidden sm:flex absolute sm:top-[20rem] md:top-[25rem]  md:left-[-3rem]  lg:left-[-10rem] lg:top-[26rem] xl:top-[24rem] xl:left-[-15.8rem] w-full h-auto  justify-center items-center;
+        @apply hidden sm:flex absolute sm:top-[26rem]  md:top-[25rem]  md:left-[-3rem]  lg:left-[-10rem] lg:top-[26rem] xl:top-[24rem] xl:left-[-15.8rem] w-full h-auto  justify-center items-center;
     }
 
     .section-title {
@@ -378,9 +378,12 @@ article.services-link {
 
 #revision{
     .mobile-image{
-        @apply mt-[3rem];
+        @apply mt-[13rem];
     }
+
 }
+
+
 #registry, #data-science {
     .mobile-image {
         img {
