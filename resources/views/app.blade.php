@@ -15,7 +15,7 @@
     <!-- Styles -->
     <link rel="stylesheet" href="{{ mix('css/style.css') }}">
     <link rel="stylesheet" href="{{ mix('css/app.css') }}">
-    @include('cookie-consent::index')
+{{--    @include('cookie-consent::index')--}}
 
     @inertiaHead
 
