@@ -44,3 +44,8 @@ Route::group(['middleware' => 'web'], function () {
     Route::post('lang', ['App\Http\Controllers\LanguageController', 'switchLang'])->name('lang.switch');
 });
 require __DIR__ . '/auth.php';
+Route::get('/updateapp', function()
+{
+    \Artisan::call('dump-autoload');
+    echo 'dump-autoload complete';
+});
