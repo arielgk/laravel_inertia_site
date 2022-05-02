@@ -115,8 +115,8 @@
     "phones": "Teléfonos",
     "contact": "Contacto",
     "copyright": "Copyright 2022",
-    "address_line_1": "Impact Hub.",
-    "address_line_2": "Calle de la alameda 22,Madrid, España",
+    "address_line_1": "Puerta de innovación Madrid.",
+    "address_line_2": "Calle Toledo 110, 28005, Madrid, España.",
     "administrative" : "Administrativo",
 
     "tel": "Tel. (+34) 911 92 48 54",
@@ -130,5 +130,14 @@
     "data-generation-text-1": "Un registro de pacientes es un sistema organizado de datos que utiliza métodos de estudios observacionales para recoger uniformemente datos (clínicos, epidemiológicos, y otros) para evaluar resultados específicos para una población definida por una enfermedad particular, condición o exposición, con uno o más propósitos predeterminados científica, clínica o políticamente.",
     "data-generation-text-2": "El equipo de <span class=\"dt-text\">Datatherapy®</span>  es capaz de construir tal estructura de estudio, con la consecuente adaptación del sistema y su funcionalidad de acuerdo a las diferentes necesidades del cliente.",
     "data-generation-video-id": "Q3oItpVa9fs",
-    "load-all-posts":"Ver todos los posts"
+    "load-all-posts":"Ver todos los posts",
+    "in-collaboration-with": "En colaboración con",
+    "consent-message": "Su experiencia en este sitio será mejorada con el uso de cookies.",
+    "consent-agree": "Aceptar",
+    "consent-disagree": "Rechazar",
+
+    "consent-more": "Más información",
+    "cookies-text": "Utilizamos cookies propias y de terceros para recopilar estadísticas de uso de la web sobre sus hábitos de navegación con el fin de identificar errores y mejorar los contenidos y el diseño de la web. También utilizamos cookies propias y de terceros con fines de personalización (p. ej., recordar elecciones) y para mostrarte publicidad relacionada con tus preferencias en base a un perfil elaborado a partir de tus hábitos de navegación (p. ej., páginas web visitadas).<br/><br/> Puede aceptar todas las cookies haciendo clic en el botón Aceptar o configurarlas o rechazar su uso haciendo clic AQUÍ:",
+    "legal": "Aviso legal y condiciones generales de uso del sitio web",
+    "policy": "Política de privacidad"
 }

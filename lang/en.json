@@ -115,8 +115,8 @@
     "phones": "Phones",
     "contact": "Contact",
     "copyright": "Copyright 2022",
-    "address_line_1": "Impact Hub.",
-    "address_line_2": "Calle de la alameda 22,Madrid, España",
+    "address_line_1": "Puerta de innovación Madrid.",
+    "address_line_2": "Calle Toledo 110, 28005, Madrid, España.",
     "administrative" : "Administrative",
     "tel": "Tel. (+34) 911 92 48 54",
     "email":"contact@trydatatherapy.com",
@@ -130,6 +130,14 @@
     "data-generation-text-2": "The <span class=\"dt-text\">Datatherapy®</span> team is capable of building such a study structure, and adapt it according to the different needs of the client.",
     "data-generation-video-id": "Q3oItpVa9fs",
     "load-all-posts":"Load all posts",
-    "back": "Back"
-
+    "back": "Back",
+    "in-collaboration-with": "In collaboration with",
+    "consent-message": "Your experience on this site will be improved by allowing cookies.",
+    "consent-agree": "Accept",
+    "consent-disagree": "Decline",
+    "consent-more": "More information",
+    "cookies-text": "We use our own and third-party cookies to collect web usage statistics of your browsing habits in order to identify errors and improve the contents and design of the website. We also use our own and third-party cookies for personalisation purposes (e.g. remember choices) and to show you advertising related to your preferences based on a profile drawn up from your browsing habits (e.g. web pages visited).  <br /><br/>You can accept all cookies by clicking on the Accept button or configure or reject their use by clicking HERE:",
+    "cookies-link": "https://docs.google.com/document/d/1DJzd3-sObhcF31QRG38tglZL11WTdu0m/edit?usp=sharing&ouid=107873593334608097499&rtpof=true&sd=true",
+    "legal": "Legal notive and general conditions of the website",
+    "policy": "Privacy Policy"
 }

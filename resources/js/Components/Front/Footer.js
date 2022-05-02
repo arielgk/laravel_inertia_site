@@ -32,17 +32,26 @@ const Footer = ({textProps, locale}) => {
                         </div>
                         <div className="footer-block">
                             <h3><Text {...textProps} str={"contact"}/></h3>
-                            <p><a href={"mailto:"+textProps.language['es'].email}><Text {...textProps} str={"email"}/></a>
+                            <p><a href={"mailto:" + textProps.language['es'].email}><Text {...textProps}
+                                                                                          str={"email"}/></a>
                             </p>
                         </div>
 
-                        <h4><Text {...textProps} str={'copyright'}/></h4>
+                        <h4>
+                            <a target={"_blank"} href="https://trydatatherapy.com/policy/legal.html"><Text {...textProps} str={"legal"} /></a><br/>
+                            <a target={"_blank"}  href="https://trydatatherapy.com/policy/privacy-policy.html"> <Text {...textProps} str={"policy"} /> </a> <br/>
+                            <Text {...textProps} str={'copyright'}/> <br/>
+
+                        </h4>
+
+
 
                     </div>
                 </div>
             </div>
 
         </section>
+
     )
 }
 export default Footer;

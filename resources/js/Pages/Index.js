@@ -2,7 +2,7 @@ import React, {useEffect, useRef} from 'react';
 import {Link, Head} from '@inertiajs/inertia-react';
 import 'swiper/css';
 import "swiper/css/pagination";
-
+import Sponsor1 from '@/Components/Front/SVGS/Sponsor1';
 import Member1 from '@/Components/Front/PNGS/member-1.jpg';
 
 import Header from '@/Components/Front/Header';
@@ -29,7 +29,6 @@ import VisibilitySensor from 'react-visibility-sensor';
 import Graph3 from "@/Components/Front/Graphs/Graph3";
 import Graph4 from "@/Components/Front/Graphs/Graph4";
 import GraphColor from "@/Components/Front/Graphs/GraphColor";
-
 import {Swiper, SwiperSlide} from "swiper/react";
 import LineaPublication from "@/Components/Front/SVGS/LineaPublication";
 
@@ -46,6 +45,7 @@ import GraphS3 from "@/Components/Front/Graphs/GraphS3";
 import {Pagination} from "swiper";
 import FadeWrapper from "@/Components/Front/FadeWrapper";
 import ZoomWrapper from "@/Components/Front/ZoomWrapper";
+import Consent from "@/Components/Front/Consent";
 
 
 export default function Index(props) {
@@ -71,13 +71,14 @@ export default function Index(props) {
     };
 
     const handleActiveSection = (section) => {
-        console.log(currentActiveSection, section)
-        if (section !== currentActiveSection) {
-            console.log("in")
+            console.log(currentActiveSection, section)
+            if (section !== currentActiveSection) {
+                console.log("in")
 
-            setCurrentActiveSection(section);
-        }else{
-            console.log("out")}
+                setCurrentActiveSection(section);
+            } else {
+                console.log("out")
+            }
         }
     ;
 
@@ -191,7 +192,7 @@ export default function Index(props) {
                         </div>
                     </FadeWrapper>
 
-                    <FadeWrapper offset={'50vh'} opposite >
+                    <FadeWrapper offset={'50vh'} opposite>
                         <div className="dot"><span></span></div>
                     </FadeWrapper>
 
@@ -315,7 +316,7 @@ export default function Index(props) {
                         {isMobile &&
                             <ZoomWrapper>
 
-                            <Step3/>
+                                <Step3/>
 
 
                             </ZoomWrapper>
@@ -358,7 +359,7 @@ export default function Index(props) {
                 </div>
             </section>
 
-            <FadeWrapper opposite >
+            <FadeWrapper opposite>
 
                 <section id="impact" className={"ba"} ref={impactRef}>
                     <div className={"in-frame-ba"}>
@@ -536,9 +537,12 @@ export default function Index(props) {
                                         <img src={Member1} alt={"member-1"}/>
                                     </figure>
                                     <div className={"member-info"}>
-                                        <p> <Text {...textProps} str={'team-member-1-text'}/></p>
+                                        <p><Text {...textProps} str={'team-member-1-text'}/></p>
 
-                                        <h2><a target={"_blank"} href={textProps.language['es']['team-member-1-linkedin']}><Text {...textProps} str={'team-member-1-name'}/></a></h2>
+                                        <h2><a target={"_blank"}
+                                               href={textProps.language['es']['team-member-1-linkedin']}><Text {...textProps}
+                                                                                                               str={'team-member-1-name'}/></a>
+                                        </h2>
                                         <h3><Text {...textProps} str={'team-member-1-position'}/></h3>
                                     </div>
                                 </div>
@@ -624,7 +628,35 @@ export default function Index(props) {
 
                 </div>
             </section>
+            <section id={"sponsors"}>
+                <div className={"in-frame-inner"}>
+
+                    <h1><Text {...textProps} str={"in-collaboration-with"}/></h1>
+
+
+                    <Swiper
+                    // spaceBetween={50}
+                    slidesPerView={"auto"}
+                    centeredSlides={true}
+
+                >
+
+                    <SwiperSlide className={"sponsor-1"}>
+                        <Sponsor1/>
+
+
+                    </SwiperSlide>
+
+                    <SwiperSlide key={"slide-publication-last"}></SwiperSlide>
+
+
+                </Swiper>
+                </div>
+
+
+            </section>
             <Footer textProps={textProps}/>
+            <Consent  textProps={textProps} />
         </>
     );
 }

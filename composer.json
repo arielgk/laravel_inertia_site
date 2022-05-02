@@ -13,6 +13,7 @@
         "laravel/sanctum": "^2.8",
         "laravel/tinker": "^2.7",
         "orangehill/iseed": "^3.0",
+        "spatie/laravel-cookie-consent": "^3.2",
         "tightenco/ziggy": "^1.4"
     },
     "require-dev": {

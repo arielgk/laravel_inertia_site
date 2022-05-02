@@ -1,0 +1,19 @@
+#sponsors{
+
+
+    h1{
+        @apply text-center;
+    }
+
+    .swiper-slide{
+        @apply flex items-center justify-center;
+
+        &.sponsor-1{
+            svg{
+                @apply max-w-[200px];
+
+            }
+        }
+
+    }
+}
