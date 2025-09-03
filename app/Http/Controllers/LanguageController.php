@@ -13,18 +13,12 @@ class LanguageController extends Controller
 {
     public function switchLang(Request $request)
     {
-
-
-
         if (array_key_exists($request->lang, Config::get('languages'))) {
             Session()->put('locale', $request->lang);
-
-//            Cookie::queue( Cookie::make('locale', $request->lang, 20) );
-
-        }else{
+        } else {
             return Response()->json(['success' => false, 'lang' => $request->lang]);
-
         }
+        
         return Response()->json(['success' => true, 'lang' => $request->lang]);
     }
 }

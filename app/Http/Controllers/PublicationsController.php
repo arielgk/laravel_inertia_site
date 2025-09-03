@@ -29,17 +29,12 @@ class PublicationsController extends Controller
     {
         Inertia::setRootview('dashboard');
 
-        return Inertia::render('Publications/Create', [
-
-        ]);
+        return Inertia::render('Publications/Create');
     }
 
     public function store(PublicationStoreRequest $request)
     {
-
-        Publication::create(
-            $request->all()
-        );
+        Publication::create($request->all());
 
         return Redirect::route('publications')->with('success', 'Publication created.');
     }
@@ -50,15 +45,12 @@ class PublicationsController extends Controller
 
         return Inertia::render('Publications/Edit', [
             'publication' => new PublicationResource($publication),
-
         ]);
     }
 
     public function update(Publication $publication, PublicationUpdateRequest $request)
     {
-        $publication->update(
-            $request->all()
-        );
+        $publication->update($request->all());
 
         return Redirect::back()->with('success', 'Publication updated.');
     }
@@ -70,10 +62,4 @@ class PublicationsController extends Controller
         return Redirect::to('/publications')->with('success', 'Publication deleted.');
     }
 
-//    public function restore(Publication $publication)
-//    {
-//        $publication->restore();
-//
-//        return Redirect::back()->with('success', 'Publication restored.');
-//    }
 }

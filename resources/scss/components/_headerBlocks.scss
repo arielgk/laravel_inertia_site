@@ -39,9 +39,6 @@
     }
 
     &.open {
-        .block {
-
-        }
 
         .block:nth-child(1) {
             transform: translateX(50px);

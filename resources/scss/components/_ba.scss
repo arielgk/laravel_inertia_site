@@ -33,21 +33,6 @@ section#impact{
     .element1 {
         @apply ml-[3rem] sm:ml-0;
     }
-    .element2 {
-    }
-    .element3 {
-    }
-    .element4 {
-    }
-
-    .element5 {
-    }
-    .element6 {
-    }
-    .element7 {
-    }
-    .element8 {
-    }
     .element11{
         @apply relative ml-[3rem] top-[-20px] w-[30px] h-[30px] sm:top-0 sm:w-0 h-0;
         svg{
@@ -59,7 +44,6 @@ section#impact{
         @apply h-[60rem] sm:h-[60rem];
     }
     .space2 {
-        //@apply h-[31rem] sm:h-[31rem];
         @apply h-[31rem] sm:h-[15rem] xl:h-[31rem] ;
 
 
@@ -75,7 +59,6 @@ section#impact{
 
     .parallax_ba_item.nok{
         position: relative;
-        //left: -12rem;
     }
 
     .target-handler {

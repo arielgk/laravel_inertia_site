@@ -21,7 +21,6 @@ class AuthenticatedSessionController extends Controller
     {
         Inertia::setRootview('dashboard');
 
-
         return Inertia::render('Auth/Login', [
             'canResetPassword' => Route::has('password.request'),
             'status' => session('status'),

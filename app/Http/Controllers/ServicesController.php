@@ -11,71 +11,53 @@ class ServicesController extends Controller
     {
         Inertia::setRootview('app');
 
-
-        return Inertia::render('ServicesDataScience', [
-
-        ]);
+        return Inertia::render('ServicesDataScience');
     }
 
     public function database(): \Inertia\Response
     {
-
         Inertia::setRootview('app');
 
-        return Inertia::render('ServicesDatabase', [
-
-        ]);
+        return Inertia::render('ServicesDatabase');
     }
 
     public function registry(): \Inertia\Response
     {
         Inertia::setRootview('app');
 
-        return Inertia::render('ServicesRegistry', [
-
-        ]);
+        return Inertia::render('ServicesRegistry');
     }
 
     public function revision(): \Inertia\Response
     {
         Inertia::setRootview('app');
 
-        return Inertia::render('ServicesRevision', [
-
-        ]);
+        return Inertia::render('ServicesRevision');
     }
 
     public function meta(): \Inertia\Response
     {
         Inertia::setRootview('app');
 
-        return Inertia::render('ServicesMeta', [
-
-        ]);
+        return Inertia::render('ServicesMeta');
     }
 
     public function generation(): \Inertia\Response
     {
         Inertia::setRootview('app');
 
-        return Inertia::render('ServicesGeneration', [
-
-        ]);
+        return Inertia::render('ServicesGeneration');
     }
     public function available(): \Inertia\Response
     {
         Inertia::setRootview('app');
 
-        return Inertia::render('ServicesAvailable', [
-
-        ]);
+        return Inertia::render('ServicesAvailable');
     }
     public function design(): \Inertia\Response
     {
         Inertia::setRootview('app');
 
-        return Inertia::render('ServicesDesign', [
-
-        ]);
+        return Inertia::render('ServicesDesign');
     }
 }
